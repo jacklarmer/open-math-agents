@@ -1,0 +1,7 @@
+[
+  {"n":7, "digits":41, "words":1153, "max_depth":69, "equalities":0},
+  {"n":8, "digits":82, "words":4578, "max_depth":139, "equalities":0},
+  {"n":9, "digits":163, "words":18237, "max_depth":281, "equalities":0},
+  {"n":10, "digits":325, "words":72841, "max_depth":564, "equalities":0},
+  {"n":11, "digits":649, "words":291068, "max_depth":1131, "equalities":0}
+]
