@@ -223,7 +223,7 @@ private theorem extract_prime (m : ℕ) (hm : m%3 = 2) :
         have x : (m.minFac*v)%3 = 2 := hv ▸ hm
         rw [Nat.mul_mod,h1] at x
         omega
-      have hvlt : v<m := by
+      have hvlt : v < m := by
         have := hp.two_le
         have : 0<v := by omega
         nlinarith

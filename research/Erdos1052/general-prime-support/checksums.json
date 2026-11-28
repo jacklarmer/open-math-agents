@@ -23,7 +23,7 @@
       ]
     },
     "DyadicExclusions.lean": {
-      "sha256": "f23719dc2172ebeaeb11dfb37bef814d8913b4b9ba59d6235ddd26e7b1bb2ef8",
+      "sha256": "e279699d4de2ce8e12bf5c4f232c772c6f12250e2a406b8e20afb7dab3d6f9cc",
       "theorems": [
         "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.DyadicCover.forbidden_unitary"
       ]
