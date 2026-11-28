@@ -1,0 +1,68 @@
+Shifted multiplicity bound for prime quotients at divisors of the exponent
+
+Let n be unitary perfect, with 3 the sole repeated odd prime, v₃(n)=11,
+and a=v₂(n) odd. Write W(x) for the number of prime factors of x that
+are 2 modulo 3, counted with multiplicity. For any finite set B of
+distinct divisors b≥5 of a such that q_b=(2^b+1)/3 is prime, one has
+
+ v₃(a) + W(a) + Σ_{b∈B}(v₃(b−2)+W(b−2))
+     ≤ 6 + #{b∈B : q_b≡2 (mod 3)}.
+
+In particular v₃(b−2)+W(b−2)≤6 for each b. This applies even when
+(2^a+1)/3 is composite.
+
+Proof. Let P be the simple odd primes of n. The unitary balance reads
+
+ (2^a+1)(3^11+1) ∏_{p∈P}(p+1) = 2^(a+1) 3^11 ∏_{p∈P}p.
+
+Every prime above 3 on the left occurs precisely once and belongs to P.
+For odd a, lifting the exponent at 3 gives v₃(2^a+1)=1+v₃(a).
+The balance therefore gives Σ_{p∈P}v₃(p+1)=10−v₃(a).
+The prime 5 belongs to P by ElevenLeaves.five_in_simple_primes
+(merged PR #35627). Also 3^11+1=4·67·661, and 67+1=4·17,
+661+1=2·331, 331+1=4·83. Thus 5,17,83 in P supply 1+2+1=4
+of these units.
+
+Put A=2^a+1. For b∈B, 2^b+1 divides A because a/b is odd.
+Thus q_b∈P, and the q_b are distinct since 2^b increases strictly.
+Write S_b=2^(b−2)+1. Then 3(q_b+1)=4S_b and v₃(q_b+1)=v₃(b−2).
+Let R and T_b be the sets of primes congruent to 2 modulo 3 in A and
+S_b, respectively. Their primes are odd, hence above 3. Each T_b
+is supported on q_b+1. Consequently R and all T_b are pairwise
+disjoint, and no q_c belongs to any T_b. A common prime or a repeated
+factor would occur twice on the left of the balance.
+
+The fixed prime 5 divides neither A nor any S_b, since the exponents
+are odd and 2 has order 4 modulo 5. The primes 17 and 83 already
+have their indicated sources 67+1 and 331+1. Those sources differ
+from all q_b+1. Indeed q_b cannot be 5,17,67,83,331, because the
+corresponding values of 3q_b−1 are 14,50,200,248,992, none a power
+of 2. Hence neither R nor any T_b meets {5,17,83}.
+
+For every odd h, W(2^h+1)≥W(h). To see this, build h by successively
+multiplying its prime factors, starting from 1. At a step k↦kr the
+quotient (2^(kr)+1)/(2^k+1) is an alternating sum of r powers of 2^k
+and is r modulo 3. If r≡2 (mod 3), this quotient contains a prime
+that is 2 modulo 3. Counting with multiplicity gives the inequality.
+The simple-prime exponents in the balance make these counts distinct
+in A and each S_b. Thus |R|≥W(a) and |T_b|≥W(b−2).
+
+Count each prime of R and each T_b at cost one, the fixed primes at
+cost four altogether, and the exact v₃(q_b+1) for each b. A q_b is
+already in R exactly when q_b≡2 modulo 3, so subtract one for each
+such b. This proves the stated inequality. Counting only T_b and
+q_b together with the fixed primes gives the single-shift bound.
+
+For an exponent-level example, a=1,015,627 is prime (trial division
+through 1007), and a−2=13·5^7. The parent divisor sieve holds, W(a)=0,
+and v₃(a−2)=0. Its residues modulo 66,82,30 are 19,57,7, so the three
+prime-seed exclusions in desk note #206272 also hold. Since W(a−2)=7,
+the new bound excludes a unitary-perfect candidate with this exponent
+and a prime (2^a+1)/3. The example asserts neither primality of this
+quotient nor existence of n.
+
+Prior work: PRs #40071 and #40532 treat the original exponent.
+PR #35627 forces 5 and sharpens the original budget to six. Desk
+notes #205903, #206263 and #206272 treat the collisions at 67,83,331.
+Note #206304 proposed the exact successor valuation. The shifted
+multiplicity charge and simultaneous divisor version are the additions.
