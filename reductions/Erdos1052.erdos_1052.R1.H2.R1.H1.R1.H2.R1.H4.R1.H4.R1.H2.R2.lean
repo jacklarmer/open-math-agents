@@ -2,16 +2,12 @@ import OMAReductions.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1
 import Mathlib
 
 -- Reduction Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H2.R1.H4.R1.H4.R1.H2.R2
--- Source: @adammcarter's factor-graph lemmas in #15903 and ancestors.
--- The size and 2-adic case bounds are @aroth01's merged reduction #33850.
--- Its arithmetic is included with attribution because only the registered
--- parent may be imported. The new divisibility and Lucas certificates exclude
--- e = 32 mod 64 for all 21 residual primes and exclude e = 64 mod 128 and
--- e = 128 mod 256 for the seven primes 11, 17, 19, 23, 41, 53, 257.
--- All three remaining bounds have 64 | e, and the seven indicated primes
--- have 256 | e. For all n in the registered target with e = 32 mod 64 the
--- carried-over bounds in fact give v2(n) <= 21.
-
+-- Extension by @ozanbilal to @jacklarmer's reduction in PR #42215.
+-- The inherited factor-graph facts come from @adammcarter (#15903);
+-- the bounds reducing the problem to 21 residual primes are @aroth01's (#33850).
+-- All three residual hypotheses now require 256 to divide the repeated exponent.
+-- The new certificates cover 14 primes for each of e = 64 mod 128 and e = 128 mod 256.
+-- Left to Solve notes #202976 and #203269 contain the arithmetic witnesses.
 
 namespace OMA.Unitary1052Sieve
 
@@ -2331,7 +2327,7 @@ def H1 : Prop :=
   ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → ∀ z : ℕ, z.Prime →
     z ∈ ({11, 13, 17, 19} : Finset ℕ) →
     (∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = z) →
-    (n.factorization z % 64 = 0 ∧ (z ∈ ({11, 17, 19, 23, 41, 53, 257} : Finset ℕ) → n.factorization z % 256 = 0)) →
+    n.factorization z % 256 = 0 →
     padicValNat 2 n % 6 ≠ 3 → (z ≠ 11 → padicValNat 2 n % 10 ≠ 5) →
     (z ≠ 11 → z ≠ 43 → padicValNat 2 n % 14 ≠ 7) →
     padicValNat 2 n % 20 ≠ 10 → (z ≠ 29 → padicValNat 2 n % 28 ≠ 14) →
@@ -2347,7 +2343,7 @@ def H2 : Prop :=
   ∃ A : ℕ, ∀ n : ℕ, Erdos1052.IsUnitaryPerfect n → ∀ z : ℕ, z.Prime →
     z ∈ ({23, 37, 41, 53, 61, 71, 79, 83, 97, 137, 139, 157, 173, 199, 229, 331} : Finset ℕ) →
     (∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = z) →
-    (n.factorization z % 64 = 0 ∧ (z ∈ ({11, 17, 19, 23, 41, 53, 257} : Finset ℕ) → n.factorization z % 256 = 0)) →
+    n.factorization z % 256 = 0 →
     padicValNat 2 n % 20 ≠ 10 → padicValNat 2 n % 28 ≠ 14 →
     padicValNat 2 n % 4 = 2 →
     padicValNat 2 n ≤ A
@@ -6538,11 +6534,504 @@ theorem exponent_sieve {n z : ℕ} (h : Erdos1052.IsUnitaryPerfect n) (hz : z.Pr
   have half256 : ∀ t : Fin 256, t.val % 128 = 0 → t.val ≠ 128 → t.val = 0 := by decide +kernel
   exact half256 ⟨e % 256, Nat.mod_lt _ (by decide)⟩
     ((Nat.mod_mod_of_dvd e (by decide : 128 ∣ 256)).trans he128) h128
+open OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1 (prime_dvd_prime_pow one_add_pow_dvd_of_odd_mul)
+
+theorem ozPrime1212165617153 : Nat.Prime 1212165617153 := by
+  refine lucas_primality 1212165617153 (3 : ZMod 1212165617153) ?_ (fun q hq hd => ?_)
+  · rw [show 1212165617153 - 1 = 1212165617152 from by norm_num]
+    reduce_mod_char
+  · have fac : 1212165617153 - 1 = [2 ^ 9, 7 ^ 1, 37 ^ 1, 661 ^ 1, 13829 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1212165617153 - 1) / 2 = 606082808576 from by norm_num]
+      have hr : (3 : ZMod 1212165617153) ^ 606082808576 = ((1212165617152 : ℕ) : ZMod 1212165617153) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1212165617153 - 1) / 7 = 173166516736 from by norm_num]
+      have hr : (3 : ZMod 1212165617153) ^ 173166516736 = ((916542951348 : ℕ) : ZMod 1212165617153) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1212165617153 - 1) / 37 = 32761232896 from by norm_num]
+      have hr : (3 : ZMod 1212165617153) ^ 32761232896 = ((558990152572 : ℕ) : ZMod 1212165617153) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1212165617153 - 1) / 661 = 1833836032 from by norm_num]
+      have hr : (3 : ZMod 1212165617153) ^ 1833836032 = ((714709108160 : ℕ) : ZMod 1212165617153) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1212165617153 - 1) / 13829 = 87653888 from by norm_num]
+      have hr : (3 : ZMod 1212165617153) ^ 87653888 = ((768102373738 : ℕ) : ZMod 1212165617153) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime205441 : Nat.Prime 205441 := by
+  refine lucas_primality 205441 (13 : ZMod 205441) ?_ (fun q hq hd => ?_)
+  · rw [show 205441 - 1 = 205440 from by norm_num]
+    reduce_mod_char
+  · have fac : 205441 - 1 = [2 ^ 7, 3 ^ 1, 5 ^ 1, 107 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (205441 - 1) / 2 = 102720 from by norm_num]
+      have hr : (13 : ZMod 205441) ^ 102720 = ((205440 : ℕ) : ZMod 205441) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (205441 - 1) / 3 = 68480 from by norm_num]
+      have hr : (13 : ZMod 205441) ^ 68480 = ((16548 : ℕ) : ZMod 205441) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (205441 - 1) / 5 = 41088 from by norm_num]
+      have hr : (13 : ZMod 205441) ^ 41088 = ((9271 : ℕ) : ZMod 205441) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (205441 - 1) / 107 = 1920 from by norm_num]
+      have hr : (13 : ZMod 205441) ^ 1920 = ((136134 : ℕ) : ZMod 205441) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime676931201 : Nat.Prime 676931201 := by
+  refine lucas_primality 676931201 (13 : ZMod 676931201) ?_ (fun q hq hd => ?_)
+  · rw [show 676931201 - 1 = 676931200 from by norm_num]
+    reduce_mod_char
+  · have fac : 676931201 - 1 = [2 ^ 7, 5 ^ 2, 11 ^ 1, 19231 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (676931201 - 1) / 2 = 338465600 from by norm_num]
+      have hr : (13 : ZMod 676931201) ^ 338465600 = ((676931200 : ℕ) : ZMod 676931201) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (676931201 - 1) / 5 = 135386240 from by norm_num]
+      have hr : (13 : ZMod 676931201) ^ 135386240 = ((546959132 : ℕ) : ZMod 676931201) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (676931201 - 1) / 11 = 61539200 from by norm_num]
+      have hr : (13 : ZMod 676931201) ^ 61539200 = ((308335624 : ℕ) : ZMod 676931201) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (676931201 - 1) / 19231 = 35200 from by norm_num]
+      have hr : (13 : ZMod 676931201) ^ 35200 = ((38904923 : ℕ) : ZMod 676931201) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime15174209 : Nat.Prime 15174209 := by
+  refine lucas_primality 15174209 (3 : ZMod 15174209) ?_ (fun q hq hd => ?_)
+  · rw [show 15174209 - 1 = 15174208 from by norm_num]
+    reduce_mod_char
+  · have fac : 15174209 - 1 = [2 ^ 6, 7 ^ 1, 33871 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (15174209 - 1) / 2 = 7587104 from by norm_num]
+      have hr : (3 : ZMod 15174209) ^ 7587104 = ((15174208 : ℕ) : ZMod 15174209) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (15174209 - 1) / 7 = 2167744 from by norm_num]
+      have hr : (3 : ZMod 15174209) ^ 2167744 = ((11019631 : ℕ) : ZMod 15174209) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (15174209 - 1) / 33871 = 448 from by norm_num]
+      have hr : (3 : ZMod 15174209) ^ 448 = ((12166956 : ℕ) : ZMod 15174209) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime223410971650049 : Nat.Prime 223410971650049 := by
+  refine lucas_primality 223410971650049 (6 : ZMod 223410971650049) ?_ (fun q hq hd => ?_)
+  · rw [show 223410971650049 - 1 = 223410971650048 from by norm_num]
+    reduce_mod_char
+  · have fac : 223410971650049 - 1 = [2 ^ 11, 7 ^ 1, 13 ^ 1, 79 ^ 1, 15174209 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (223410971650049 - 1) / 2 = 111705485825024 from by norm_num]
+      have hr : (6 : ZMod 223410971650049) ^ 111705485825024 = ((223410971650048 : ℕ) : ZMod 223410971650049) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (223410971650049 - 1) / 7 = 31915853092864 from by norm_num]
+      have hr : (6 : ZMod 223410971650049) ^ 31915853092864 = ((2690192173075 : ℕ) : ZMod 223410971650049) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (223410971650049 - 1) / 13 = 17185459357696 from by norm_num]
+      have hr : (6 : ZMod 223410971650049) ^ 17185459357696 = ((160687335424543 : ℕ) : ZMod 223410971650049) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (223410971650049 - 1) / 79 = 2827986982912 from by norm_num]
+      have hr : (6 : ZMod 223410971650049) ^ 2827986982912 = ((127811893302928 : ℕ) : ZMod 223410971650049) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq ozPrime15174209).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (223410971650049 - 1) / 15174209 = 14723072 from by norm_num]
+      have hr : (6 : ZMod 223410971650049) ^ 14723072 = ((77693563439547 : ℕ) : ZMod 223410971650049) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime436993 : Nat.Prime 436993 := by
+  refine lucas_primality 436993 (11 : ZMod 436993) ?_ (fun q hq hd => ?_)
+  · rw [show 436993 - 1 = 436992 from by norm_num]
+    reduce_mod_char
+  · have fac : 436993 - 1 = [2 ^ 8, 3 ^ 1, 569 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (436993 - 1) / 2 = 218496 from by norm_num]
+      have hr : (11 : ZMod 436993) ^ 218496 = ((436992 : ℕ) : ZMod 436993) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (436993 - 1) / 3 = 145664 from by norm_num]
+      have hr : (11 : ZMod 436993) ^ 145664 = ((152746 : ℕ) : ZMod 436993) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (436993 - 1) / 569 = 768 from by norm_num]
+      have hr : (11 : ZMod 436993) ^ 768 = ((28109 : ℕ) : ZMod 436993) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime153089 : Nat.Prime 153089 := by
+  refine lucas_primality 153089 (3 : ZMod 153089) ?_ (fun q hq hd => ?_)
+  · rw [show 153089 - 1 = 153088 from by norm_num]
+    reduce_mod_char
+  · have fac : 153089 - 1 = [2 ^ 9, 13 ^ 1, 23 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (153089 - 1) / 2 = 76544 from by norm_num]
+      have hr : (3 : ZMod 153089) ^ 76544 = ((153088 : ℕ) : ZMod 153089) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (153089 - 1) / 13 = 11776 from by norm_num]
+      have hr : (3 : ZMod 153089) ^ 11776 = ((139169 : ℕ) : ZMod 153089) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (153089 - 1) / 23 = 6656 from by norm_num]
+      have hr : (3 : ZMod 153089) ^ 6656 = ((108927 : ℕ) : ZMod 153089) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime219953 : Nat.Prime 219953 := by
+  refine lucas_primality 219953 (3 : ZMod 219953) ?_ (fun q hq hd => ?_)
+  · rw [show 219953 - 1 = 219952 from by norm_num]
+    reduce_mod_char
+  · have fac : 219953 - 1 = [2 ^ 4, 59 ^ 1, 233 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (219953 - 1) / 2 = 109976 from by norm_num]
+      have hr : (3 : ZMod 219953) ^ 109976 = ((219952 : ℕ) : ZMod 219953) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (219953 - 1) / 59 = 3728 from by norm_num]
+      have hr : (3 : ZMod 219953) ^ 3728 = ((186384 : ℕ) : ZMod 219953) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (219953 - 1) / 233 = 944 from by norm_num]
+      have hr : (3 : ZMod 219953) ^ 944 = ((147425 : ℕ) : ZMod 219953) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+theorem ozPrime1126159361 : Nat.Prime 1126159361 := by
+  refine lucas_primality 1126159361 (3 : ZMod 1126159361) ?_ (fun q hq hd => ?_)
+  · rw [show 1126159361 - 1 = 1126159360 from by norm_num]
+    reduce_mod_char
+  · have fac : 1126159361 - 1 = [2 ^ 10, 5 ^ 1, 219953 ^ 1].prod := by norm_num
+    rw [fac] at hd
+    obtain ⟨x, hx, hqx⟩ := (Prime.dvd_prod_iff hq.prime).mp hd
+    simp only [List.mem_cons, List.mem_nil_iff, or_false] at hx
+    rcases hx with rfl | rfl | rfl
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1126159361 - 1) / 2 = 563079680 from by norm_num]
+      have hr : (3 : ZMod 1126159361) ^ 563079680 = ((1126159360 : ℕ) : ZMod 1126159361) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq (by norm_num)).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1126159361 - 1) / 5 = 225231872 from by norm_num]
+      have hr : (3 : ZMod 1126159361) ^ 225231872 = ((886228325 : ℕ) : ZMod 1126159361) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+    · have heq := (Nat.prime_dvd_prime_iff_eq hq ozPrime219953).mp (hq.dvd_of_dvd_pow hqx)
+      subst heq
+      rw [show (1126159361 - 1) / 219953 = 5120 from by norm_num]
+      have hr : (3 : ZMod 1126159361) ^ 5120 = ((1021327799 : ℕ) : ZMod 1126159361) := by
+        push_cast
+        reduce_mod_char
+      rw [hr]
+      exact OMA.Unitary1052Sieve.lucasResidue_ne_one (by norm_num)
+
+set_option maxHeartbeats 12000000 in
+theorem killExtra64 {m e z : ℕ} {P : Finset ℕ}
+    (hP : ∀ p ∈ P, p.Prime ∧ p ≠ 2) (hz : z.Prime)
+    (hset : z ∈ ({13, 37, 61, 71, 79, 83, 97, 137, 139, 157, 173, 199, 229, 331} : Finset ℕ)) (hm : z = 13 ∨ m % 4 = 2)
+    (E : (2 ^ m + 1) * (1 + z ^ e) * ∏ p ∈ P, (p + 1) = 2 ^ (m + 1) * z ^ e * ∏ p ∈ P, p)
+    (he : e % 128 = 64) : False := by
+  obtain ⟨S1, _, S3, _, _, S6, S7, _⟩ := facts hP (prime_dvd_prime_pow hz) E
+  have hd : 1 + z ^ 64 ∣ 1 + z ^ e := one_add_pow_dvd_of_odd_mul (by omega)
+  simp only [Finset.mem_insert, Finset.mem_singleton] at hset
+  rcases hset with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 13 ^ 64).trans hd)
+    have g43 := S1 43 (by norm_num) (by norm_num) (by decide) 257 g257 (by norm_num)
+    have g11 := S1 11 (by norm_num) (by norm_num) (by decide) 43 g43 (by norm_num)
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 11 g11 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g1212165617153 := S7 1212165617153 ozPrime1212165617153 (by norm_num) (by decide) ((by norm_num : 1212165617153 ∣ 1 + 37 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 1212165617153 g1212165617153 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 61 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g1153 := S7 1153 (by norm_num) (by norm_num) (by decide) ((by norm_num : 1153 ∣ 1 + 71 ^ 64).trans hd)
+    have g577 := S1 577 (by norm_num) (by norm_num) (by decide) 1153 g1153 (by norm_num)
+    exact S6 17 (by norm_num) (by norm_num) (by decide) 577 g577 (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 79 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g4481 := S7 4481 (by norm_num) (by norm_num) (by decide) ((by norm_num : 4481 ∣ 1 + 83 ^ 64).trans hd)
+    exact S6 3 (by norm_num) (by norm_num) (by decide) 4481 g4481 (by norm_num)
+  · have g205441 := S7 205441 ozPrime205441 (by norm_num) (by decide) ((by norm_num : 205441 ∣ 1 + 97 ^ 64).trans hd)
+    have g739 := S1 739 (by norm_num) (by norm_num) (by decide) 205441 g205441 (by norm_num)
+    have g139 := S1 139 (by norm_num) (by norm_num) (by decide) 205441 g205441 (by norm_num)
+    exact absurd (S3 5 (by norm_num) (by norm_num) (by decide) 739 g739 139 g139 (by norm_num) (by norm_num)) (by norm_num)
+  · have g63361 := S7 63361 (by norm_num) (by norm_num) (by decide) ((by norm_num : 63361 ∣ 1 + 137 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    have g2437 := S1 2437 (by norm_num) (by norm_num) (by decide) 63361 g63361 (by norm_num)
+    have g23 := S1 23 (by norm_num) (by norm_num) (by decide) 2437 g2437 (by norm_num)
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 23 g23 5 g5 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 139 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 157 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 173 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 199 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g676931201 := S7 676931201 ozPrime676931201 (by norm_num) (by decide) ((by norm_num : 676931201 ∣ 1 + 229 ^ 64).trans hd)
+    exact S6 3 (by norm_num) (by norm_num) (by decide) 676931201 g676931201 (by norm_num)
+  · have g641 := S7 641 (by norm_num) (by norm_num) (by decide) ((by norm_num : 641 ∣ 1 + 331 ^ 64).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 641 g641 (by norm_num) (by norm_num)) (by norm_num)
+
+set_option maxHeartbeats 12000000 in
+theorem killExtra128 {m e z : ℕ} {P : Finset ℕ}
+    (hP : ∀ p ∈ P, p.Prime ∧ p ≠ 2) (hz : z.Prime)
+    (hset : z ∈ ({13, 37, 61, 71, 79, 83, 97, 137, 139, 157, 173, 199, 229, 331} : Finset ℕ)) (hm : z = 13 ∨ m % 4 = 2)
+    (E : (2 ^ m + 1) * (1 + z ^ e) * ∏ p ∈ P, (p + 1) = 2 ^ (m + 1) * z ^ e * ∏ p ∈ P, p)
+    (he : e % 256 = 128) : False := by
+  obtain ⟨S1, _, S3, _, _, S6, S7, _⟩ := facts hP (prime_dvd_prime_pow hz) E
+  have hd : 1 + z ^ 128 ∣ 1 + z ^ e := one_add_pow_dvd_of_odd_mul (by omega)
+  simp only [Finset.mem_insert, Finset.mem_singleton] at hset
+  rcases hset with rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl | rfl
+  · have g96769 := S7 96769 (by norm_num) (by norm_num) (by decide) ((by norm_num : 96769 ∣ 1 + 13 ^ 128).trans hd)
+    have g9677 := S1 9677 (by norm_num) (by norm_num) (by decide) 96769 g96769 (by norm_num)
+    have g5 := S1 5 (by norm_num) (by norm_num) (by decide) 96769 g96769 (by norm_num)
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 9677 g9677 5 g5 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 37 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g223410971650049 := S7 223410971650049 ozPrime223410971650049 (by norm_num) (by decide) ((by norm_num : 223410971650049 ∣ 1 + 61 ^ 128).trans hd)
+    exact S6 3 (by norm_num) (by norm_num) (by decide) 223410971650049 g223410971650049 (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 71 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g769 := S7 769 (by norm_num) (by norm_num) (by decide) ((by norm_num : 769 ∣ 1 + 79 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    have g11 := S1 11 (by norm_num) (by norm_num) (by decide) 769 g769 (by norm_num)
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 11 g11 5 g5 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 83 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 97 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g769 := S7 769 (by norm_num) (by norm_num) (by decide) ((by norm_num : 769 ∣ 1 + 137 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    have g11 := S1 11 (by norm_num) (by norm_num) (by decide) 769 g769 (by norm_num)
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 11 g11 5 g5 (by norm_num) (by norm_num)) (by norm_num)
+  · have g769 := S7 769 (by norm_num) (by norm_num) (by decide) ((by norm_num : 769 ∣ 1 + 139 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    have g11 := S1 11 (by norm_num) (by norm_num) (by decide) 769 g769 (by norm_num)
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 11 g11 5 g5 (by norm_num) (by norm_num)) (by norm_num)
+  · have g436993 := S7 436993 ozPrime436993 (by norm_num) (by decide) ((by norm_num : 436993 ∣ 1 + 157 ^ 128).trans hd)
+    have g1447 := S1 1447 (by norm_num) (by norm_num) (by decide) 436993 g436993 (by norm_num)
+    have g181 := S1 181 (by norm_num) (by norm_num) (by decide) 1447 g1447 (by norm_num)
+    have g13 := S1 13 (by norm_num) (by norm_num) (by decide) 181 g181 (by norm_num)
+    exact absurd (S3 7 (by norm_num) (by norm_num) (by decide) 13 g13 181 g181 (by norm_num) (by norm_num)) (by norm_num)
+  · have g153089 := S7 153089 ozPrime153089 (by norm_num) (by decide) ((by norm_num : 153089 ∣ 1 + 173 ^ 128).trans hd)
+    exact S6 3 (by norm_num) (by norm_num) (by decide) 153089 g153089 (by norm_num)
+  · have g1126159361 := S7 1126159361 ozPrime1126159361 (by norm_num) (by decide) ((by norm_num : 1126159361 ∣ 1 + 199 ^ 128).trans hd)
+    exact S6 3 (by norm_num) (by norm_num) (by decide) 1126159361 g1126159361 (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 229 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+  · have g257 := S7 257 (by norm_num) (by norm_num) (by decide) ((by norm_num : 257 ∣ 1 + 331 ^ 128).trans hd)
+    have g5 := (setup5 hP hz (by decide) E (by omega)).2.1
+    exact absurd (S3 3 (by norm_num) (by norm_num) (by decide) 5 g5 257 g257 (by norm_num) (by norm_num)) (by norm_num)
+
+theorem fullSieve {n z : ℕ} (h : Erdos1052.IsUnitaryPerfect n) (hz : z.Prime)
+    (hs : ∀ p, p.Prime ∧ p ≠ 2 ∧ p ^ 2 ∣ n ↔ p = z) (hz7 : 7 ≤ z)
+    (he32 : n.factorization z % 32 = 0) (hzall : z ∈ ({11, 13, 17, 19, 23, 37, 41, 53, 61, 71, 79, 83, 97, 137, 139, 157, 173, 199, 229, 257, 331} : Finset ℕ))
+    (hr : z ∈ ({11, 17, 19, 23, 41, 53, 257} : Finset ℕ) ∨ z = 13 ∨ padicValNat 2 n % 4 = 2) :
+    n.factorization z % 256 = 0 := by
+  obtain ⟨he64, hgood⟩ := exponent_sieve h hz hs hz7 he32 hzall
+  by_cases hseven : z ∈ ({11, 17, 19, 23, 41, 53, 257} : Finset ℕ)
+  · exact hgood hseven
+  have hzextra : z ∈ ({13, 37, 61, 71, 79, 83, 97, 137, 139, 157, 173, 199, 229, 331} : Finset ℕ) := by
+    simp only [Finset.mem_insert, Finset.mem_singleton] at hseven hzall ⊢
+    omega
+  obtain ⟨hzn, hsimp⟩ := simple_of_unique_repeated h.2.ne' hs
+  have hzpf : z ∈ n.primeFactors := Nat.mem_primeFactors.mpr ⟨hz, hzn, h.2.ne'⟩
+  obtain ⟨hP, E⟩ := kernel_balance_one h hzpf (by omega) hsimp
+  rw [Nat.factorization_def n Nat.prime_two] at E
+  have hm := hr.resolve_left hseven
+  have h64 := killExtra64 hP hz hzextra hm E
+  have h128 := killExtra128 hP hz hzextra hm E
+  let e := n.factorization z
+  have half128 : ∀ t : Fin 128, t.val % 64 = 0 → t.val ≠ 64 → t.val = 0 := by decide +kernel
+  have he128 : e % 128 = 0 := half128 ⟨e % 128, Nat.mod_lt _ (by decide)⟩
+    ((Nat.mod_mod_of_dvd e (by decide : 64 ∣ 128)).trans he64) h64
+  have half256 : ∀ t : Fin 256, t.val % 128 = 0 → t.val ≠ 128 → t.val = 0 := by decide +kernel
+  exact half256 ⟨e % 256, Nat.mod_lt _ (by decide)⟩
+    ((Nat.mod_mod_of_dvd e (by decide : 128 ∣ 256)).trans he128) h128
+
 theorem main : H1 → H2 → H3 → OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1.H2 := by
   rintro ⟨A1, h1⟩ ⟨A2, h2⟩ ⟨A3, h3⟩
   refine ⟨max 21 (max A1 (max A2 A3)),
     fun n h z hz hz7 hz2100 hS he32 c8 a6 a10 a14 a20 a28 a8 a16 a4096 U R => ?_⟩
-  have liftE := exponent_sieve h hz hS hz7 he32
+  have liftE := fullSieve h hz hS hz7 he32
   have he : n.factorization z % 8 = 0 := by omega
   by_cases hsmall : z < 61
   · by_cases h731 : z = 7 ∨ z = 31
@@ -6565,7 +7054,7 @@ theorem main : H1 → H2 → H3 → OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2
           · have hl4s : z ∈ ({23, 37, 41, 53} : Finset ℕ) := by
               simp only [Finset.mem_insert, Finset.mem_singleton]
               omega
-            exact (h2 n h z hz (by simp only [Finset.mem_insert, Finset.mem_singleton] at hl4s ⊢ <;> omega) hS (liftE (by simp only [Finset.mem_insert, Finset.mem_singleton] at hl4s ⊢ <;> omega)) a20 (a28 (by omega)) c2).trans
+            exact (h2 n h z hz (by simp only [Finset.mem_insert, Finset.mem_singleton] at hl4s ⊢ <;> omega) hS (liftE (by simp only [Finset.mem_insert, Finset.mem_singleton] at hl4s ⊢ <;> omega) (Or.inr (Or.inr c2))) a20 (a28 (by omega)) c2).trans
               ((le_max_left _ _).trans ((le_max_right _ _).trans (le_max_right _ _)))
         · by_cases c16 : padicValNat 2 n % 16 = 8
           · have hz43 : z = 43 := by
@@ -6583,7 +7072,7 @@ theorem main : H1 → H2 → H3 → OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2
           simp only [Finset.mem_insert, Finset.mem_singleton] at hl8 ⊢
           have hz' := hz
           interval_cases z <;> first | omega | (norm_num at hz')
-        exact (h1 n h z hz hl4 hS (liftE (by simp only [Finset.mem_insert, Finset.mem_singleton] at hl4 ⊢ <;> omega)) a6 a10 a14 a20 a28 a8 a16 a4096 U R).trans
+        exact (h1 n h z hz hl4 hS (liftE (by simp only [Finset.mem_insert, Finset.mem_singleton] at hl4 ⊢ <;> omega) (by simp only [Finset.mem_insert, Finset.mem_singleton] at hl4 ⊢ <;> omega)) a6 a10 a14 a20 a28 a8 a16 a4096 U R).trans
           ((le_max_left _ _).trans (le_max_right _ _))
   have hz61 : 61 ≤ z := by omega
   by_cases c : padicValNat 2 n % 2 = 1
@@ -6594,7 +7083,7 @@ theorem main : H1 → H2 → H3 → OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2
         by_contra hne
         exact a16 (by omega) (by omega) hne c16
       subst hz257
-      exact (h3 n h hS ((liftE (by decide)).2 (by decide)) c16).trans
+      exact (h3 n h hS (liftE (by decide) (Or.inl (by decide))) c16).trans
         ((le_max_right _ _).trans ((le_max_right _ _).trans (le_max_right _ _)))
     · have h0 := four_dvd_dead61 h hz hz61 (by omega) hS c4 (a8 (by omega)) c16
         (by simpa using R 4 (by simp)) (by simpa using R 5 (by simp)) (by simpa using R 6 (by simp))
@@ -6615,7 +7104,7 @@ theorem main : H1 → H2 → H3 → OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2
           (Finset.mem_insert_of_mem (Finset.mem_insert_of_mem (Finset.mem_insert_of_mem
             (Finset.mem_insert_of_mem hl90)))) c2).trans (le_max_left _ _)
       · have hmid := remaining_mid hz hz61 (by omega) hl90
-        exact (h2 n h z hz hmid hS (liftE (by simp only [Finset.mem_insert, Finset.mem_singleton] at hmid ⊢ <;> omega)) a20 (a28 (by omega)) c2).trans
+        exact (h2 n h z hz hmid hS (liftE (by simp only [Finset.mem_insert, Finset.mem_singleton] at hmid ⊢ <;> omega) (Or.inr (Or.inr c2))) a20 (a28 (by omega)) c2).trans
           ((le_max_left _ _).trans ((le_max_right _ _).trans (le_max_right _ _)))
 
 end OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R2
