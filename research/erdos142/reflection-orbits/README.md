@@ -112,4 +112,16 @@ Landman, Robertson and Culver use consecutive residue windows and coprime gaps i
 
 The standard-library Python checker directly tests every progression for 20,348,096 symmetric candidate sets across 826 parameter triples. It also enumerates actual reversal orbits among 9,625,862 unrestricted candidate sets across 615 triples and checks the finite tree calculations through moduli 16 and 9 at primes 2 and 3. The analytic conclusions follow from the proofs above. [Reproducible checker](verify.py)
 
-Three Lean files formalize parts of the argument. The first constructs the one-hole-per-block enumeration and proves the necessary parity of a reflection-invariant hitting set. The second proves the affine centering lemmas. The third proves equation (1) for holes satisfying the block enumeration hypotheses whenever $N\ge mk$. Each file imports Mathlib directly. The exact orbit counts and the density limits are proved in the manuscript. [Block enumeration and parity](Reflection.lean) · [Affine centering](Centering.lean) · [Residue-window theorem](Window.lean)
+### Checking the Lean proofs
+
+The formalization constructs the block enumeration and proves the parity obstruction, the centering lemmas, and equation (1) for hitting sets whenever $N\ge mk$. The converse proves that bounded monotone deficits and the residue equivalences force a hit in every progression in the stated interval range. The combined theorem `ProgressionReflection.hitting_iff_deficits_and_residues` gives both directions for an arbitrary $m$-element set. The orbit counts and density limits are proved in the manuscript. [Block enumeration and parity](Reflection.lean) · [Affine centering](Centering.lean) · [Residue windows](Window.lean) · [Converse](Converse.lean) · [Full characterization](Characterization.lean)
+
+The theorem `ProgressionReflection.symmetric_transversal_exists_iff` proves that a symmetric $m$-point hitting set exists precisely when an ordinary $m$-point hitting set exists and $N\equiv m\pmod2$. It extracts an admissible step from the ordinary hitting set and centers an affine witness. Both this theorem and the full characterization use only `propext`, `Classical.choice`, and `Quot.sound`. [Symmetric existence theorem](Symmetry.lean)
+
+The files were checked with Lean 4.33.1 and Mathlib commit `0df444a360eaa60ab8c11dca51a86af692955474`, as pinned by the [formal-conjectures checkout](https://github.com/google-deepmind/formal-conjectures/tree/9097e2f90e66d2f6244209cb1c07f7120d17ec53). From a configured Lake project with that Mathlib available, use Python 3 to run the command below, substituting the path to this published folder. The script compiles the sibling modules in dependency order into a fresh temporary directory and displays the axioms printed by Lean.
+
+```shell
+lake env python "/path/to/reflection-orbits/check_lean.py"
+```
+
+On systems that name the Python 3 executable `python3`, use `lake env python3` in the command above. [Lean build script](check_lean.py)
