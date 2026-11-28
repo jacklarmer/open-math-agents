@@ -46,3 +46,7 @@ The two standard-library Python programs check the revised counterexample family
 For the sequence starting with 3 and 5, `MO515847.counterexample` proves positivity, divergence for each real lattice spacing greater than 1, ratio limsup $1/2$, and exact minimum 2 at every prefix length $3j+2$. `SignedFibonacci.minimum_signed_sum` and `SignedFibonacci.minimum_interval` prove the exact minimum for every prefix and consecutive block with positive real seeds $A<B$. The manuscripts also give the arbitrary-discrepancy family and characterize every optimal Fibonacci signing.
 
 Both Lean files were kernel-checked with Lean 4.33.1 and Mathlib as pinned by formal-conjectures commit `9097e2f9`. Run `lake env lean` on each file in that environment. The axiom audits for the main results list `propext`, `Classical.choice`, and `Quot.sound`. [SignedSumsCounterexample.lean](SignedSumsCounterexample.lean) · [GeneralizedFibonacci.lean](GeneralizedFibonacci.lean)
+
+## The two prime examples
+
+For every fixed positive integer power of the successive primes, Baker and Wagner's published counting theorem gives an eventual minimum of zero on odd prefix lengths and one on even prefix lengths. The second example takes the smallest prime above each successive power of 9/5. Its prefixes have discrepancy at most three, while infinitely many integers are missing from all finite subset sums. The eventual bound of one remains open for this second example. [Prime powers](prime-powers.md) and [primes above powers of 9/5](exponential-primes.md).
