@@ -1,0 +1,74 @@
+Python 3.13.15, NumPy 2.5.3, Numba 0.68.0
+Verifier SHA-256 88151ce5aec9460dc5d10dcffb49b52ff3ac552731cde559147f920d3b9b37f8
+External input: r_5(115) <= 67. Coordinates are zero-based.
+Lower witness: 0xf3bd2e79de97308f53da7201e3def, 68 sites, all 1653 progressions checked.
+Fiber length 23: maximum 16, 619 maximizers.
+Fiber length 24: maximum 17, 40 maximizers.
+Selector controls: all 55 short-fiber APs rejected; AP-free five-site mask accepted.
+Positive control: sparse=0 size=2 total=67 verified=0x1e3de7525ce32ca96996d7ac8b79cf
+Positive control: sparse=2 size=2 total=68 verified=0x1da3b5cb2a8223bded51def6a8af6f
+Sparse size 0: 0 feasible capacity patterns up to reflection.
+Sparse size 1: 0 feasible capacity patterns up to reflection.
+Sparse size 2: 0 feasible capacity patterns up to reflection.
+Sparse size 3: 2 feasible capacity patterns up to reflection.
+BEGIN case 01/29 size=3 sparse=2 losses=00000
+PASS  case 01/29 size=3 sparse=2 losses=00000 no qualifying set
+BEGIN case 02/29 size=3 sparse=3 losses=00000
+PASS  case 02/29 size=3 sparse=3 losses=00000 no qualifying set
+Sparse size 4: 7 feasible capacity patterns up to reflection.
+BEGIN case 03/29 size=4 sparse=0 losses=00000
+PASS  case 03/29 size=4 sparse=0 losses=00000 no qualifying set
+BEGIN case 04/29 size=4 sparse=2 losses=00001
+PASS  case 04/29 size=4 sparse=2 losses=00001 no qualifying set
+BEGIN case 05/29 size=4 sparse=2 losses=00010
+PASS  case 05/29 size=4 sparse=2 losses=00010 no qualifying set
+BEGIN case 06/29 size=4 sparse=2 losses=01000
+PASS  case 06/29 size=4 sparse=2 losses=01000 no qualifying set
+BEGIN case 07/29 size=4 sparse=2 losses=10000
+PASS  case 07/29 size=4 sparse=2 losses=10000 no qualifying set
+BEGIN case 08/29 size=4 sparse=3 losses=00001
+PASS  case 08/29 size=4 sparse=3 losses=00001 no qualifying set
+BEGIN case 09/29 size=4 sparse=3 losses=01000
+PASS  case 09/29 size=4 sparse=3 losses=01000 no qualifying set
+Sparse size 5: 20 feasible capacity patterns up to reflection.
+BEGIN case 10/29 size=5 sparse=0 losses=00001
+PASS  case 10/29 size=5 sparse=0 losses=00001 no qualifying set
+BEGIN case 11/29 size=5 sparse=0 losses=00010
+PASS  case 11/29 size=5 sparse=0 losses=00010 no qualifying set
+BEGIN case 12/29 size=5 sparse=0 losses=00100
+PASS  case 12/29 size=5 sparse=0 losses=00100 no qualifying set
+BEGIN case 13/29 size=5 sparse=0 losses=01000
+PASS  case 13/29 size=5 sparse=0 losses=01000 no qualifying set
+BEGIN case 14/29 size=5 sparse=2 losses=00002
+PASS  case 14/29 size=5 sparse=2 losses=00002 no qualifying set
+BEGIN case 15/29 size=5 sparse=2 losses=00011
+PASS  case 15/29 size=5 sparse=2 losses=00011 no qualifying set
+BEGIN case 16/29 size=5 sparse=2 losses=00020
+PASS  case 16/29 size=5 sparse=2 losses=00020 no qualifying set
+BEGIN case 17/29 size=5 sparse=2 losses=01001
+PASS  case 17/29 size=5 sparse=2 losses=01001 no qualifying set
+BEGIN case 18/29 size=5 sparse=2 losses=01010
+PASS  case 18/29 size=5 sparse=2 losses=01010 no qualifying set
+BEGIN case 19/29 size=5 sparse=2 losses=02000
+PASS  case 19/29 size=5 sparse=2 losses=02000 no qualifying set
+BEGIN case 20/29 size=5 sparse=2 losses=10001
+PASS  case 20/29 size=5 sparse=2 losses=10001 no qualifying set
+BEGIN case 21/29 size=5 sparse=2 losses=10010
+PASS  case 21/29 size=5 sparse=2 losses=10010 no qualifying set
+BEGIN case 22/29 size=5 sparse=2 losses=11000
+PASS  case 22/29 size=5 sparse=2 losses=11000 no qualifying set
+BEGIN case 23/29 size=5 sparse=2 losses=20000
+PASS  case 23/29 size=5 sparse=2 losses=20000 no qualifying set
+BEGIN case 24/29 size=5 sparse=3 losses=00002
+PASS  case 24/29 size=5 sparse=3 losses=00002 no qualifying set
+BEGIN case 25/29 size=5 sparse=3 losses=00101
+PASS  case 25/29 size=5 sparse=3 losses=00101 no qualifying set
+BEGIN case 26/29 size=5 sparse=3 losses=01001
+PASS  case 26/29 size=5 sparse=3 losses=01001 no qualifying set
+BEGIN case 27/29 size=5 sparse=3 losses=01100
+PASS  case 27/29 size=5 sparse=3 losses=01100 no qualifying set
+BEGIN case 28/29 size=5 sparse=3 losses=02000
+PASS  case 28/29 size=5 sparse=3 losses=02000 no qualifying set
+BEGIN case 29/29 size=5 sparse=3 losses=11000
+PASS  case 29/29 size=5 sparse=3 losses=11000 no qualifying set
+PASS all 29 cases. Every 69-point five-AP-free set at N=117 contains at least 6 sites per residue mod 5.

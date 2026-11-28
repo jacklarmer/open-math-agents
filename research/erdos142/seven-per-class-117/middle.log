@@ -1,0 +1,19 @@
+Six-site search: 40 cases, 28,677,940,714 dense triples
+BEGIN 26/40 s=2 losses=20010 triples=251487320 domains=[40, 619, 10157, 27064]
+PASS 26/40 s=2 losses=20010 triples=251487320 domains=[40, 619, 10157, 27064] seconds=13.839
+BEGIN 27/40 s=3 losses=02001 triples=251487320 domains=[40, 619, 10157, 27064]
+PASS 27/40 s=3 losses=02001 triples=251487320 domains=[40, 619, 10157, 27064] seconds=13.423
+BEGIN 28/40 s=3 losses=02100 triples=251487320 domains=[40, 619, 10157, 27064]
+PASS 28/40 s=3 losses=02100 triples=251487320 domains=[40, 619, 10157, 27064] seconds=13.717
+BEGIN 29/40 s=0 losses=01001 triples=1105419485 domains=[619, 619, 2885, 10157]
+PASS 29/40 s=0 losses=01001 triples=1105419485 domains=[619, 619, 2885, 10157] seconds=9.996
+BEGIN 30/40 s=0 losses=01010 triples=1105419485 domains=[619, 619, 2885, 10157]
+PASS 30/40 s=0 losses=01010 triples=1105419485 domains=[619, 619, 2885, 10157] seconds=9.393
+BEGIN 31/40 s=0 losses=01100 triples=1105419485 domains=[619, 619, 2885, 10157]
+PASS 31/40 s=0 losses=01100 triples=1105419485 domains=[619, 619, 2885, 10157] seconds=9.729
+BEGIN 32/40 s=2 losses=12000 triples=1105419485 domains=[619, 619, 2885, 27064]
+PASS 32/40 s=2 losses=12000 triples=1105419485 domains=[619, 619, 2885, 27064] seconds=61.272
+BEGIN 33/40 s=2 losses=21000 triples=1105419485 domains=[619, 619, 2885, 27064]
+PASS 33/40 s=2 losses=21000 triples=1105419485 domains=[619, 619, 2885, 27064] seconds=61.045
+BEGIN 34/40 s=3 losses=12000 triples=1105419485 domains=[619, 619, 2885, 27064]
+PASS 34/40 s=3 losses=12000 triples=1105419485 domains=[619, 619, 2885, 27064] seconds=61.752

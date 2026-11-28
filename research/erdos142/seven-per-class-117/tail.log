@@ -1,0 +1,34 @@
+Six-site controls: short and endpoint-constrained long classes passed positive and negative examples.
+BEGIN case=0 s=2 losses=(0, 0, 0, 0, 0) A=[0,40)/40
+VERIFIED witness=0x1da3b5cb2a8223bded51def6a8af6f
+FOUND case=0 A=[0,40)/40 triples=990400 individually_compatible=153 seconds=3.690
+BEGIN case=35 s=2 losses=(0, 1, 0, 1, 1) A=[0,40)/40
+PASS case=35 A=[0,40)/40 triples=1172117800 individually_compatible=54263202 seconds=37.792
+BEGIN case=36 s=2 losses=(1, 0, 0, 1, 1) A=[0,40)/40
+PASS case=36 A=[0,40)/40 triples=1172117800 individually_compatible=62795392 seconds=39.186
+BEGIN case=37 s=3 losses=(0, 1, 1, 0, 1) A=[0,40)/40
+PASS case=37 A=[0,40)/40 triples=1172117800 individually_compatible=28602802 seconds=35.581
+BEGIN case=38 s=2 losses=(1, 1, 0, 0, 1) A=[0,160)/619
+PASS case=38 A=[0,160)/619 triples=1331716000 individually_compatible=70394958 seconds=53.178
+BEGIN case=38 s=2 losses=(1, 1, 0, 0, 1) A=[160,320)/619
+PASS case=38 A=[160,320)/619 triples=1331716000 individually_compatible=52289033 seconds=51.174
+BEGIN case=38 s=2 losses=(1, 1, 0, 0, 1) A=[320,480)/619
+PASS case=38 A=[320,480)/619 triples=1331716000 individually_compatible=53531976 seconds=51.494
+BEGIN case=38 s=2 losses=(1, 1, 0, 0, 1) A=[480,619)/619
+PASS case=38 A=[480,619)/619 triples=1156928275 individually_compatible=22148048 seconds=42.431
+BEGIN case=39 s=2 losses=(1, 1, 0, 1, 0) A=[0,160)/619
+PASS case=39 A=[0,160)/619 triples=1331716000 individually_compatible=40686244 seconds=51.704
+BEGIN case=39 s=2 losses=(1, 1, 0, 1, 0) A=[160,320)/619
+PASS case=39 A=[160,320)/619 triples=1331716000 individually_compatible=39578732 seconds=47.859
+BEGIN case=39 s=2 losses=(1, 1, 0, 1, 0) A=[320,480)/619
+PASS case=39 A=[320,480)/619 triples=1331716000 individually_compatible=26853637 seconds=49.943
+BEGIN case=39 s=2 losses=(1, 1, 0, 1, 0) A=[480,619)/619
+PASS case=39 A=[480,619)/619 triples=1156928275 individually_compatible=14168109 seconds=41.477
+BEGIN case=40 s=3 losses=(1, 1, 0, 0, 1) A=[0,160)/619
+PASS case=40 A=[0,160)/619 triples=1331716000 individually_compatible=46847851 seconds=45.286
+BEGIN case=40 s=3 losses=(1, 1, 0, 0, 1) A=[160,320)/619
+PASS case=40 A=[160,320)/619 triples=1331716000 individually_compatible=37324799 seconds=46.439
+BEGIN case=40 s=3 losses=(1, 1, 0, 0, 1) A=[320,480)/619
+PASS case=40 A=[320,480)/619 triples=1331716000 individually_compatible=26040154 seconds=42.016
+BEGIN case=40 s=3 losses=(1, 1, 0, 0, 1) A=[480,619)/619
+PASS case=40 A=[480,619)/619 triples=1156928275 individually_compatible=10557325 seconds=41.834

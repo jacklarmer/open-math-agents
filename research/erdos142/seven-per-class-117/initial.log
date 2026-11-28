@@ -1,0 +1,51 @@
+Six-site search: 40 cases, 28,677,940,714 dense triples
+BEGIN 01/40 s=2 losses=00003 triples=990400 domains=[40, 40, 619, 230225]
+PASS 01/40 s=2 losses=00003 triples=990400 domains=[40, 40, 619, 230225] seconds=1.664
+BEGIN 02/40 s=2 losses=00030 triples=990400 domains=[40, 40, 619, 230225]
+PASS 02/40 s=2 losses=00030 triples=990400 domains=[40, 40, 619, 230225] seconds=0.258
+BEGIN 03/40 s=3 losses=00003 triples=990400 domains=[40, 40, 619, 230225]
+PASS 03/40 s=3 losses=00003 triples=990400 domains=[40, 40, 619, 230225] seconds=0.258
+BEGIN 04/40 s=0 losses=00002 triples=15326440 domains=[40, 619, 619, 66206]
+PASS 04/40 s=0 losses=00002 triples=15326440 domains=[40, 619, 619, 66206] seconds=0.538
+BEGIN 05/40 s=0 losses=00020 triples=15326440 domains=[40, 619, 619, 66206]
+PASS 05/40 s=0 losses=00020 triples=15326440 domains=[40, 619, 619, 66206] seconds=0.529
+BEGIN 06/40 s=0 losses=00200 triples=15326440 domains=[40, 619, 619, 66206]
+PASS 06/40 s=0 losses=00200 triples=15326440 domains=[40, 619, 619, 66206] seconds=0.542
+BEGIN 07/40 s=2 losses=03000 triples=15326440 domains=[40, 619, 619, 106833]
+PASS 07/40 s=2 losses=03000 triples=15326440 domains=[40, 619, 619, 106833] seconds=1.787
+BEGIN 08/40 s=2 losses=30000 triples=15326440 domains=[40, 619, 619, 106833]
+PASS 08/40 s=2 losses=30000 triples=15326440 domains=[40, 619, 619, 106833] seconds=1.635
+BEGIN 09/40 s=3 losses=03000 triples=15326440 domains=[40, 619, 619, 106833]
+PASS 09/40 s=3 losses=03000 triples=15326440 domains=[40, 619, 619, 106833] seconds=1.669
+BEGIN 10/40 s=2 losses=00012 triples=16251200 domains=[40, 40, 10157, 66206]
+PASS 10/40 s=2 losses=00012 triples=16251200 domains=[40, 40, 10157, 66206] seconds=1.681
+BEGIN 11/40 s=2 losses=00021 triples=16251200 domains=[40, 40, 10157, 66206]
+PASS 11/40 s=2 losses=00021 triples=16251200 domains=[40, 40, 10157, 66206] seconds=1.612
+BEGIN 12/40 s=3 losses=00102 triples=16251200 domains=[40, 40, 10157, 66206]
+PASS 12/40 s=3 losses=00102 triples=16251200 domains=[40, 40, 10157, 66206] seconds=1.570
+BEGIN 13/40 s=2 losses=01002 triples=71432600 domains=[40, 619, 2885, 66206]
+PASS 13/40 s=2 losses=01002 triples=71432600 domains=[40, 619, 2885, 66206] seconds=7.326
+BEGIN 14/40 s=2 losses=01020 triples=71432600 domains=[40, 619, 2885, 66206]
+PASS 14/40 s=2 losses=01020 triples=71432600 domains=[40, 619, 2885, 66206] seconds=7.193
+BEGIN 15/40 s=2 losses=10002 triples=71432600 domains=[40, 619, 2885, 66206]
+PASS 15/40 s=2 losses=10002 triples=71432600 domains=[40, 619, 2885, 66206] seconds=7.165
+BEGIN 16/40 s=2 losses=10020 triples=71432600 domains=[40, 619, 2885, 66206]
+PASS 16/40 s=2 losses=10020 triples=71432600 domains=[40, 619, 2885, 66206] seconds=6.989
+BEGIN 17/40 s=3 losses=01002 triples=71432600 domains=[40, 619, 2885, 66206]
+PASS 17/40 s=3 losses=01002 triples=71432600 domains=[40, 619, 2885, 66206] seconds=7.048
+BEGIN 18/40 s=3 losses=01200 triples=71432600 domains=[40, 619, 2885, 66206]
+PASS 18/40 s=3 losses=01200 triples=71432600 domains=[40, 619, 2885, 66206] seconds=7.293
+BEGIN 19/40 s=0 losses=02000 triples=237176659 domains=[619, 619, 619, 27064]
+PASS 19/40 s=0 losses=02000 triples=237176659 domains=[619, 619, 619, 27064] seconds=7.397
+BEGIN 20/40 s=0 losses=00011 triples=251487320 domains=[40, 619, 10157, 10157]
+PASS 20/40 s=0 losses=00011 triples=251487320 domains=[40, 619, 10157, 10157] seconds=1.047
+BEGIN 21/40 s=0 losses=00101 triples=251487320 domains=[40, 619, 10157, 10157]
+PASS 21/40 s=0 losses=00101 triples=251487320 domains=[40, 619, 10157, 10157] seconds=1.056
+BEGIN 22/40 s=0 losses=00110 triples=251487320 domains=[40, 619, 10157, 10157]
+PASS 22/40 s=0 losses=00110 triples=251487320 domains=[40, 619, 10157, 10157] seconds=1.067
+BEGIN 23/40 s=2 losses=02001 triples=251487320 domains=[40, 619, 10157, 27064]
+PASS 23/40 s=2 losses=02001 triples=251487320 domains=[40, 619, 10157, 27064] seconds=12.655
+BEGIN 24/40 s=2 losses=02010 triples=251487320 domains=[40, 619, 10157, 27064]
+PASS 24/40 s=2 losses=02010 triples=251487320 domains=[40, 619, 10157, 27064] seconds=12.373
+BEGIN 25/40 s=2 losses=20001 triples=251487320 domains=[40, 619, 10157, 27064]
+PASS 25/40 s=2 losses=20001 triples=251487320 domains=[40, 619, 10157, 27064] seconds=12.799
