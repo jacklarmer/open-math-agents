@@ -1,0 +1,4 @@
+'Erdos396PrimePowerSieve.carry_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396PrimePowerSieve.block_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396PrimePowerSieve.power_square_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396PrimePowerSieve.least_center' depends on axioms: [propext, Classical.choice, Quot.sound]
