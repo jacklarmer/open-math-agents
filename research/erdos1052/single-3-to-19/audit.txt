@@ -1,0 +1,5 @@
+'E1052Residual.unitary_excludes_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E1052Support.seventeen_mem_of_balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E1052Support.seventeen_dvd_of_unitary19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E1052Leaf.leaf_product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'E1052Leaf.mersenne_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

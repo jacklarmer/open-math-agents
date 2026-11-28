@@ -1,0 +1,10 @@
+Checking BetaRefinement.lean
+'Erd1052BetaRefinement.parent131071' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.parent4194271' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.parent524287' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.parent1048573' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.alternate_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.exact_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.threshold_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.reaches_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erd1052BetaRefinement.uncorrected_is_above_two' depends on axioms: [propext, Classical.choice, Quot.sound]
