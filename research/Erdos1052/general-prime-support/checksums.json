@@ -1,0 +1,32 @@
+{
+  "r3_sha256": "405a8b199b761562dfb4366d644bffa907fe3ff86eeaf1eb2cacbc4ec38d3836",
+  "proofs": {
+    "PrimeSuccessors.lean": {
+      "sha256": "a3aa59208a8c2288f01684348257aac3429fe03c59c7aba69f3529d62587139a",
+      "theorems": [
+        "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.GenericCyclo.smooth_primeFactors_iff",
+        "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.GenericJoint.successor_card_partition",
+        "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.GenericJoint.branching_unitary"
+      ]
+    },
+    "AllExponents.lean": {
+      "sha256": "574666ca41f68ac4cbde82df7c1f41a67184551ad99014a35c4b414b8675e6c5",
+      "theorems": [
+        "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.GenericJoint.all_exponents_unitary"
+      ]
+    },
+    "SuccessorParity.lean": {
+      "sha256": "892fc6fade51470dfd2ec532e8d6f937e3eab27901fe02ec0bb5d5b9e6ee8334",
+      "theorems": [
+        "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.SuccessorParity.weighted_parity_of_unitary",
+        "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.SuccessorParity.nineteen_exponent_of_unitary"
+      ]
+    },
+    "DyadicExclusions.lean": {
+      "sha256": "f23719dc2172ebeaeb11dfb37bef814d8913b4b9ba59d6235ddd26e7b1bb2ef8",
+      "theorems": [
+        "OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H4_R1_H4_R1_H2_R3.DyadicCover.forbidden_unitary"
+      ]
+    }
+  }
+}
