@@ -1,0 +1,18 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-u",
+    "verify.py",
+    "--shard-triples",
+    "700000000"
+  ],
+  "single_core": true,
+  "max_dense_triples": 51326139063,
+  "max_shard_triples": 700000000,
+  "python": "3.13.15",
+  "numpy": "2.5.3",
+  "numba": "0.68.0",
+  "source_sha256": "131bfdd03b39904b8cfe6bd05b2b4b6dce9c5c6cfb3a21864cf7529a216ffbd8",
+  "start_utc": "2026-11-28T18:32:53.620465+00:00"
+}

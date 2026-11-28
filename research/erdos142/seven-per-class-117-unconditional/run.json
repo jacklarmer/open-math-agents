@@ -1,0 +1,20 @@
+{
+  "completion": "complete after resuming one unacknowledged shard",
+  "single_core": true,
+  "max_dense_triples": 51326139063,
+  "max_shard_triples": 700000000,
+  "source_sha256": "131bfdd03b39904b8cfe6bd05b2b4b6dce9c5c6cfb3a21864cf7529a216ffbd8",
+  "log_sha256": "31c0e8242ee7da119ccbff76484d6e89278fae8fb27b458515677ffb90461da1",
+  "partial_sha256": "5021fc80c5d5d0ebb74bd6773771cb0baa208127f21f0ae2cb2a8ad269f8b723",
+  "resume_sha256": "ae801b67ee2d4ae9c46e7fe41b200ba7b6d8e4312ea0ce967ddca4328a6beecd",
+  "initial_committed_triples": 39710515701,
+  "resumed_committed_triples": 11615623362,
+  "initial_start_utc": "2026-11-28T18:32:53.620465+00:00",
+  "resume_start_utc": "2026-11-28T19:19:12.960652+00:00",
+  "resume_end_utc": "2026-11-28T19:32:06.164238+00:00",
+  "resume_exit_code": 0,
+  "sum_logged_search_seconds": 2796.246,
+  "python": "3.13.15",
+  "numpy": "2.5.3",
+  "numba": "0.68.0"
+}

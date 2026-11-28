@@ -1,0 +1,20 @@
+{
+  "command": [
+    "python",
+    "-B",
+    "-u",
+    "verify.py",
+    "--shard-triples",
+    "700000000",
+    "68:516:619",
+    "69"
+  ],
+  "single_core": true,
+  "start_utc": "2026-11-28T19:19:12.960652+00:00",
+  "source_sha256": "131bfdd03b39904b8cfe6bd05b2b4b6dce9c5c6cfb3a21864cf7529a216ffbd8",
+  "partial_log_sha256": "5021fc80c5d5d0ebb74bd6773771cb0baa208127f21f0ae2cb2a8ad269f8b723",
+  "end_utc": "2026-11-28T19:32:06.164238+00:00",
+  "wall_seconds": 773.202,
+  "exit_code": 0,
+  "log_sha256": "ae801b67ee2d4ae9c46e7fe41b200ba7b6d8e4312ea0ce967ddca4328a6beecd"
+}
