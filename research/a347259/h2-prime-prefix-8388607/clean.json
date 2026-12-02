@@ -1,0 +1,35 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlibRevision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "theorem": "A347259.CappedTail.checked_through_8388607",
+  "upper": 8388607,
+  "registeredBlob": "ace1679d1231bfb0c00264172d977ba9141badc3",
+  "checks": [
+    {
+      "file": "OMAStatements/S_oeis_a347259.lean",
+      "sourceSha256": "2a945aef97f3ac9759fa9a180c8df7c8b0b33e89d368fd965257fc831659dbc0",
+      "exit": 0,
+      "seconds": 22.003,
+      "output": "OMAStatements/S_oeis_a347259.lean:27:8: warning: declaration uses `sorry`\n"
+    },
+    {
+      "file": "VerifiedH2.lean",
+      "sourceSha256": "af0c208c40de7b2c6dcd7d7f200537d89de2b4635ef6686b59ddd15482f67300",
+      "exit": 0,
+      "seconds": 48.099,
+      "output": "VerifiedH2.lean:216:49: warning: This simp argument is unused:\n  Nat.sub_zero\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [reverseOdds, pow_zero, Nat.sub_self, Nat.mul_zero, Nat.zero_add]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nVerifiedH2.lean:280:25: warning: This simp argument is unused:\n  ArithmeticFunction.cardFactors_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp [semiprimeFlag]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nVerifiedH2.lean:1055:27: warning: This simp argument is unused:\n  Nat.mul_add_mod\n\nHint: Omit it from the simp argument list.\n  [apply] simp [Nat.mul_add_div hp, Nat.div_eq_of_lt hj, Nat.mod_eq_of_lt hj]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nVerifiedH2.lean:1984:36: warning: exponent 262144 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\nVerifiedH2.lean:2016:31: warning: exponent 4194304 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n"
+    },
+    {
+      "file": "Audit.lean",
+      "sourceSha256": "34ad3a5f6d331aa6c5bf4a910e625027c8731e01f1491e77be689f2c7692513c",
+      "exit": 0,
+      "seconds": 22.86,
+      "output": "'A347259.CappedTail.checked_through_8388607' depends on axioms: [propext, Classical.choice, Quot.sound]\n'A347259.CappedTail.checked_tail' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+    }
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

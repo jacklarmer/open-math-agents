@@ -1,0 +1,31 @@
+OMAStatements/S_oeis_a347259.lean
+OMAStatements/S_oeis_a347259.lean:27:8: warning: declaration uses `sorry`
+
+VerifiedH2.lean
+VerifiedH2.lean:216:49: warning: This simp argument is unused:
+  Nat.sub_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [reverseOdds, pow_zero, Nat.sub_self, Nat.mul_zero, Nat.zero_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+VerifiedH2.lean:280:25: warning: This simp argument is unused:
+  ArithmeticFunction.cardFactors_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [semiprimeFlag]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+VerifiedH2.lean:1055:27: warning: This simp argument is unused:
+  Nat.mul_add_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mul_add_div hp, Nat.div_eq_of_lt hj, Nat.mod_eq_of_lt hj]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+VerifiedH2.lean:1984:36: warning: exponent 262144 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+VerifiedH2.lean:2016:31: warning: exponent 4194304 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold
+
+Audit.lean
+'A347259.CappedTail.checked_through_8388607' depends on axioms: [propext, Classical.choice, Quot.sound]
+'A347259.CappedTail.checked_tail' depends on axioms: [propext, Classical.choice, Quot.sound]

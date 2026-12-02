@@ -1,0 +1,37 @@
+{
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "excludedRepresentationCounts": [
+    41,
+    666,
+    1277,
+    2701
+  ],
+  "files": {
+    "OMAStatements/S_oeis_a347259.lean": "2a945aef97f3ac9759fa9a180c8df7c8b0b33e89d368fd965257fc831659dbc0",
+    "README.md": "2ec96c3fbc920fdc027fbc0d49e5c86b1be4c887f40d49202fc9ae43ae92ac69",
+    "VerifiedH2.lean": "af0c208c40de7b2c6dcd7d7f200537d89de2b4635ef6686b59ddd15482f67300",
+    "VerifiedH2.log": "34ad50f01788ee82969d1b0c4d7f107f82647bf63e0e27fa76c41aa6ac9f2a85",
+    "clean.json": "38844caccc39f9f61dfba5a94f03ee41f0c1ff63d90d148d72237cd50b2e66dd",
+    "replay.py": "6803035b297f7ac5b2528538d80a4ce7c969a5d7530d44e392f9e7bd360ddbeb"
+  },
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlibRevision": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "oddTail": {
+    "lowerInclusive": 262145,
+    "minimumWays": 2702,
+    "theorem": "A347259.CappedTail.checked_tail",
+    "upperInclusive": 8388607
+  },
+  "proof": "VerifiedH2.lean",
+  "proofSha256": "af0c208c40de7b2c6dcd7d7f200537d89de2b4635ef6686b59ddd15482f67300",
+  "receiptSha256": "38844caccc39f9f61dfba5a94f03ee41f0c1ff63d90d148d72237cd50b2e66dd",
+  "registeredStatementGitBlob": "ace1679d1231bfb0c00264172d977ba9141badc3",
+  "statement": "OMAStatements/S_oeis_a347259.lean",
+  "statementRevision": "aca367c00a471c292c8b05866d2da2f1425ba841",
+  "theorem": "A347259.CappedTail.checked_through_8388607",
+  "upperInclusive": 8388607
+}
