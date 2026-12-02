@@ -1,0 +1,2529 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mathlibDependencies": {
+    "plausible": "b7eb3304aeae834b12dda98993a37f6a41f6f0bb",
+    "LeanSearchClient": "5f4d51b81cbd3f6b32b156bfad9056621a040404",
+    "importGraph": "16f02aa7642864af59f1ff0e384a015994db9118",
+    "proofwidgets": "4be2e3d5087eeb272cf5a8853b8f9dd025ef5957",
+    "aesop": "3448c0bcc5ce01b2d1546e483ec3620e32df3d0e",
+    "Qq": "92c15be17b7caf78c2ad767ec40f89052d908d81",
+    "batteries": "4488d40d070b9700d4d5a6aa342f0d40c31b2a2d",
+    "Cli": "6130a47896ce867c6a4a55373441e59e565bad0f"
+  },
+  "registeredStatementRevision": "aca367c00a471c292c8b05866d2da2f1425ba841",
+  "radialSourceArchive": "https://github.com/jacklarmer/open-math-agents/releases/download/unitary-partition-lean-disproofs-c72dea756e1f/UnitaryPartitionRadialRH.zip",
+  "independentReplays": {
+    "radial": {
+      "receiptSha256": "b98e68071f47146045ade0b8d08315698436aef817d00d97efededeabe610db7",
+      "sourceArchiveSha256": "b7ca7214ee39927941ad2389ce8ec28c5b5711d8f42a7d7ede14ff0548133340",
+      "verifiedModules": 61
+    },
+    "native": {
+      "receiptSha256": "46d16b70031b61822eb7a29d31f1e1712e7f7b0d617f5a7daa96b08769b0c38b",
+      "snapshotSha256": "112ac3f6d792becc70d9d40227c1f0e1a9a178b12a218b659f721afd73206732",
+      "readbackSha256": "4803a936efa527c18792986f5876dceb9e076e37ff7e29d6e9f4134e07f38d1a",
+      "verifiedModules": 91
+    },
+    "positive-1": {
+      "receiptSha256": "d272af849b0a0e82472815cb0ba10b8935d174274165b1a82b40911fce96f190",
+      "sourceArchiveSha256": "c6e42d2b480944aaea0f5aeaed0ffd1fb2aa6b5b9a6d35cf18e40541817ded1b",
+      "verifiedModules": 19
+    }
+  },
+  "rootModules": [
+    "NativeQuarterGuards",
+    "ExactPositiveIff"
+  ],
+  "endpoints": [
+    "UnitaryPartition.rh_iff_first_quarter_error",
+    "UnitaryPartition.rh_iff_second_quarter_error",
+    "UnitaryPartition.Upper.first_positive_error_iff_rh",
+    "UnitaryPartition.Upper.second_positive_error_iff_rh"
+  ],
+  "exactGuards": [
+    "native_first_quarter_guard",
+    "native_second_quarter_guard",
+    "native_first_saddle_guard",
+    "native_second_saddle_guard",
+    "IndependentPositiveIff.unrestricted",
+    "IndependentPositiveIff.distinct"
+  ],
+  "modules": {
+    "DiscreteSaddle": {
+      "path": "DiscreteSaddle.lean",
+      "sha256": "511a5f07daebee46ee8e243a2d6168ba1f78c700fb557259b93bca2dd3414877",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "Saddle.discrete_saddle": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Saddle.peak_first": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "Saddle.peak_second": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoefficientHelpers": {
+      "path": "CoefficientHelpers.lean",
+      "sha256": "060fcde5b6fb2b3c314be51c3f52a89bf51296f34a7d24df4a715799ac114080",
+      "imports": [
+        "DiscreteSaddle"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "CauchyRadial": {
+      "path": "CauchyRadial.lean",
+      "sha256": "041e4dceee7a152f8ca13894a97b25080c43ec682affcb33b4baba22294588f1",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.hasSum_radial_prod": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FiniteRadial": {
+      "path": "FiniteRadial.lean",
+      "sha256": "465794393b92424afb5a6772158de9a22ee42c4ae1794f50694c4569928f381a",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.geom_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.polynomial_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.finite_plus_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MinusRadial": {
+      "path": "MinusRadial.lean",
+      "sha256": "5c15fd3b858030fbfd16426c372ad060bdbd360da856d0a958624c625336a503",
+      "imports": [
+        "CauchyRadial",
+        "FiniteRadial"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.finite_minus_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoeffStability": {
+      "path": "CoeffStability.lean",
+      "sha256": "b2acb071a94520af37d048aafdffad5cb11bea84a718acd176eb0739cdad0b20",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryCoeff.geom_monotone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryCoeff.plus_monotone": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryCoeff.geom_stable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryCoeff.plus_stable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryCoeff.plus_row_eq_poly": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DiagonalRadial": {
+      "path": "DiagonalRadial.lean",
+      "sha256": "4068cd09f57537b8c96aabdb6c2878b76b9579b4843318562301e3e25f5bbac7",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "PlusDiagonal": {
+      "path": "PlusDiagonal.lean",
+      "sha256": "f547836b787a110ef53cf79127d8640c0e56db8ba582fcf4b59ef2641b5cb926",
+      "imports": [
+        "CoeffStability",
+        "DiagonalRadial",
+        "FiniteRadial"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.plus_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "DiagonalProducts": {
+      "path": "DiagonalProducts.lean",
+      "sha256": "6f50c8630a1d8ad519bc58a937cce72a4a2404284838f37570bfb39b9b6572f5",
+      "imports": [
+        "MinusRadial",
+        "PlusDiagonal"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.minus_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OMAStatements.S_oeis_a301981": {
+      "path": "OMAStatements/S_oeis_a301981.lean",
+      "sha256": "05939d07d25e104d06a7325a9b6a3f24308347e1413ff3c44f453c70326e8b4e",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "RadialDefs": {
+      "path": "RadialDefs.lean",
+      "sha256": "c6519a08612f58ac1d6de03c868cdf964c1697534ffd41f9386d765c34955010",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "RadialMajorant": {
+      "path": "RadialMajorant.lean",
+      "sha256": "2cde0cf9d360a0ab274c00dfe884579f2d41cee2a684210ad64f4da97bab0cea",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.majorant_summable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialSummability": {
+      "path": "RadialSummability.lean",
+      "sha256": "b469d1a6631bfb0941aed5833faf029a17eba93908b88fc8a60ba300304b77ce",
+      "imports": [
+        "RadialDefs",
+        "RadialMajorant"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.summable_term": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.uniform_tsum_term_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.radialLog_isBigO_exp": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialContinuity": {
+      "path": "RadialContinuity.lean",
+      "sha256": "46f0be629166a4d732b7d27fdfd7b91b8fd84d361e3c82899ece95c5ceefdc08",
+      "imports": [
+        "RadialSummability"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.continuousOn_radialLog": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.radialLog_sub_double_isBigO_exp": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialRows": {
+      "path": "RadialRows.lean",
+      "sha256": "dc89df31b35ca05c99a95ee90d2396810ec9b614933d12c5e47fbe57dd45ea1f",
+      "imports": [
+        "RadialDefs"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.hasSum_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialEuler": {
+      "path": "RadialEuler.lean",
+      "sha256": "408d8e4c76c4c1c35b7f7262bb0019b7096d12982dd3ceac58b18e9a02a51ae3",
+      "imports": [
+        "RadialRows",
+        "RadialSummability"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.hasProd_minus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.log_tprod_minus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.tendsto_minus_Icc": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialSigned": {
+      "path": "RadialSigned.lean",
+      "sha256": "4cd2c0a387721a5f2f4672669c4bb49e283a99380ba0d14d9479550cffcc17f2",
+      "imports": [
+        "RadialDefs"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.log_tprod_plus_of_minus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialProducts": {
+      "path": "RadialProducts.lean",
+      "sha256": "b18468d597c83d47c99352835405c41176f0cc605c5a0af5374755564fa66065",
+      "imports": [
+        "RadialContinuity",
+        "RadialEuler",
+        "RadialSigned"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.hasProd_minus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.log_tprod_minus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.tendsto_minus_Icc": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.hasProd_plus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.log_tprod_plus": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.tendsto_plus_Icc": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "UnitaryConvolution": {
+      "path": "UnitaryConvolution.lean",
+      "sha256": "2e5eb67b5fb8b0184afc6318fa7cb0ae32a42f3df39d1d9c6867ef11dab26296",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartitions.squareWeight_mul_unitarySigma": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartitions.complex_convolution": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartitions.unitarySigma_le_sq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FirstRadial": {
+      "path": "FirstRadial.lean",
+      "sha256": "ec0615ffeefcc1dc41525afc925afb1b848ec7c458460ba117f597bd02ad737a",
+      "imports": [
+        "DiagonalProducts",
+        "OMAStatements.S_oeis_a301981",
+        "RadialProducts",
+        "UnitaryConvolution"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.native_minus_log_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MellinDouble": {
+      "path": "MellinDouble.lean",
+      "sha256": "fb224b1be9c381d2aee0e5ae4a70056c98ac7a7383f2040d26c4597591c97cf0",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.mellin_double": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.hasMellin_sub_double": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.mellin_sub_double_zeta_far": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PerturbedSaddle": {
+      "path": "PerturbedSaddle.lean",
+      "sha256": "3d9c416237082815a4a6ecef2ee0a501029c17f1073c05ee7768346f4e743ccf",
+      "imports": [
+        "DiscreteSaddle"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionCoefficientRH.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "Saddle.discrete_saddle_perturbed": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ZetaObstruction": {
+      "path": "ZetaObstruction.lean",
+      "sha256": "18099c84b259fce589991936122f5646b67133abbfcd4c677cc39b625c49aa50",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.no_midpoint_propagation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.zeta_ne_zero_negative_nonreal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.exists_mellin_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "HorizontalIdentity": {
+      "path": "HorizontalIdentity.lean",
+      "sha256": "f641133f84cd877572ccb1b26d38d8f4b478232643d26e93de9d7f8ccc434671",
+      "imports": [
+        "ZetaObstruction"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.eq_of_nonreal_continuation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.no_holomorphic_quotient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.eq_of_nonreal_continuation_above": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MellinContinuation": {
+      "path": "MellinContinuation.lean",
+      "sha256": "af2bc6b37c0e940227eaf13cfdc08b9c967b959b797828a236dfbbae10e90b90",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.mellin_continuation_of_power_remainder": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.mellin_continuation_of_log_remainder": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TransformRigidity": {
+      "path": "TransformRigidity.lean",
+      "sha256": "fb22806fcbf4f5701642f1982fda1d1146133208c90d83d12d51afe135070859",
+      "imports": [
+        "HorizontalIdentity",
+        "MellinContinuation"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.incompatible_mellin_identity": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PowerRigidity": {
+      "path": "PowerRigidity.lean",
+      "sha256": "a9b727ddda986c5e460bc53d1b3c652a88ebb241405b4334e3768b6f6341f560",
+      "imports": [
+        "TransformRigidity"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionCoefficientRH.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.incompatible_power_mellin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialRegularity": {
+      "path": "RadialRegularity.lean",
+      "sha256": "f049fb4ffe01517ae01e591d172e117e1a7d8d1128be32a85a7bc59c9edad9f0",
+      "imports": [
+        "RadialContinuity"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.locallyIntegrableOn_log": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.locallyIntegrableOn_log_sub_double": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.isBigO_log": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryRadial.isBigO_log_sub_double": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "OMAStatements.S_oeis_a301982": {
+      "path": "OMAStatements/S_oeis_a301982.lean",
+      "sha256": "51cdcf63d7e06fe86ff7fdd74c74d3b2bc4a34fb2a3e4b06f476b2bf5fa527c9",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "SecondRadial": {
+      "path": "SecondRadial.lean",
+      "sha256": "46b97ee8352b069398a377d0b28b251f20d9c4a017ee20a792c353893355af97",
+      "imports": [
+        "DiagonalProducts",
+        "OMAStatements.S_oeis_a301982",
+        "RadialProducts",
+        "UnitaryConvolution"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.native_plus_log_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LogMellin": {
+      "path": "LogMellin.lean",
+      "sha256": "fd91e45412e51b5536deaf5765a781dd7e66e75ac7e44a73de772365d7e746d7",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.hasSum_reciprocal": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.mellin_of_log_coefficients": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RadialRegroup": {
+      "path": "RadialRegroup.lean",
+      "sha256": "183c9d365d886ee44b9ce7f225828e559b3e0e7d5588a0a5c0cfe4eb2ca1fcbd",
+      "imports": [
+        "LogMellin",
+        "RadialSummability"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.hasSum_radialLog_regroup": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.hasSum_radialLog_coefficients": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SigmaSeries": {
+      "path": "SigmaSeries.lean",
+      "sha256": "65b1c0cdcc21cb757d3363158d5836b51f0c18a0b6fa145442515346c4181b1e",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.hasSum_pow_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.hasSum_sigma_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SquareLSeries": {
+      "path": "SquareLSeries.lean",
+      "sha256": "f7875df88f41d676b96b1b87b15c50ede5ed7d3eb9a6836c985029db3740bf43",
+      "imports": [
+        "UnitaryConvolution"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartitions.squareWeight_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartitions.unitarySigma_summable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartitions.lseries_unitary_mul_zeta": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "UnitaryMellin": {
+      "path": "UnitaryMellin.lean",
+      "sha256": "e06ebd30d4cadca7f2199d6629081be09699f22bfc084583a561a70b8a8ec022",
+      "imports": [
+        "RadialRegroup",
+        "SigmaSeries",
+        "SquareLSeries"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.unitary_mellin_far": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ZetaFactors": {
+      "path": "ZetaFactors.lean",
+      "sha256": "72412005c019317155c949e208935893b406353c1eb9e0cf134b78ebf89215c5",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionLeanSupplement.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.analyticAt_zeta_denominator": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.analyticAt_zeta_numerator": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.analyticAt_plus_factor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.plus_factor_ne_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoefficientZeroFree": {
+      "path": "CoefficientZeroFree.lean",
+      "sha256": "3c0c025d1b4b8ebb8fed510825480aca000789e3efb4eb200f73406f94d1bc25",
+      "imports": [
+        "CoefficientHelpers",
+        "FirstRadial",
+        "MellinDouble",
+        "PerturbedSaddle",
+        "PowerRigidity",
+        "RadialRegularity",
+        "SecondRadial",
+        "UnitaryMellin",
+        "ZetaFactors",
+        "ZetaObstruction"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionCoefficientRH.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.midpoint_obstruction_from": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.first_error_implies_zero_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_error_implies_zero_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RealAxisRH": {
+      "path": "RealAxisRH.lean",
+      "sha256": "bf77bf18f4810fe1547be933d91053b3096a49fdbcad1808d377a831419dc2c3",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (UnitaryPartitionCoefficientRH.zip)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.rh_of_nonreal_right_free": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CoefficientImpliesRH": {
+      "path": "CoefficientImpliesRH.lean",
+      "sha256": "cc7ce2b32b03b7fbb9160b35d4a5110f096dc16655a9e3e59961a341b86feb88",
+      "imports": [
+        "CoefficientZeroFree",
+        "RealAxisRH"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.first_error_implies_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_error_implies_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FiniteComplexInverse": {
+      "path": "FiniteComplexInverse.lean",
+      "sha256": "48c77cb9ef6007ee1ddcd1762ed4ce69b8700a17e588800e4d1250c8635aa7d8",
+      "imports": [
+        "CoeffStability"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryRadial.finite_minus_complex_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LatticeFourier": {
+      "path": "LatticeFourier.lean",
+      "sha256": "0bb32faf77f32354b0f78100ab094f3e72b44345f0f05f6eaac1191fe2070ec9",
+      "imports": [
+        "FirstRadial",
+        "SecondRadial"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native",
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.centeredSeries_integral": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeExtraction": {
+      "path": "NativeExtraction.lean",
+      "sha256": "5a220e859514a0a1f63710af6dd448bb09931e93e7bd531b42faa12995978412",
+      "imports": [
+        "LatticeFourier"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native",
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.first_fourier_coefficient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_fourier_coefficient": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.log_coefficient_bounds_of_fourier": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ComplexRows": {
+      "path": "ComplexRows.lean",
+      "sha256": "438c4bb787c41454690ac4dabab38ca98fff8a76129000fceb7facc11f7953a1",
+      "imports": [
+        "FiniteComplexInverse",
+        "NativeExtraction"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.first_complex_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.first_tilt_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_complex_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_tilt_product": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "CentralCumulants": {
+      "path": "CentralCumulants.lean",
+      "sha256": "20e08afe0a4276ef6f6b35b9092d511e339a96d380978b5710631f662157fd2c",
+      "imports": [
+        "ComplexRows"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.gaussian_of_log_moments": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ArcGeometry": {
+      "path": "ArcGeometry.lean",
+      "sha256": "3d2f1f355c4eec07ade75b012dbe5413aa6af46e79c2f48d2748cad8ea5af88a",
+      "imports": [],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.blockLoss_outer": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.blockLoss_central": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "EulerFactorNorm": {
+      "path": "EulerFactorNorm.lean",
+      "sha256": "f109a218e8d8770c47cd3c3c395a040ff846e2628299259303fb9cb2d3024778",
+      "imports": [],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.bernoulli_factor_norm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.geometric_factor_norm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "EulerBlocks": {
+      "path": "EulerBlocks.lean",
+      "sha256": "76fc5bb263fd2be7f0312161ce644b8fa2f53759344f495d5ef3d558cf5a2b5c",
+      "imports": [
+        "ArcGeometry",
+        "EulerFactorNorm",
+        "UnitaryConvolution"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.eulerFactor_norm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.block_product_norm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.eulerProduct_norm_le_block": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeArcDecay": {
+      "path": "NativeArcDecay.lean",
+      "sha256": "cecb3b51ba10c05e5ddfb00845845aeb090a6d09556c0cea83e847727a345a99",
+      "imports": [
+        "ComplexRows",
+        "EulerBlocks"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.native_inner_decay": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.native_outer_decay": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeLogPhases": {
+      "path": "NativeLogPhases.lean",
+      "sha256": "ce255c2afc31b30b41336850d4b351f54babb62be9cad0e0eaa12061de825c8e",
+      "imports": [
+        "ComplexRows"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.first_tilt_eq_exp_phase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_tilt_eq_exp_phase": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "TrueTilt": {
+      "path": "TrueTilt.lean",
+      "sha256": "556fe05e14f196a814e18eac5078b38cc28890a63c181716ebee38c08307d224",
+      "imports": [
+        "EulerBlocks"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.exists_inverse_cubic_tilts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.productMean_cubic_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.exists_product_tilts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.existsUnique_product_temperature": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.exists_exact_product_tilts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeMeanRow": {
+      "path": "NativeMeanRow.lean",
+      "sha256": "71c270648f2505b0e6995c954563f90897790b86872f69fc4e62bc5b7c8d1dd3",
+      "imports": [
+        "RadialDefs",
+        "TrueTilt"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.firstMomentTerm_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeMeanPhases": {
+      "path": "NativeMeanPhases.lean",
+      "sha256": "4dc2dfd3b6bff34a75431d71de13b0e9ff036518b6709685fea5460e4fd4b835",
+      "imports": [
+        "NativeLogPhases",
+        "NativeMeanRow"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.hasSum_phase_mean": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ExponentialMomentTransfer": {
+      "path": "ExponentialMomentTransfer.lean",
+      "sha256": "c0672a3e9246f470bb569bcd245ede46ab317947a422718b29049d04e7070958",
+      "imports": [],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.weighted_exp_moment": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "UnitaryMomentBounds": {
+      "path": "UnitaryMomentBounds.lean",
+      "sha256": "d909af3f2d20326e9ca050ed057d56c7910a7491bb75732f03b902052f6eaf39",
+      "imports": [
+        "ExponentialMomentTransfer",
+        "UnitaryConvolution"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.unitary_radial_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.unitary_weighted_moment": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "VarianceRow": {
+      "path": "VarianceRow.lean",
+      "sha256": "da646772b06f177afc6bf5dc5509ea5ac1f3c643cf50cccaceaa6cbfe193d4c9",
+      "imports": [],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.signed_geometric_variance_row": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeVariance": {
+      "path": "NativeVariance.lean",
+      "sha256": "c15e61b91e79cf3ef667c6fe1e47edddb2fd589eecedbce3e7e8e78b210e947c",
+      "imports": [
+        "EulerBlocks",
+        "RadialDefs",
+        "UnitaryMomentBounds",
+        "VarianceRow"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.absolute_moment_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.productVariance_quartic_lower": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.signed_variance_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.tendsto_productSD": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.standardized_cubic_tendsto_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeVariancePhases": {
+      "path": "NativeVariancePhases.lean",
+      "sha256": "a88a83eb3becf644ca7f34f29503fc7d7f2539bb0dca0e6e2cda16dd4c7ae65f",
+      "imports": [
+        "NativeLogPhases",
+        "NativeVariance"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.phase_variance_hasSum": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.phase_cubic_summable": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.standardized_phase_cubic_tendsto_zero": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "IntegralBounds": {
+      "path": "IntegralBounds.lean",
+      "sha256": "31f03f65821e59dfe1be1618d29964e60cb96eddf560dbd5b5523bc750ceae23",
+      "imports": [],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "SaddleArcs": {
+      "path": "SaddleArcs.lean",
+      "sha256": "241ff0015334f8b03ed5ef72ef06de0fbe6c23fa67b7728247fa4cce7ff000de",
+      "imports": [
+        "IntegralBounds",
+        "NativeExtraction"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.eventually_log_bounds_of_arcs": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeCentral": {
+      "path": "NativeCentral.lean",
+      "sha256": "8b4a75158d9035eae81dec88f40424d7889ad556bfeec2b92f16df628b453850",
+      "imports": [
+        "CentralCumulants",
+        "NativeArcDecay",
+        "NativeMeanPhases",
+        "NativeVariancePhases",
+        "SaddleArcs"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.native_gaussian_at_tilts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GaussianExtraction": {
+      "path": "GaussianExtraction.lean",
+      "sha256": "e0010d3ab656f56f2c851322a9304b8bb957910b25ebb6afa34ca600c98bc7fe",
+      "imports": [
+        "SaddleArcs"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.tendsto_scaled_mass_of_gaussian": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FourierEnvelope": {
+      "path": "FourierEnvelope.lean",
+      "sha256": "eeb994c574705f69fb2cfda51827e90096c5a1bf90b6d1f92cad6585b8ac429d",
+      "imports": [
+        "GaussianExtraction"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.tendsto_scaled_mass_of_arc_bounds": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeUpper": {
+      "path": "NativeUpper.lean",
+      "sha256": "ad3e1be107cdcad52283c4461dfe251b576ca0623022ac81faeaffdd3860968c",
+      "imports": [
+        "NativeExtraction"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native",
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.first_log_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_log_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SaddleErrorTransfer": {
+      "path": "SaddleErrorTransfer.lean",
+      "sha256": "93190cefa36e02270f0cce95df46399142137cf9f0b2085cf61f23ca23834f4d",
+      "imports": [
+        "DiscreteSaddle"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native",
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "SaddleExtraction.log_error_two_tilts": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "SaddleExtraction.log_error_isBigO_of_radial": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FourierPower": {
+      "path": "FourierPower.lean",
+      "sha256": "ee57326cb7cce67bcff8df6d60bdb255c45ef52be3594c8a710b56f1cb782a55",
+      "imports": [
+        "CoefficientZeroFree",
+        "NativeUpper",
+        "SaddleArcs",
+        "SaddleErrorTransfer"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.first_power_error_of_fourier_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_power_error_of_fourier_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.quarter_error_of_fourier_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "FourierGaussian": {
+      "path": "FourierGaussian.lean",
+      "sha256": "30d9ff7b90ef7543fe7549789d4eb8fae466f61f0a2710f684d6fe0387bdbcb6",
+      "imports": [
+        "FourierPower",
+        "GaussianExtraction"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.first_quarter_error_of_radial_gaussian": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.second_quarter_error_of_radial_gaussian": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeEnvelope": {
+      "path": "NativeEnvelope.lean",
+      "sha256": "4b4fa7600dea7a9071287968ad1eb91d6286c934c03c9c20dd10999c5c26f7b7",
+      "imports": [
+        "FourierEnvelope",
+        "FourierGaussian",
+        "NativeArcDecay"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.native_window_envelope": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.eventually_polynomial_scale": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.native_mass_of_pointwise": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "SaddleRatio": {
+      "path": "SaddleRatio.lean",
+      "sha256": "164ad8de7ce8fffab468386579c53793a5598cb3fd13d66a46fed9e4b17f585a",
+      "imports": [
+        "NativeEnvelope"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.relative_saddle_of_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeSaddle": {
+      "path": "NativeSaddle.lean",
+      "sha256": "6ce0f04e4cfef766f2710b702d58bfcd9b03befc6859cb3729d15ce5c0ef8b7a",
+      "imports": [
+        "NativeCentral",
+        "SaddleRatio",
+        "TrueTilt"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.native_local_mass": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.native_relative_saddle": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.registered_fourier_mass_floor": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.registered_quarter_error_of_radial": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GammaModel": {
+      "path": "GammaModel.lean",
+      "sha256": "9cf231d6beae6a0ea683110fc944d78e984dcf31708e5996f6236d6c28d0de21",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.continuousAt_gammaPoleModel": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.gammaPoleModel_hasMellin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.gammaPoleModel_error_le_one": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.gammaPoleModel_error_isBigO": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RegularSymbol": {
+      "path": "RegularSymbol.lean",
+      "sha256": "b1953e05a248a97bc5b057a054245b7e5cb5796083aaaf124e16096ab0269ac3",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.differentiableAt_regularSymbol": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.regularSymbol_eq": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "MellinNative": {
+      "path": "MellinNative.lean",
+      "sha256": "8a5a2f95e60a3ad013b7e23bcba4adf95569cf309632ee2912b9039c6c397ab8",
+      "imports": [
+        "GammaModel",
+        "MellinDouble",
+        "RadialRegularity",
+        "RegularSymbol",
+        "UnitaryMellin"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.continuousOn_unrestrictedError": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.unrestrictedError_hasMellin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "VerticalShift": {
+      "path": "VerticalShift.lean",
+      "sha256": "643c009af01b4fec504f05902a5cbf448da060d2e26905a5ffc31d12327a1bc1",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.shift_integral_strip": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ShiftedMellin": {
+      "path": "ShiftedMellin.lean",
+      "sha256": "99b1880f921edf8b59f1e97bac220f5d5e2788d54115ddf104c3d9cc8c61aea9",
+      "imports": [
+        "VerticalShift"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.radial_bound_of_mellin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeBounds": {
+      "path": "NativeBounds.lean",
+      "sha256": "3d728c94b3e8714f18a9dc6d5b0560272a7f7a7c79c53da374c0cc163bd883dc",
+      "imports": [
+        "CoefficientHelpers",
+        "FirstRadial",
+        "MellinNative",
+        "SecondRadial",
+        "ShiftedMellin"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.unrestricted_of_symbol_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.distinct_of_unrestricted": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.registered_bounds_of_symbol_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReciprocalZetaBase": {
+      "path": "ReciprocalZetaBase.lean",
+      "sha256": "d52aee5a217221ee21b2c731bd5de03266eccdfe53489d813990c03388ab99b3",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "ReciprocalZetaAnalytic": {
+      "path": "ReciprocalZetaAnalytic.lean",
+      "sha256": "15a5ad01a1f43f61e4c84fbc5865ba3f615215f89d3de76be88ee51d39fb8205",
+      "imports": [
+        "ReciprocalZetaBase"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "ReciprocalZeta": {
+      "path": "ReciprocalZeta.lean",
+      "sha256": "845c75c68eab91bca996ef188cfccd6f2055085febab46fa406d829d97f52384",
+      "imports": [
+        "ReciprocalZetaAnalytic"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.regularized_inv_zeta_strip": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.inv_zeta_double_strip": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ZetaLean.HardyZ": {
+      "path": "ZetaLean/HardyZ.lean",
+      "sha256": "21259011d07285653f190ba574140bed167e09f067c72d0bcc90446173dd9a21",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (ZetaZeroMellinObstruction.zip (in the Lean supplement))",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "HardyFirstZero.Spine": {
+      "path": "HardyFirstZero/Spine.lean",
+      "sha256": "970ee33563d6158b1a82ff29363de27b368fac1ce02662dbaedb166fbfb31e3d",
+      "imports": [
+        "ZetaLean.HardyZ"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (ZetaZeroMellinObstruction.zip (in the Lean supplement))",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "HardyFirstZero.Phase": {
+      "path": "HardyFirstZero/Phase.lean",
+      "sha256": "3496ef413b90d18d6b0423c65f8ed820f824ce90a1399ebcbe7841ed1f5149a2",
+      "imports": [
+        "HardyFirstZero.Spine"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (ZetaZeroMellinObstruction.zip (in the Lean supplement))",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "HardyFirstZero.EulerMaclaurin": {
+      "path": "HardyFirstZero/EulerMaclaurin.lean",
+      "sha256": "58885383c280cb9d8e8e5cb5adac0e0678c2bc74ac03a7f161adee9df52781df",
+      "imports": [
+        "HardyFirstZero.Phase"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (ZetaZeroMellinObstruction.zip (in the Lean supplement))",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {}
+    },
+    "ZetaNumeratorWide": {
+      "path": "ZetaNumeratorWide.lean",
+      "sha256": "5c4422a4efd6edbaa044b3edb1c689c6471fe0ae40190dc0398dcf186b04d8fd",
+      "imports": [
+        "HardyFirstZero.EulerMaclaurin"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.ZetaNumerator.zeta_em4": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.ZetaNumerator.norm_tail_wide": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ZetaNumeratorStrip": {
+      "path": "ZetaNumeratorStrip.lean",
+      "sha256": "02bf9b3161f01aa761c48c0fd74c7f9dcedec167f4ab8ec677c1858fe0429a45",
+      "imports": [
+        "ZetaNumeratorWide"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.zeta_numerator_strip": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReciprocalZetaProduct": {
+      "path": "ReciprocalZetaProduct.lean",
+      "sha256": "2662352bc5f151bb8fad2b6e21731ac73f26dcb0adeaa3a523c1a12041bff469",
+      "imports": [
+        "ReciprocalZeta",
+        "ZetaNumeratorStrip"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.norm_one_sub_two_cpow_le_two": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.zeta_quotient_strip": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GammaVertical": {
+      "path": "GammaVertical.lean",
+      "sha256": "9925179ad219d13b3418b630eec0719b40f2f7e88d9f2d814dd9aa605e6652e3",
+      "imports": [],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.norm_gamma_le_gamma_re": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.gamma_vertical_decay": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "GammaWeight": {
+      "path": "GammaWeight.lean",
+      "sha256": "556fa39512f3c924544bf89899503317f4c8837d36e5ddef010fd111091d70c3",
+      "imports": [
+        "GammaVertical"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.gamma_mul_polynomial_strip_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ReverseDecay": {
+      "path": "ReverseDecay.lean",
+      "sha256": "8f52e09528c9cf6b7dfc951d34a988f03784538f1ff2bb7762e3ecf9473b9924",
+      "imports": [
+        "GammaWeight",
+        "RegularSymbol"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.regularSymbol_decay_of_polynomial": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "RHRadial": {
+      "path": "RHRadial.lean",
+      "sha256": "05e70bed18a2c6dfd83b66ef93cf960614dcaa2e2777b62c54bb905426d2912d",
+      "imports": [
+        "NativeBounds",
+        "ReciprocalZetaProduct",
+        "ReverseDecay"
+      ],
+      "origin": "UnitaryPartitionRadialRH.zip (radial criterion)",
+      "verifiedBy": [
+        "radial",
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Reverse.registered_radial_bounds_of_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Reverse.registered_real_radial_bounds_of_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeQuarterCriterion": {
+      "path": "NativeQuarterCriterion.lean",
+      "sha256": "842581f39c88ff787af26a0b308d66380ab0b7232ed9ce23f84da9fcaa81765b",
+      "imports": [
+        "CoefficientImpliesRH",
+        "NativeSaddle",
+        "RHRadial"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.rh_iff_first_quarter_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.rh_iff_second_quarter_error": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativeQuarterGuards": {
+      "path": "NativeQuarterGuards.lean",
+      "sha256": "42cffe442f78cdd26ff3dfce1e0fc46a926e8028189063399e879bb855e22fb4",
+      "imports": [
+        "NativeQuarterCriterion"
+      ],
+      "origin": "Native coefficient extraction",
+      "verifiedBy": [
+        "native"
+      ],
+      "printedAxioms": {
+        "native_first_quarter_guard": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "native_second_quarter_guard": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "native_first_saddle_guard": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "native_second_saddle_guard": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauCutoff": {
+      "path": "LandauCutoff.lean",
+      "sha256": "7044476e74b3a2e7e0811facc3e5aaa921bd1f0554dd3002f3f558bcc7d3840f",
+      "imports": [],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.differentiable_largeRayMellin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.smallRayMellin_eq_sub_largeRay": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.smallRayMellin_power": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauSymbol": {
+      "path": "LandauSymbol.lean",
+      "sha256": "108cb9b2c82707edfad39ceaa77dd6a67dc7e7fb75b2766b5827297496a0f97f",
+      "imports": [
+        "RealAxisRH",
+        "RegularSymbol"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.differentiableOn_regularSymbol": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.real_mem_symbolDomain": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauGerm": {
+      "path": "LandauGerm.lean",
+      "sha256": "de8261ac2590d9ea79210bcd597eef3cd4af4373818b90dd2db5bd174cfc99f4",
+      "imports": [
+        "LandauCutoff",
+        "LandauSymbol"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.cutoffGerm_far": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.differentiableOn_cutoffGerm": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PositiveRadial": {
+      "path": "PositiveRadial.lean",
+      "sha256": "aad8f192da2b108dfcd7fe2d236bb89ff6100797942884bcfba10e5be239e696",
+      "imports": [
+        "CoefficientZeroFree"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Upper.positive_radial_of_positive_coefficients": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauEnvelope": {
+      "path": "LandauEnvelope.lean",
+      "sha256": "a184e11a89cb142918af5076fb8a67a9d646409507af39c24d24fb0eb5ac1b9a",
+      "imports": [
+        "PositiveRadial"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.global_radial_upper": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.measurable_envelope": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauMajorant": {
+      "path": "LandauMajorant.lean",
+      "sha256": "9e056deb185c89ebc51143b0e33c32f981816a74694c7df092eaee1d3041d11d",
+      "imports": [
+        "LandauEnvelope",
+        "RadialContinuity"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.exists_landauMajorant": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.measurable_radialLog": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.radialLog_sub_double_nonneg": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauCore": {
+      "path": "LandauCore.lean",
+      "sha256": "2621c95ffb51ff11ed10b0f2dc30199e117cc69ef7fafdb235028d032e1e719e",
+      "imports": [],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.hasDerivAt_mellinDeriv": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.landau_theorem": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauContinuation": {
+      "path": "LandauContinuation.lean",
+      "sha256": "b678d15b6ae56d72de2df75e9cc3668cc843d04283ae331075860cfbfe8380a1",
+      "imports": [
+        "LandauCore"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.positiveRay_continuation": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.positiveRay_no_uncancelled_pole": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauInversion": {
+      "path": "LandauInversion.lean",
+      "sha256": "b6ce5cfb60f1e1ab4d98c83c00716595444d906722263566925315aaa57a101d",
+      "imports": [],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.reciprocal_mellin_integrableOn": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.reciprocal_mellin_integrableOn_real": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.reciprocal_mellin_integral": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauMajorantTransform": {
+      "path": "LandauMajorantTransform.lean",
+      "sha256": "d2b083e35aac94545071badbfd8f6d5fa695bf492fc767f99c12f6dea1ff5011",
+      "imports": [
+        "LandauContinuation",
+        "LandauCutoff",
+        "LandauInversion",
+        "LandauMajorant"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.landauMajorant_transform_far": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Landau.reciprocal_majorant_transform_far": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "LandauObstruction": {
+      "path": "LandauObstruction.lean",
+      "sha256": "318c6053b56ede9a09f0dbc0a668fdf543e035f93b0d616b5a17fc0ebbfca0e2",
+      "imports": [
+        "HorizontalIdentity",
+        "LandauGerm",
+        "LandauMajorant",
+        "LandauMajorantTransform",
+        "ZetaFactors"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Landau.positive_radial_excludes_obstruction": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "NativePositiveData": {
+      "path": "NativePositiveData.lean",
+      "sha256": "735edd56d2da645c72050854d1025bffb0ff3c685b761b31ad499e0f99876e8d",
+      "imports": [
+        "NativeUpper",
+        "PositiveRadial",
+        "RHRadial"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Upper.first_far_mellin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.first_positive_radial": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.first_residue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.second_far_mellin": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.second_positive_radial": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.second_residue": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "UpperCoefficient": {
+      "path": "UpperCoefficient.lean",
+      "sha256": "c5f3603633498ccbd2d72704d9d473767f830c16587743445fda4235a20bf291",
+      "imports": [
+        "NativeUpper",
+        "RHRadial",
+        "SaddleErrorTransfer"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Upper.positive_error_of_radial_bound": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.registered_positive_coefficient_bounds_of_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "PositiveEquivalence": {
+      "path": "PositiveEquivalence.lean",
+      "sha256": "e52fbf363dd982f5592b06566b5eba50d4a1643071ebb3d455bee60c6ffc34a9",
+      "imports": [
+        "LandauObstruction",
+        "NativePositiveData",
+        "RealAxisRH",
+        "UpperCoefficient"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "UnitaryPartition.Upper.first_positive_error_iff_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.first_positive_error_implies_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.second_positive_error_iff_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "UnitaryPartition.Upper.second_positive_error_implies_rh": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    },
+    "ExactPositiveIff": {
+      "path": "ExactPositiveIff.lean",
+      "sha256": "9a898af96b434624f7b8e595bc5f09b76835bea7c3dec0e4a0c0f0895326a8db",
+      "imports": [
+        "PositiveEquivalence"
+      ],
+      "origin": "Positive-part coefficient criterion",
+      "verifiedBy": [
+        "positive-1"
+      ],
+      "printedAxioms": {
+        "IndependentPositiveIff.distinct": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "IndependentPositiveIff.unrestricted": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ]
+      }
+    }
+  }
+}
