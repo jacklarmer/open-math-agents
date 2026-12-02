@@ -1,0 +1,22 @@
+Conditional coefficient criteria for the Riemann hypothesis
+
+The two registered statements and the accepted project proof excerpts are covered by
+the project's Apache License, Version 2.0. Original project and rh-lab notices accompany
+this file. The registered A301981 and A301982 statements credit @max-otc, revision
+aca367c00a471c292c8b05866d2da2f1425ba841 of lefttosolve2/open-math-agents.
+The OEIS entries credit Václav Kotešovec for the proposed asymptotic formulas.
+
+The unchanged radial, Mellin and perturbation modules are drawn from @jacklarmer's
+two source archives listed in manifest.json. Their exact SHA-256 digests and the
+source archive for each imported module are recorded there. The numerical
+Hardy zero certificate in the larger base distribution has no import edge here.
+
+RealAxisRH.lean includes the real-axis negativity proof and two estimates from
+@mattdorman's accepted contribution, together with an adaptation of the reflection
+argument from @caa1982's port of Copyright 2026 Sky (@ChironTheCentaur).
+The new theorem works with nonreal points in the right half of the open strip.
+https://github.com/lefttosolve2/open-math-agents/pull/30358
+https://github.com/lefttosolve2/open-math-agents/pull/10298
+https://github.com/ChironTheCentaur/rh-lab-rh-criteria/blob/bfe38b294f3a12ee2eddbbe65423027c9b14015a/LeanClassics/Nyman.lean#L167-L191
+
+This distribution uses Mathlib under the Apache License, Version 2.0.
