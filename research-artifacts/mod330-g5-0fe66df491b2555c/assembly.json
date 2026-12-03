@@ -1,0 +1,175 @@
+{
+  "source": "Mod330Partial.lean",
+  "sha256": "40d870580534da9f91072b1cee2a710870a7b84ab41a2e8686b0344f4b8f9ffb",
+  "endpoints": [
+    "Mod330.projected_axis_profile",
+    "Mod330.exclude_global_five",
+    "Mod330.MidCRT.normalized_gcd_lt_eleven",
+    "Mod330.MidCRT.from_two_pivot_roots",
+    "Mod330.exists_bad_three",
+    "Mod330.registered_of_normalized_three",
+    "Mod330.TerminalCliques.collision_of_listed"
+  ],
+  "components": [
+    {
+      "source": "mod330-kernel/AxisEncoding.lean",
+      "sha256": "98418ab59c9c645988627b26f665ae065bd98a5e5ecb15bb1ff4a76ad68f3375"
+    },
+    {
+      "source": "mod330-kernel/AxisData.lean",
+      "sha256": "18d6d17d88a0746de78641e3cc8a7df73b6d4a4b395b09a494a56b97a636ca87"
+    },
+    {
+      "source": "mod330-kernel/AxisRows.lean",
+      "sha256": "00d2a7bd5ca9c336d8d4c3f3f710e207104cf82b867f30be16d1a391ab4fde2b"
+    },
+    {
+      "source": "mod330-kernel/AxisCover.lean",
+      "sha256": "3f271b3a8edfff88e08e5bcc1aebc33d56f349dbf5740202b3c798dcd9ebdd2e"
+    },
+    {
+      "source": "mod330-kernel/AxisProfiles.lean",
+      "sha256": "4aae98d5bf78b4cde78c9e0b2cf964f94a8d889702694cf663f525628951dc28"
+    },
+    {
+      "source": "mod330-kernel/Basic.lean",
+      "sha256": "f52f92b49276beb628aa22f99be6d5077939eec637321bade973f6ff77cdd602"
+    },
+    {
+      "source": "mod330-kernel/CapacityIff.lean",
+      "sha256": "f754b0352f11c511de4bb74c758d1ae6617ccccf355dac332874d84ce95c6876"
+    },
+    {
+      "source": "mod330-kernel/AxisLift.lean",
+      "sha256": "1fabdc4e937507372c7cfaa31aa543bc89c8193078d3d2faf18c6f2d19b7e764"
+    },
+    {
+      "source": "mod330-kernel/CrossGridCore.lean",
+      "sha256": "1165971180ff409de9dbe46c9519ee5e2913d8c048cc6f3669a20e5993138cf7"
+    },
+    {
+      "source": "mod330-kernel/GridArithmetic.lean",
+      "sha256": "5c92a4a8f611d5dec116401ef7017ddb9731cdad0390e5d623ec3b21f4393801"
+    },
+    {
+      "source": "mod330-kernel/Capacity.lean",
+      "sha256": "223168c3a8f0f3ee3fa2c91e909b3f3fb3db00e02164858fc7aa3c20fd07b83e"
+    },
+    {
+      "source": "mod330-kernel/RowCount.lean",
+      "sha256": "14db8b11678ab825a4e036565192233b585b37929313cdf8c8c30f1a97179bff"
+    },
+    {
+      "source": "mod330-kernel/Pruning.lean",
+      "sha256": "365b677d93abee509a8ef1d8889ba86f8632d27002f07f27f8b46d542f649e5a"
+    },
+    {
+      "source": "mod330-kernel/GridCapacity.lean",
+      "sha256": "c192b8df93db00dc61484e273887d999e4bccf41ad6231db7d067bfc283689bb"
+    },
+    {
+      "source": "mod330-kernel/GridClosure.lean",
+      "sha256": "82093237be1554ec19f6041ac433d85f4adcda54e90e9f823a519c6faf875939"
+    },
+    {
+      "source": "mod330-kernel/Generation.lean",
+      "sha256": "1f908faa4d0902569d892abb7c4fdaa8a4460a9576fe8751c901ebf8a397ed64"
+    },
+    {
+      "source": "mod330-kernel/Minority.lean",
+      "sha256": "2e22b1f22283517208f3aa634ac228488492d0dbcce700d30474b8d8c3a691df"
+    },
+    {
+      "source": "mod330-kernel/NormalizeUnit.lean",
+      "sha256": "3734fd7107886b8f96b5cba7366f472060276242c257d3b9781473b18f33cbd7"
+    },
+    {
+      "source": "mod330-kernel/Affine.lean",
+      "sha256": "74cc07c63e6908e8eadd82ca37ee61e883a7281dac78e6baee1ebd6af0ef90ab"
+    },
+    {
+      "source": "mod330-kernel/AffineMin.lean",
+      "sha256": "5490f4ec7ec824bccfcc64c54d61ca51a50425b7dbe91f1868eadebade3d319f"
+    },
+    {
+      "source": "mod330-kernel/GlobalPivot.lean",
+      "sha256": "0bfcf52bad4c1dde3578db20551981bc58d0983d1701e83533c17bbe3897a055"
+    },
+    {
+      "source": "mod330-kernel/CrossGrid.lean",
+      "sha256": "e612d04a5ad0cbe9dca38fd4ac5112a6b42e779d4ed4f1f5f7deca34cae2b369"
+    },
+    {
+      "source": "mod330-kernel/AxisEndpoint.lean",
+      "sha256": "991606d287e59dd9dba8096e35ac18f90ff1305e82c412af2f97ca4eca72c581"
+    },
+    {
+      "source": "mod330-kernel/LargeRootArithmetic.lean",
+      "sha256": "5d15c80820489cde7d160116ec7fd7236ccb104ac0864016be651cd12273ccef"
+    },
+    {
+      "source": "mod330-kernel/MidRoots.lean",
+      "sha256": "54f7936f5f1c20786649428af6af01b5c1e8e3f9e86ed325a0861b35f177a67a"
+    },
+    {
+      "source": "mod330-kernel/LargeRoots.lean",
+      "sha256": "973c9089c3b167c453276b9bc528bc5e0e65d88ecd64818036e01319c39a31a9"
+    },
+    {
+      "source": "mod330-kernel/ExcludeMid.lean",
+      "sha256": "1b04166aaaa3b2af74e3c6d79cab5e5429da35d707e27e080564d839a4ad140c"
+    },
+    {
+      "source": "mod330-kernel/OneRoot.lean",
+      "sha256": "834d2b05d7fadac4cab49769efdecafe54bdc44b60f23414b0d459ef03b7e117"
+    },
+    {
+      "source": "mod330-kernel/Coverage.lean",
+      "sha256": "90720450c353de3de861a1992dbace08f8cac17c6196eb9ea608ba9adf7d3232"
+    },
+    {
+      "source": "mod330-kernel/midcrt-audit/MidCRT.lean",
+      "sha256": "0e242ac0590e95939800715cf05e4af8eefed27bc2fea41eb912ce7b35b07fa2"
+    },
+    {
+      "source": "mod330-kernel/Frontier.lean",
+      "sha256": "da37b38b874f5dae58c2ee1e0b77114553f1c6110c137360a8679cf951617cb7"
+    },
+    {
+      "source": "mod330-kernel/Engine.lean",
+      "sha256": "534d9746ff969bec1b760342d934682742b1c97a7ea07275dde3f1a751c71fe3"
+    },
+    {
+      "source": "mod330-kernel/BitSupport.lean",
+      "sha256": "fa43590ace0a6e1bdad43c72316bd893ab335dfdceb07b853e3fe5dc22e76977"
+    },
+    {
+      "source": "mod330-kernel/RowSound.lean",
+      "sha256": "b41f31759039fd4919712a659fe9172a2b7417d4efd43b5fb1e724df1352996a"
+    },
+    {
+      "source": "mod330-kernel/Global.lean",
+      "sha256": "04e9338004d50d871d7465bf87ada52a4d1e533cd38e6be835c3d1648d7024c0"
+    },
+    {
+      "source": "mod330-kernel/InitialSound.lean",
+      "sha256": "e75265cb4e743210a662b432367b11aa63717977ce8341092c179631dfe4c805"
+    },
+    {
+      "source": "mod330-kernel/Endpoint.lean",
+      "sha256": "994a5ff2cdf355a7d0dc9cf994ba0a4a27a2f670171bb4eab7a24e63514b549e"
+    },
+    {
+      "source": "mod330-kernel/midcrt-audit/PivotRoots.lean",
+      "sha256": "3f5069ff7bc440552dfb3c21507af071cf90a80712dc1b623fdf6144c23d19ad"
+    },
+    {
+      "source": "mod330-kernel/TerminalCliques.lean",
+      "sha256": "9b3839b6a299bc4034740645c4ff596443916857a5fc02498b101c35e1b15e8f"
+    },
+    {
+      "source": "mod330-kernel/public-g5/ReleaseEntry.lean",
+      "sha256": "61b8d5bea2d09ebb4f844826b47eacc010b52295c89d7d74d4122740c885f376"
+    }
+  ]
+}

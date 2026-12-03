@@ -1,0 +1,50 @@
+{
+  "axioms": {
+    "Mod330.MidCRT.from_two_pivot_roots": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Mod330.MidCRT.normalized_gcd_lt_eleven": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Mod330.TerminalCliques.collision_of_listed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Mod330.exclude_global_five": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Mod330.exists_bad_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Mod330.projected_axis_profile": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Mod330.registered_of_normalized_three": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "consolidatedSHA256": "40d870580534da9f91072b1cee2a710870a7b84ab41a2e8686b0344f4b8f9ffb",
+  "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "leanCommit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+  "leanVersion": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "registeredSnapshot": "a6d715088157f9e88b5e3e8d7728c1863ac85f67",
+  "witnessCertificate": {
+    "profiles": 3432,
+    "sha256": "f65f8b845ef42756d6020a7a6a66724eb6c369570cac6e21e863aceb17943259",
+    "witnesses": 120
+  }
+}

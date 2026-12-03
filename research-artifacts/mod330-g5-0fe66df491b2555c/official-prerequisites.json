@@ -1,0 +1,23 @@
+{
+  "head": "a6d715088157f9e88b5e3e8d7728c1863ac85f67",
+  "id": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H1",
+  "module": "OMAReductions.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2",
+  "ancestors": [
+    {
+      "path": "reductions/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.lean",
+      "blob": "b0aacc90f68590e3b5a4bc7df443d77f720423f7"
+    },
+    {
+      "path": "reductions/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.lean",
+      "blob": "fdff8ccbff342615fd641c967c216672a100dd97"
+    },
+    {
+      "path": "reductions/Arxiv.2607.08366.min_modulus.R2.H2.R1.lean",
+      "blob": "11ef731c475c2a101281aa6e837041d82fb2b285"
+    },
+    {
+      "path": "reductions/Arxiv.2607.08366.min_modulus.R2.lean",
+      "blob": "55eca4930d9f2bb342288f427483c0ba2f3c1237"
+    }
+  ]
+}
