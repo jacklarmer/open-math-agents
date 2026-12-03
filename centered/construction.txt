@@ -1,0 +1,142 @@
+Graceful difference labelings for a four-cycle and odd circuits
+================================================================
+
+All circuits are consistently directed. A labeling uses each integer from
+1 to the number of vertices once. The label of an arc u -> v is f(v)-f(u).
+The labeling is graceful if those signed integers are pairwise distinct.
+
+Theorem. The disjoint union of C4 and any finite collection of odd circuits
+of pairwise distinct lengths at least 3 has a graceful difference labeling.
+The following construction also covers multisets subject to an explicit
+capacity condition. In particular, for every m >= 5 it covers C4 with any
+number t of copies of C_(2m+1) satisfying 1 <= t <= m.
+
+1. A flexible centered extension
+--------------------------------
+
+Suppose H has n vertices and a graceful difference labeling. To adjoin an
+odd circuit of length 2m+1, shift all its old labels by m+1. Define
+
+    L_j = m+1-j       (0 <= j <= m),
+    U_i = n+m+2+i     (0 <= i < m).
+
+These values and the translated interval of old vertex labels partition
+[1,n+2m+1]. For a permutation p of {0,...,m}, traverse the new circuit as
+
+    L_p(0), U_0, L_p(1), U_1, ..., L_p(m-1), U_(m-1), L_p(m).
+
+Write q=n+1 and S_i=i+p(i). The m upward arc labels are q+S_i, i=0,...,m-1.
+The m downward arc labels are -(q+S_i-1), i=1,...,m. The closing arc has
+label p(m)-p(0). Thus if the S_i are distinct, the nonclosing arc labels
+are distinct, have magnitudes at least n+1, and avoid every old difference.
+Reversing the order assigned to the vertices negates all new arc labels.
+
+For every 1 <= d <= m choose a permutation with |p(m)-p(0)|=d and distinct
+S_i. For d=m use the identity. For even m and d=1, rotate all m+1 ranks
+left by one. Otherwise d<m. Let k=m if m is odd, and k=m-1 if m is even.
+Rotate the initial k ranks left by t=m-d places and leave the rest fixed.
+Here k is odd and 0<t<k, and p(0)=t, p(m)=m. Within a rotated block of odd
+length k starting at zero, S_i is either 2i+t or 2i+t-k. Each expression
+is injective and they have opposite parity. These sums are at most 2k-2,
+while each fixed suffix sum is 2i >= 2k. For a full rotation by one the
+endpoints are p(0)=1 and p(m)=0, also giving d=1. This proves that either
+sign of any requested d is available, provided its sign avoids old labels
+and the proposed closure is smaller in magnitude than the new cross arcs.
+
+2. Four initial cores
+---------------------
+
+Include one copy of each among C3 and C5 that occurs in the requested
+multiset. Use the corresponding row. A parenthesized list gives the labels
+in cyclic order, and the right column contains every signed arc difference.
+
+Small cycles   Labeled circuits                           Differences
+none           (4,3,1,2)                                  -2,-1,1,2
+3              (5,1,7,2) (4,6,3)                         -5,-4,-3,1,2,3,6
+5              (1,8,6,5) (9,2,3,7,4)                    -7,-4,-3,-2,-1,1,4,5,7
+3 and 5        (4,11,2,8) (3,12,1) (5,9,6,7,10)          -11,-9,-5,-4,-3,1,2,3,4,6,7,9
+
+Let n be the order of this core (4,7,9,12 respectively). Directly from the
+table, for each 3 <= s < n at most s+2 core differences have magnitude <=s.
+At least s-2 signed integers from {-s,...,-1,1,...,s} therefore remain free.
+
+3. Prepare the largest odd circuit
+----------------------------------
+
+Write every remaining odd length as 2m+1. If none remain, the core answers
+the request. Otherwise let M be the largest m. When M <= n, retain the
+core and leave all the remaining circuits to Section 4. When M >= n+1,
+append one largest circuit as follows, using q=n+1 and m=M in Section 1.
+
+If M and q have opposite parity, choose p(i)=i. The positive cross labels
+are q+2i and the negative cross labels are -(q+2i+1), 0 <= i < M. The
+closing label +M is outside the old differences and has the opposite parity
+to the positive cross labels. In this entire block each cross magnitude
+occurs once.
+
+If M and q have the same parity, keep the identity apart from its last
+three entries. Replace [M-2,M-1,M] by [M,M-2,M-1]. The modified tail
+sums S_i are 2M-2, 2M-3, 2M-1, all distinct and larger than all unchanged
+sums, which are at most 2M-6. Every modified cross arc, before and after
+the change, has magnitude >= q+2M-5 > M, since M >= q >= 5. Thus each
+cross magnitude at most M is still used at most once, and its sign remains
+that of the identity construction. The new closing label +(M-1) is at
+least n and has parity opposite to q. It avoids all old differences and
+all positive cross labels, including the modified ones above M.
+
+In either case the result is a graceful labeling. For every n <= s <= M,
+at most n old differences, s-n cross differences, and one closing arc
+have magnitude at most s. At least s-1 of the 2s candidate signed integers
+remain free. For each 3 <= s < n the core's s-2 bound still holds, since
+all differences added here have magnitude at least n. If M <= n and no
+largest circuit was added, the core by itself has the same s-2 lower bound
+up to M (and at s=n there are n free signs).
+
+4. Assign the remaining signed closures
+---------------------------------------
+
+Let m_1 <= ... <= m_r be the remaining half-lengths, after the optional
+addition in Section 3. For every j, let F(m_j) be the number of free signed
+integers of magnitude 1 through m_j in the labeling obtained thus far,
+before appending any of these r circuits. If F(m_j) >= j for all j, a
+greedy procedure gives each of the r circuits a distinct closing label.
+Indeed, at most j-1 of its F(m_j) options have been assigned previously.
+This is the exact feasibility condition for this choice of starting block
+and nested sets of possible closures. Each closure can be realized using
+the permutation and orientation of Section 1. At the start of this step
+the labeled graph is already of order at least M. Thus each added cross
+arc is greater than M in magnitude. It misses all reserved closures and
+all differences of the previous graph. Induction proves gracefulness.
+
+A convenient sufficient condition is m_j >= j+2 for every j, since then
+F(m_j) >= m_j-2 >= j. With pairwise distinct requested odd lengths, C3
+and C5 are already in the core if requested, and the m_j are distinct
+integers at least 3. The sufficient condition follows. With repetitions
+one may instead use F itself. For example, with a bare C4 and t copies
+of length 2m+1, m>=5, Section 3 adds one copy, and F(m)>=m-1 suffices
+for the other t-1 whenever t<=m. Repeated triangles or short circuits
+can exhaust all closure options. The argument gives no general theorem
+for arbitrary multisets that fail its capacity condition.
+
+5. Reproduction and context
+---------------------------
+
+Python 3 standard library only. From this directory run
+
+    python centered.py --self-test
+    python centered.py 3 5 7 9 11 13 15
+
+The second command prints each directed circuit in cyclic order. The
+generator checks vertex coverage, component lengths, and all signed arc
+differences for every returned construction. The first command checks
+the flexible permutations for 1<=d<=m<=120, all 4,096 subsets of the odd
+lengths 3 through 25, all 1,225 unordered pairs of odd lengths 3 through
+99, 2,019 certified longer multisets, and 200 larger seeded samples.
+
+The 2019 survey of this specific conjecture proves the all-triangle and
+at-most-one-odd cases in Theorem 1, and uses centered extensions for even
+circuits in Lemmas 2 and 3. See the primary paper at
+https://arxiv.org/abs/1908.11300
+
+This proof and verifier are local mathematical work. The assigned general
+existence statement also quantifies over other mixed multiplicities.

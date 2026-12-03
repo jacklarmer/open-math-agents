@@ -1,0 +1,41 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "statementGitBlob": "6b39a76ff6039fc0c7738ea58161720e9b83c5c8",
+  "adaptedReductionGitBlob": "b339bb9da0db7eea882002184b1a87850aa21dfe",
+  "modules": {
+    "OMAStatements/S_arxiv_1908_11300": {
+      "sourceSha256": "23b4b69a34be3c53cf6e6b74c5fbcac455c9feebfb2dad909cddcf522c1361e7",
+      "objectSha256": "471ee992f7916e496ac12d28c6a290ac105ce69d98c99b7a37dc5b30c88feecf",
+      "seconds": 21.562,
+      "axioms": {}
+    },
+    "ThreeOddPump": {
+      "sourceSha256": "f7c35e901d916de3919b8cd3b8dfa95218bbb668087844311f30df7a388a2e24",
+      "objectSha256": "c4b39b9ea9d92b93ca0c8ecd760db39e13e67b805835d6acf9849493af10677d",
+      "seconds": 34.523,
+      "axioms": {
+        "pump": "[propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "ThreeOdd": {
+      "sourceSha256": "3ed01d6646a716c32c6f5b5d8d0bd0b6831a13bff0f5cd04d7eb1d371bbe5997",
+      "objectSha256": "91a1bec2bb6903e38b68d2b6aa2d20dca459862cf973c3d5cef389178a85edd6",
+      "seconds": 26.039,
+      "axioms": {
+        "add_two_odds": "[propext, Classical.choice, Quot.sound]",
+        "triple_long": "[propext, Classical.choice, Quot.sound]"
+      }
+    },
+    "Coverage": {
+      "sourceSha256": "2e486e55800ba7b737ffb016203bd61c184f202f6842456a52eb746133b18f0c",
+      "objectSha256": "dbee00676c43d8e38d57307307d8bd9946eaa27ec521ec3738338c340bf54abd",
+      "seconds": 23.144,
+      "axioms": {
+        "four_three_triangles": "[propext, Classical.choice, Quot.sound]",
+        "four_three_odd": "[propext, Classical.choice, Quot.sound]",
+        "four_three_odd_list": "[propext, Classical.choice, Quot.sound]"
+      }
+    }
+  }
+}

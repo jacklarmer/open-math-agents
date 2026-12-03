@@ -1,0 +1,145 @@
+{
+  "lean": {
+    "commit": "819816b2e0a3bf405af45ae5c7af2491d8f5bee6",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "version": "4.33.1"
+  },
+  "proofEndpointAxioms": {
+    "AffineCircuit.differences_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineCircuit.graceful": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineCircuit.old_mod": [
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineCircuit.successor_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "AffineCircuit.successor_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "CenteredExample.three_eleven_cycles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GDLConstruction.add_two_odds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GDLConstruction.four_three_odd": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GDLConstruction.four_three_odd_list": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GDLConstruction.four_three_triangles": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GDLConstruction.pump": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "GDLConstruction.triple_long": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OddCycleShell.crossing_abs": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OddCycleShell.crossing_band": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OddCycleShell.edge_formulas": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "OddCycleShell.extend_injective": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OddCycleShell.injective_iff": [
+      "Quot.sound",
+      "propext"
+    ],
+    "OddCycleShell.magnitude_injective": [
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "python": {
+    "affine/check_family.py": {
+      "arguments": [],
+      "output": [
+        "a=0  vertices=14  cycle multiplicities={4: 1, 5: 2}",
+        "a=1  vertices=212  cycle multiplicities={4: 1, 5: 2, 9: 2, 45: 4}",
+        "a=2  vertices=3974  cycle multiplicities={4: 1, 5: 2, 9: 2, 45: 4, 171: 2, 855: 4}",
+        "a=3  vertices=75452  cycle multiplicities={4: 1, 5: 2, 9: 2, 45: 4, 171: 2, 855: 4, 3249: 2, 16245: 4}",
+        "a=4  vertices=1433534  cycle multiplicities={4: 1, 5: 2, 9: 2, 45: 4, 171: 2, 855: 4, 3249: 2, 16245: 4, 61731: 2, 308655: 4}"
+      ]
+    },
+    "centered/centered.py": {
+      "arguments": [
+        "--self-test"
+      ],
+      "output": [
+        "7260  flexible permutations",
+        "     4  base cores",
+        "  4096  all distinct odd lengths from 3 through 25",
+        "  1225  all unordered odd pairs from 3 through 99",
+        "  2019  certified multisets of 3 to 6 longer odd cycles",
+        "   200  larger deterministic distinct-length samples"
+      ]
+    },
+    "three-odd/three_odd.py": {
+      "arguments": [],
+      "output": [
+        "Verified 2604 concrete constructions including repeated odd lengths."
+      ]
+    }
+  },
+  "registeredExample": "HasGDL [4, 11, 11, 11]",
+  "registeredOpenConjectureStub": "OMA.S_arxiv_1908_11300.main",
+  "registeredStatement": "OMAStatements/S_arxiv_1908_11300.lean",
+  "registeredThreeOddCase": "∀ ks : List ℕ, ks.length = 3 → (∀ k ∈ ks, 3 ≤ k ∧ k % 2 = 1) → HasGDL (4 :: ks)",
+  "sourceSha256": {
+    "OMAStatements/S_arxiv_1908_11300.lean": "23b4b69a34be3c53cf6e6b74c5fbcac455c9feebfb2dad909cddcf522c1361e7",
+    "affine/AffineCircuit.lean": "8e39979e5e6ee35a491a8b8f97b42adaf2c9f705b1201ca6ba3b1bf97d704738",
+    "affine/Construction.md": "90a262b5ec49d324460de2ace4ea6351cc5fe35d77c4ab59deb355af3c38cdc6",
+    "affine/check_family.py": "6d97b10fb2b83667d24093349d8e9ba2c468ce8004b9f6fac86dacdba2273023",
+    "affine/lean.log": "709689cc8f883a61a3c98ac2a358d25af5165dc207fe78270ec662b396fcdb33",
+    "centered/Example.lean": "ccfccd3b6f9a30d0c656e8f9ba90e8e68fe8f16b79fe28fd482b6bac72f5eda8",
+    "centered/centered.py": "cef4e150fd2c2269a3adc541536e4c36e04c9444a8e7fdf52163369a8d2bf88b",
+    "centered/construction.txt": "ec38524289ad110643d6d66c35b4422246e8815802cedab3bac8d1d995ccd767",
+    "shell/Reserve.lean": "1134774cc20e251c7eb19ba545eaf99dcc54b5651b5b3c1ebf36a502f00022d9",
+    "shell/Shell.lean": "680bb4b304cf7931a753a929368eda423e8c0c4cac72984da129f1f93d7f966b",
+    "three-odd/ThreeOddCircuits.md": "44dccef1205de3db830ed879da08d05d4f2587228695929c9df7a270be1b5ec1",
+    "three-odd/lean/Coverage.lean": "2e486e55800ba7b737ffb016203bd61c184f202f6842456a52eb746133b18f0c",
+    "three-odd/lean/ThreeOdd.lean": "3ed01d6646a716c32c6f5b5d8d0bd0b6831a13bff0f5cd04d7eb1d371bbe5997",
+    "three-odd/lean/ThreeOddPump.lean": "f7c35e901d916de3919b8cd3b8dfa95218bbb668087844311f30df7a388a2e24",
+    "three-odd/three_odd.py": "2b72ee0ea5ac6affd1076c72a80a31116bd09d3a0b4b44102b1438c09b24428b",
+    "three-odd/three_odd_small.json": "69a9e9715916798a3acbe14754c35f1a99fe96af4ab9ecf145f036b8d454fb0e"
+  }
+}

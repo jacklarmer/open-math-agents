@@ -1,0 +1,5 @@
+'AffineCircuit.old_mod' depends on axioms: [propext, Quot.sound]
+'AffineCircuit.successor_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AffineCircuit.successor_injective' depends on axioms: [propext, Quot.sound]
+'AffineCircuit.differences_injective' depends on axioms: [propext, Quot.sound]
+'AffineCircuit.graceful' depends on axioms: [propext, Classical.choice, Quot.sound]
