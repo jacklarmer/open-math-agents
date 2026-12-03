@@ -1,0 +1,3 @@
+'Mathoverflow467751.infinite_solutions_ncard_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mathoverflow467751.mathoverflow_467751' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]
