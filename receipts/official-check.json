@@ -1,0 +1,14 @@
+{
+  "axiomReport": "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "candidateSha256": "282aa29725931f699d6e28ab590317a5ad30327f1eea06114bb2c2b6185b0585",
+  "checkerSha256": "28dd2e8934f27c1029a5b8a24637c8c8082c22171a6688e9ca36c373f9854fcf",
+  "checkerSourceRevision": "a6d715088157f9e88b5e3e8d7728c1863ac85f67",
+  "exitCode": 0,
+  "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "parentBlob": "b0082e2c26e8592639a077d3a550f91b19683837",
+  "parentSha256": "0a583f956e1402fcb15eb23b8327138139f9bb68e035059746287bf3331d7676",
+  "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+  "seconds": 480.71,
+  "target": "OMA.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2_H1_R1.H1",
+  "verdict": "accepted"
+}

@@ -1,0 +1,25 @@
+{
+  "exit": 0,
+  "seconds": 23.34,
+  "target": "OMA.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2_H1_R1.H1",
+  "parentSha256": "0a583f956e1402fcb15eb23b8327138139f9bb68e035059746287bf3331d7676",
+  "sourceSha256": "256b812ecbf78f2873a3529b1da738bb9a88f7258d442863beadcceeec1ef6aa",
+  "objectSha256": "534769c0486ce804c1c85f0f23995d706af486801de6b15ba727c2829a4f5cc0",
+  "numericEvidence": {
+    "status": "finished",
+    "exit": 0,
+    "seconds": 454.4,
+    "peakMiB": 2845.8,
+    "workers": 4,
+    "bytes": 55630,
+    "source": "f7dbd86a847c6618b994e17ce28e1a13eb51c3f0b4cf2ce0980e5fd8dadc2b12",
+    "object": "543a51180615153d38af7dcb77e3004ad39ac58d8eb4b1ae8ee5973c60b9abfc",
+    "axioms": [
+      "'Mod110.Check.SixClosed.closed' depends on axioms: [propext, Quot.sound]"
+    ]
+  },
+  "kernelReports": [
+    "'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "logSha256": "2877b68aa29def6baa7d5c16fc515c4277cfad98a03bbd320028b8b5fbe097f1"
+}

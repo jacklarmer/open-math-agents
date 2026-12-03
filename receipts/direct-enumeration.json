@@ -1,0 +1,26 @@
+{
+  "source": "enumerate.cpp",
+  "sourceSha256": "fdb1d7518f4276110107deb062c1e1a812af70a208f39810f5d1c6dbf81d9d53",
+  "command": "enumerate",
+  "exit": 0,
+  "seconds": 0.335,
+  "completedUTC": "2026-12-03T11:11:45.055346+00:00",
+  "result": {
+    "modulus": 110,
+    "anchors": [
+      0,
+      1
+    ],
+    "enumerated": 5359095,
+    "collisionFreeAtAllSixCenters": 54084,
+    "coverAll110Differences": 54084,
+    "firstFullAfterCenter": [
+      20411,
+      24603,
+      6924,
+      1702,
+      419,
+      25
+    ]
+  }
+}

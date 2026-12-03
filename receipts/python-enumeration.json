@@ -1,0 +1,19 @@
+{
+  "arguments": [
+    "--all-six-sets",
+    "--detail"
+  ],
+  "counts": {
+    "first_full_1": 20411,
+    "first_full_2": 24603,
+    "first_full_3": 6924,
+    "first_full_4": 1702,
+    "first_full_5": 419,
+    "first_full_6": 25,
+    "full": 54084,
+    "six": 54084,
+    "some_single": 46906
+  },
+  "program": "enumeration/six_multiples.py",
+  "sha256": "6563cbc39ee098a6c013f0ad6ee4556e9ad72c7a66c4235c047934a1e5dadfd0"
+}

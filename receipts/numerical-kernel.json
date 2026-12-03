@@ -1,0 +1,13 @@
+{
+  "status": "finished",
+  "exit": 0,
+  "seconds": 454.4,
+  "peakMiB": 2845.8,
+  "workers": 4,
+  "bytes": 55630,
+  "source": "f7dbd86a847c6618b994e17ce28e1a13eb51c3f0b4cf2ce0980e5fd8dadc2b12",
+  "object": "543a51180615153d38af7dcb77e3004ad39ac58d8eb4b1ae8ee5973c60b9abfc",
+  "axioms": [
+    "'Mod110.Check.SixClosed.closed' depends on axioms: [propext, Quot.sound]"
+  ]
+}

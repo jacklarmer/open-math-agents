@@ -1,0 +1,318 @@
+{
+  "parentBlob": "b0082e2c26e8592639a077d3a550f91b19683837",
+  "parentSha256": "0a583f956e1402fcb15eb23b8327138139f9bb68e035059746287bf3331d7676",
+  "conditionalSha256": "2b50540a550cd132bc657a9364f7a14a4cd820f90735050a81fc4b40ac63f3c2",
+  "candidateSha256": "282aa29725931f699d6e28ab590317a5ad30327f1eea06114bb2c2b6185b0585",
+  "candidateBytes": 99442,
+  "sizeLimitBytes": 524288,
+  "numericCertificateSupplied": true,
+  "numericTheorem": "Mod110.Check.SixClosed.closed",
+  "relativeProofPath": "proofs/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H1.R1.H1.lean",
+  "target": "OMA.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2_H1_R1.H1",
+  "assembly": {
+    "entries": [
+      "SixClosed",
+      "SixChildWrapper"
+    ],
+    "imports": [
+      "OMAReductions.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2_H1_R1",
+      "Mathlib"
+    ],
+    "bytes": 99265,
+    "sizeLimitBytes": 524288,
+    "withinLimit": true,
+    "sha256": "5873a4ac02384f5a3a19245a06e92a56010b00a676f48f1edb034eee27bd9afd",
+    "modules": [
+      {
+        "module": "SixCheck",
+        "source": "root0/SixCheck.lean",
+        "sha256": "23a16c9d3d0b960ff4636d296c8a0b00d26349c2c2da3c7ca44bd7b2b66ce2a4",
+        "sourceBytes": 1566,
+        "renderedBytes": 1591,
+        "imports": [
+          "Init"
+        ],
+        "dependencies": [],
+        "declarations": 15,
+        "removed": {}
+      },
+      {
+        "module": "SixParts",
+        "source": "root0/SixParts.lean",
+        "sha256": "09ac8c85059495bb0ce7ca90e8385a837f0355777a82c12d864a8e66328218b8",
+        "sourceBytes": 1998,
+        "renderedBytes": 2019,
+        "imports": [
+          "SixCheck"
+        ],
+        "dependencies": [
+          "SixCheck"
+        ],
+        "declarations": 8,
+        "removed": {}
+      },
+      {
+        "module": "SixClosed",
+        "source": "root1/SixClosed.lean",
+        "sha256": "f7dbd86a847c6618b994e17ce28e1a13eb51c3f0b4cf2ce0980e5fd8dadc2b12",
+        "sourceBytes": 55630,
+        "renderedBytes": 54876,
+        "imports": [
+          "SixParts"
+        ],
+        "dependencies": [
+          "SixParts"
+        ],
+        "declarations": 215,
+        "removed": {
+          "axiomReports": 1
+        }
+      },
+      {
+        "module": "SixBasic",
+        "source": "root0/SixBasic.lean",
+        "sha256": "94918fa4dfaea469961bc5de980fc4a5446b1b4b3efa6d80f73683b3384c2d77",
+        "sourceBytes": 295,
+        "renderedBytes": 304,
+        "imports": [
+          "Mathlib"
+        ],
+        "dependencies": [],
+        "declarations": 3,
+        "removed": {}
+      },
+      {
+        "module": "SixBitSupport",
+        "source": "root0/SixBitSupport.lean",
+        "sha256": "7a7f097853ad3c64d4032c00535b1e2d7ac53a0be3088b45508c6781b7a2d58b",
+        "sourceBytes": 6674,
+        "renderedBytes": 6392,
+        "imports": [
+          "SixBasic"
+        ],
+        "dependencies": [
+          "SixBasic"
+        ],
+        "declarations": 19,
+        "removed": {
+          "localExponentOptions": 1,
+          "axiomReports": 3
+        }
+      },
+      {
+        "module": "SixDifference",
+        "source": "root0/SixDifference.lean",
+        "sha256": "f899ec71ab5cf3dd4cfb416d6d6fd972b11eb4c93ba4d095f98cbcbc2e9472de",
+        "sourceBytes": 4460,
+        "renderedBytes": 4244,
+        "imports": [
+          "SixBitSupport"
+        ],
+        "dependencies": [
+          "SixBitSupport"
+        ],
+        "declarations": 10,
+        "removed": {
+          "localExponentOptions": 1,
+          "axiomReports": 3
+        }
+      },
+      {
+        "module": "Basic",
+        "source": "root0/Basic.lean",
+        "sha256": "f52f92b49276beb628aa22f99be6d5077939eec637321bade973f6ff77cdd602",
+        "sourceBytes": 1664,
+        "renderedBytes": 1683,
+        "imports": [
+          "Mathlib"
+        ],
+        "dependencies": [],
+        "declarations": 6,
+        "removed": {}
+      },
+      {
+        "module": "SixEmbedding",
+        "source": "root0/SixEmbedding.lean",
+        "sha256": "ba666cc175e3094a1cd0672be565ff77edfeeb9193519524cb638913666fa7ab",
+        "sourceBytes": 1509,
+        "renderedBytes": 1417,
+        "imports": [
+          "Basic"
+        ],
+        "dependencies": [
+          "Basic"
+        ],
+        "declarations": 5,
+        "removed": {
+          "axiomReports": 4
+        }
+      },
+      {
+        "module": "GridArithmetic",
+        "source": "root0/GridArithmetic.lean",
+        "sha256": "5c92a4a8f611d5dec116401ef7017ddb9731cdad0390e5d623ec3b21f4393801",
+        "sourceBytes": 2024,
+        "renderedBytes": 1908,
+        "imports": [
+          "Basic"
+        ],
+        "dependencies": [
+          "Basic"
+        ],
+        "declarations": 5,
+        "removed": {
+          "axiomReports": 4
+        }
+      },
+      {
+        "module": "SixMultipleLift",
+        "source": "root0/SixMultipleLift.lean",
+        "sha256": "6ed51f7b6c32d8cb509263ebcb1286b686ad75d2c45dd15084bf9d50418e2e42",
+        "sourceBytes": 6303,
+        "renderedBytes": 6265,
+        "imports": [
+          "SixEmbedding",
+          "GridArithmetic"
+        ],
+        "dependencies": [
+          "SixEmbedding",
+          "GridArithmetic"
+        ],
+        "declarations": 11,
+        "removed": {
+          "axiomReports": 1
+        }
+      },
+      {
+        "module": "SixSupportBridge",
+        "source": "root0/SixSupportBridge.lean",
+        "sha256": "d8b92d023b16a027dcc680667807887afb4eb22e917553e8a5f2a7444636c59c",
+        "sourceBytes": 1908,
+        "renderedBytes": 1702,
+        "imports": [
+          "SixDifference",
+          "SixMultipleLift"
+        ],
+        "dependencies": [
+          "SixDifference",
+          "SixMultipleLift"
+        ],
+        "declarations": 5,
+        "removed": {
+          "axiomReports": 5
+        }
+      },
+      {
+        "module": "SixRows",
+        "source": "root0/SixRows.lean",
+        "sha256": "b5e67ab50e94ca2e75fe74a6bad152bf958dad0e54def30174010215373ca7c7",
+        "sourceBytes": 4503,
+        "renderedBytes": 4453,
+        "imports": [
+          "SixCheck",
+          "SixDifference",
+          "SixSupportBridge"
+        ],
+        "dependencies": [
+          "SixCheck",
+          "SixDifference",
+          "SixSupportBridge"
+        ],
+        "declarations": 7,
+        "removed": {
+          "axiomReports": 1
+        }
+      },
+      {
+        "module": "SixBaseRows",
+        "source": "root0/SixBaseRows.lean",
+        "sha256": "241323d1e18a11cbad86d41df4e897c586a02b780255a277a1eb5412f344c448",
+        "sourceBytes": 1023,
+        "renderedBytes": 1000,
+        "imports": [
+          "SixRows"
+        ],
+        "dependencies": [
+          "SixRows"
+        ],
+        "declarations": 2,
+        "removed": {
+          "axiomReports": 2
+        }
+      },
+      {
+        "module": "SixPools",
+        "source": "root0/SixPools.lean",
+        "sha256": "50ae388d415c734c534d7b9d776bb8540a789146666e66d56410f46fe3fe7cab",
+        "sourceBytes": 3382,
+        "renderedBytes": 3176,
+        "imports": [
+          "SixCheck",
+          "Mathlib.Data.Nat.Bitwise",
+          "Mathlib.Data.List.Basic"
+        ],
+        "dependencies": [
+          "SixCheck"
+        ],
+        "declarations": 10,
+        "removed": {
+          "axiomReports": 6
+        }
+      },
+      {
+        "module": "SixOrdered",
+        "source": "root0/SixOrdered.lean",
+        "sha256": "95fc61501185ab90d1010ac712aa78300e563f8b1651241ed43694188433780f",
+        "sourceBytes": 3571,
+        "renderedBytes": 3500,
+        "imports": [
+          "Mathlib"
+        ],
+        "dependencies": [],
+        "declarations": 2,
+        "removed": {
+          "axiomReports": 2
+        }
+      },
+      {
+        "module": "SixSemantics",
+        "source": "root0/SixSemantics.lean",
+        "sha256": "e877ca420a2665845cb1c610af1d188a16c26cfdaa22649432e32b3c6a76c23b",
+        "sourceBytes": 4019,
+        "renderedBytes": 3956,
+        "imports": [
+          "SixBaseRows",
+          "SixPools",
+          "SixOrdered",
+          "SixSupportBridge"
+        ],
+        "dependencies": [
+          "SixBaseRows",
+          "SixPools",
+          "SixOrdered",
+          "SixSupportBridge"
+        ],
+        "declarations": 4,
+        "removed": {
+          "axiomReports": 1
+        }
+      },
+      {
+        "module": "SixChildWrapper",
+        "source": "root0/SixChildWrapper.lean",
+        "sha256": "18e08137a18ef433fca2f108e8b34b73d4289a96a252dffa8c5480926137b891",
+        "sourceBytes": 723,
+        "renderedBytes": 668,
+        "imports": [
+          "OMAReductions.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2_H1_R1",
+          "SixSemantics"
+        ],
+        "dependencies": [
+          "SixSemantics"
+        ],
+        "declarations": 1,
+        "removed": {}
+      }
+    ]
+  }
+}
