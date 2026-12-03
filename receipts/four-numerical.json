@@ -1,0 +1,13 @@
+{
+  "module": "CompactNumericFourthFirst",
+  "status": "finished",
+  "exit_code": 0,
+  "wall_seconds": 489.862,
+  "peak_rss": 2031861760,
+  "limit_seconds": 1800,
+  "limit_mib": 7168,
+  "jobs": 3,
+  "log": "CompactNumericFourthFirst.log",
+  "source_sha256": "8af2295d06ba6f7d9a214f5dd971417ede56135aefec9595f2e66851d13cc213",
+  "olean_sha256": "2d580893f07d5e5f307139d898d0ccdefbdb6d9f2392980fa752cb5e6416c954"
+}

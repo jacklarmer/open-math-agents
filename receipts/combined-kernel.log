@@ -1,0 +1,3 @@
+'Mod330.UpstreamClosure.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod330.UpstreamClosure.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mod330.UpstreamClosure.original' depends on axioms: [propext, Classical.choice, Quot.sound]

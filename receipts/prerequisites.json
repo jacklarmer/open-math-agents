@@ -1,0 +1,26 @@
+[
+  {
+    "bytes": 7444,
+    "gitBlob": "55eca4930d9f2bb342288f427483c0ba2f3c1237",
+    "path": "reductions/Arxiv.2607.08366.min_modulus.R2.lean",
+    "sha256": "eb80ef434ea414810e858ab69446960cd0d77fbb167067b4c0aa4e248945b7f6"
+  },
+  {
+    "bytes": 10751,
+    "gitBlob": "11ef731c475c2a101281aa6e837041d82fb2b285",
+    "path": "reductions/Arxiv.2607.08366.min_modulus.R2.H2.R1.lean",
+    "sha256": "21c3b68dc09b4994e7cde2ac30f33ad485febc87012d48e9e79d699524e7c479"
+  },
+  {
+    "bytes": 5459,
+    "gitBlob": "fdff8ccbff342615fd641c967c216672a100dd97",
+    "path": "reductions/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.lean",
+    "sha256": "43a90a3ceffd5e0f53c1c9b6521b358c5b54c72e680e289bb4bf6d5b5a700665"
+  },
+  {
+    "bytes": 8551,
+    "gitBlob": "b0aacc90f68590e3b5a4bc7df443d77f720423f7",
+    "path": "reductions/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.lean",
+    "sha256": "25415050257f4a51b21a8d94635f2896f98eade7393bb2bd0738a0273137d462"
+  }
+]

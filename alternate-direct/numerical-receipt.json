@@ -1,0 +1,13 @@
+{
+  "module": "CompactNumericAffineFirst",
+  "status": "finished",
+  "exit_code": 0,
+  "wall_seconds": 1025.069,
+  "peak_rss": 2233069568,
+  "limit_seconds": 1800,
+  "limit_mib": 7168,
+  "jobs": 3,
+  "log": "CompactNumericAffineFirst.log",
+  "source_sha256": "f08849bcf794796e2e2c6268c6e623c218e3dae615b3ac68a8dedf393bdd8129",
+  "olean_sha256": "da537ce6c6bf2a132bd8034255454235f98ba7a19648f10599a54699aea6e299"
+}

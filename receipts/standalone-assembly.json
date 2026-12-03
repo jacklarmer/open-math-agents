@@ -1,0 +1,452 @@
+{
+  "registeredTarget": "OMA.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2.H1",
+  "candidate": "proofs/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H1.lean",
+  "imports": [
+    "OMAReductions.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2",
+    "Mathlib"
+  ],
+  "sourceSHA256": "bb4b74d4b2041c74dafe4935144e0e188939af4822a58aee04e4eb014ef45d80",
+  "bytes": 402455,
+  "byteLimit": 524288,
+  "reductionGitBlob": "b0082e2c26e8592639a077d3a550f91b19683837",
+  "reductionSHA256": "0a583f956e1402fcb15eb23b8327138139f9bb68e035059746287bf3331d7676",
+  "reductionBytes": 71037,
+  "upstreamCommit": "a6d715088157f9e88b5e3e8d7728c1863ac85f67",
+  "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "h2SourceSHA256": "21b826aeac669624bb59103ba72d5c1bffe0dc9958f0b38be8f5d13bec30b501",
+  "sharedModulesEmittedOnce": [
+    "Basic",
+    "GridArithmetic"
+  ],
+  "modules": [
+    {
+      "module": "SuffixScan",
+      "path": "mod330-color/SuffixScan.lean",
+      "sourceSHA256": "e06a0341c072ac3b050d06d7ce1d980fbe4174ad0f80f2088a9ce06b158e24e4"
+    },
+    {
+      "module": "OutsideScan",
+      "path": "mod330-color/OutsideScan.lean",
+      "sourceSHA256": "20f06896e5a789cbcea3a9c7f2be8edf37c9988ef400f838532efab0245e2f65"
+    },
+    {
+      "module": "CliqueKernel",
+      "path": "mod330-color/other/CliqueKernel.lean",
+      "sourceSHA256": "1095afd7c5e8f3f9c3c35a16b8b2718e511fa5cb87eb8d27f78c41c52d46da41"
+    },
+    {
+      "module": "CliqueGraph",
+      "path": "mod330-color/other/CliqueGraph.lean",
+      "sourceSHA256": "25f2db62192a84dac7df2083ea6834aeb63743edbe565a67fb7e90730e28fc5b"
+    },
+    {
+      "module": "OutsideModel",
+      "path": "mod330-color/OutsideModel.lean",
+      "sourceSHA256": "4c3b94de946f4c43d0b98a830ddb08412b2a4ec5b89cdb03ea64f9e285b5f9a2"
+    },
+    {
+      "module": "OutsideAffineModel",
+      "path": "mod330-color/OutsideAffineModel.lean",
+      "sourceSHA256": "811877b2a5b91f54c580185a3c73c7c4f7f417e17023d0cbe6da8b1c2403f979"
+    },
+    {
+      "module": "OutsideUnits",
+      "path": "mod330-kernel/OutsideUnits.lean",
+      "sourceSHA256": "5bbc0816f2f800afddf85deed1f4a80f57eccab42e29a1341a41c7a4d297590b"
+    },
+    {
+      "module": "Basic",
+      "path": "mod330-kernel/Basic.lean",
+      "sourceSHA256": "f52f92b49276beb628aa22f99be6d5077939eec637321bade973f6ff77cdd602"
+    },
+    {
+      "module": "Coverage",
+      "path": "mod330-kernel/Coverage.lean",
+      "sourceSHA256": "90720450c353de3de861a1992dbace08f8cac17c6196eb9ea608ba9adf7d3232"
+    },
+    {
+      "module": "OutsideAffineGuard",
+      "path": "mod330-kernel/OutsideAffineGuard.lean",
+      "sourceSHA256": "9c2a32411f66c6317483ab6defbe89bf401bae49b3514f81f72c8b8cde274d0a"
+    },
+    {
+      "module": "Generation",
+      "path": "mod330-kernel/Generation.lean",
+      "sourceSHA256": "1f908faa4d0902569d892abb7c4fdaa8a4460a9576fe8751c901ebf8a397ed64"
+    },
+    {
+      "module": "Minority",
+      "path": "mod330-kernel/Minority.lean",
+      "sourceSHA256": "2e22b1f22283517208f3aa634ac228488492d0dbcce700d30474b8d8c3a691df"
+    },
+    {
+      "module": "NormalizeUnit",
+      "path": "mod330-kernel/NormalizeUnit.lean",
+      "sourceSHA256": "3734fd7107886b8f96b5cba7366f472060276242c257d3b9781473b18f33cbd7"
+    },
+    {
+      "module": "Affine",
+      "path": "mod330-kernel/Affine.lean",
+      "sourceSHA256": "74cc07c63e6908e8eadd82ca37ee61e883a7281dac78e6baee1ebd6af0ef90ab"
+    },
+    {
+      "module": "AffineMin",
+      "path": "mod330-kernel/AffineMin.lean",
+      "sourceSHA256": "5490f4ec7ec824bccfcc64c54d61ca51a50425b7dbe91f1868eadebade3d319f"
+    },
+    {
+      "module": "GlobalPivot",
+      "path": "mod330-kernel/GlobalPivot.lean",
+      "sourceSHA256": "0bfcf52bad4c1dde3578db20551981bc58d0983d1701e83533c17bbe3897a055"
+    },
+    {
+      "module": "GridArithmetic",
+      "path": "mod330-kernel/GridArithmetic.lean",
+      "sourceSHA256": "5c92a4a8f611d5dec116401ef7017ddb9731cdad0390e5d623ec3b21f4393801"
+    },
+    {
+      "module": "Stabilizer",
+      "path": "mod330-kernel/Stabilizer.lean",
+      "sourceSHA256": "d7e0e6b9eed172fd07fd823f4927b6d4b548302a821c74377419fd5955bd1a3b"
+    },
+    {
+      "module": "CapacityIff",
+      "path": "mod330-kernel/CapacityIff.lean",
+      "sourceSHA256": "f754b0352f11c511de4bb74c758d1ae6617ccccf355dac332874d84ce95c6876"
+    },
+    {
+      "module": "Capacity",
+      "path": "mod330-kernel/Capacity.lean",
+      "sourceSHA256": "223168c3a8f0f3ee3fa2c91e909b3f3fb3db00e02164858fc7aa3c20fd07b83e"
+    },
+    {
+      "module": "OutsiderCapacity",
+      "path": "mod330-kernel/OutsiderCapacity.lean",
+      "sourceSHA256": "87f308d1a2bc5cca406274d2c29422fc09c5847d9575f4f6e5973b7b0226598e"
+    },
+    {
+      "module": "OutsideChildAffine",
+      "path": "mod330-kernel/OutsideChildAffine.lean",
+      "sourceSHA256": "d47ac66c2ebe2b2cc115f76deead25f4347985393feba4ffc0c802e4bef8f5cb"
+    },
+    {
+      "module": "OutsideTransfer",
+      "path": "mod330-kernel/OutsideTransfer.lean",
+      "sourceSHA256": "e72339e65f5e01644230dc638f57a35e4ba057c3bd13346ed1194011da2adbe8"
+    },
+    {
+      "module": "BitSupport",
+      "path": "mod330-kernel/BitSupport.lean",
+      "sourceSHA256": "fa43590ace0a6e1bdad43c72316bd893ab335dfdceb07b853e3fe5dc22e76977"
+    },
+    {
+      "module": "DifferenceSupport",
+      "path": "mod330-kernel/DifferenceSupport.lean",
+      "sourceSHA256": "3e0446c63e5353b6a6a10ca3791fda17659db6e89befad456876f22ba9fdfc39"
+    },
+    {
+      "module": "PairGraph",
+      "path": "mod330-color/PairGraph.lean",
+      "sourceSHA256": "8cdde8a7026f6b833e2251b5f555b40ab4f10a1949b825e983d77fc8cbff4706"
+    },
+    {
+      "module": "CliqueSoundFacts",
+      "path": "mod330-color/analysis/CliqueSoundFacts.lean",
+      "sourceSHA256": "b657af6cec3d1096f0997b9e2436883206cec328db675af09e11b121ff470294"
+    },
+    {
+      "module": "Frontier",
+      "path": "mod330-kernel/Frontier.lean",
+      "sourceSHA256": "da37b38b874f5dae58c2ee1e0b77114553f1c6110c137360a8679cf951617cb7"
+    },
+    {
+      "module": "Engine",
+      "path": "mod330-kernel/Engine.lean",
+      "sourceSHA256": "534d9746ff969bec1b760342d934682742b1c97a7ea07275dde3f1a751c71fe3"
+    },
+    {
+      "module": "Fast",
+      "path": "mod330-kernel/Fast.lean",
+      "sourceSHA256": "14b60f8bc5eb29ebd0639abe2e79d21b122095f947774f71b9b51576f52209cb"
+    },
+    {
+      "module": "RowCount",
+      "path": "mod330-kernel/RowCount.lean",
+      "sourceSHA256": "14db8b11678ab825a4e036565192233b585b37929313cdf8c8c30f1a97179bff"
+    },
+    {
+      "module": "Pruning",
+      "path": "mod330-kernel/Pruning.lean",
+      "sourceSHA256": "365b677d93abee509a8ef1d8889ba86f8632d27002f07f27f8b46d542f649e5a"
+    },
+    {
+      "module": "FastClass",
+      "path": "mod330-kernel/FastClass.lean",
+      "sourceSHA256": "9f49c66fb62a90cc1955cc914aa5702820cb544afa9fbf20a4f0bd2daf59a205"
+    },
+    {
+      "module": "OutsideMask",
+      "path": "mod330-kernel/OutsideMask.lean",
+      "sourceSHA256": "00cd120789e4fac80973a295fd323968a1f493517ef2e58ab3f085785de053b2"
+    },
+    {
+      "module": "PackingSound",
+      "path": "mod330-color/other/PackingSound.lean",
+      "sourceSHA256": "1688a4530269e46e7bce83ae881294c98188124f64170a083e9e6f03d10fdebd"
+    },
+    {
+      "module": "OutsidePrefix",
+      "path": "mod330-kernel/OutsidePrefix.lean",
+      "sourceSHA256": "907b514fde99f969373cf88db37bd049de3482d2a37ec5b893a44a7fdb479e94"
+    },
+    {
+      "module": "OutsideAffineCount",
+      "path": "mod330-kernel/OutsideAffineCount.lean",
+      "sourceSHA256": "94b0fdb9bbc75e51f885efb165d1c713aaf073463f6b7b941d8078f4c83eb4ac"
+    },
+    {
+      "module": "ChildCross",
+      "path": "mod330-kernel/ChildCross.lean",
+      "sourceSHA256": "e20edeef684246304010b4a2f39af77be284efec4fe2cdfab0f588263313decc"
+    },
+    {
+      "module": "CliqueForward",
+      "path": "mod330-color/other/CliqueForward.lean",
+      "sourceSHA256": "d619105ab678ab248de351692859ffd7fd5e86bfc7f0f4d9e658f61e03a6ae2a"
+    },
+    {
+      "module": "CliqueQuadSort",
+      "path": "mod330-color/other/CliqueQuadSort.lean",
+      "sourceSHA256": "e8285113c4a7405aa2a34d514b9ac17f1bf1fa5e52b24dceb5d0c922b501cf3b"
+    },
+    {
+      "module": "CliqueSoundRows",
+      "path": "mod330-color/analysis/CliqueSoundRows.lean",
+      "sourceSHA256": "588655c51df1af3310446282e2cf50ce8bc287523d1a8f21f5764704ae0dadc4"
+    },
+    {
+      "module": "CliqueSoundMasks",
+      "path": "mod330-color/analysis/CliqueSoundMasks.lean",
+      "sourceSHA256": "dd59e252f10091fecff28a15164be98536fc3596e6836fef6582f912e7f018b2"
+    },
+    {
+      "module": "FastBits",
+      "path": "mod330-kernel/FastBits.lean",
+      "sourceSHA256": "67ca00fcb488b545b33507b04afdf95f887825b7789fe83487f271141c8f0382"
+    },
+    {
+      "module": "CliqueSound",
+      "path": "mod330-color/other/CliqueSound.lean",
+      "sourceSHA256": "706edecb162460d0a5d86e35d07b09b3f25be9b61b167753958eb1af03c167a3"
+    },
+    {
+      "module": "CliqueBoardSound",
+      "path": "mod330-color/other/CliqueBoardSound.lean",
+      "sourceSHA256": "d47773a455c2246d06ebc6f47f258cd61f112f53b7dec1b00aa917ee9f81d2a6"
+    },
+    {
+      "module": "CliqueSoundBoard",
+      "path": "mod330-color/analysis/CliqueSoundBoard.lean",
+      "sourceSHA256": "868a20fe3d55731fff8864eaf75faf47e2baa9c0cce60e1905cff17e09b6be73"
+    },
+    {
+      "module": "CliqueBad",
+      "path": "mod330-color/other/CliqueBad.lean",
+      "sourceSHA256": "5ad4ede7c22f7ec64c918b7c3ef4145fccd3866f736fded0aaea31a6c1cf96a0"
+    },
+    {
+      "module": "AtLeastFourTail",
+      "path": "mod330-kernel/AtLeastFourTail.lean",
+      "sourceSHA256": "f2a08d20aeb71c42f2500affd8c04247056699015f4a6843150c897f16e46130"
+    },
+    {
+      "module": "CliqueOutsideFirst",
+      "path": "mod330-color/other/CliqueOutsideFirst.lean",
+      "sourceSHA256": "8e231a5de092e7962a25f5cde8465c039781382936387756428512136a3e80bb"
+    },
+    {
+      "module": "CliqueOutsideFirstSound",
+      "path": "mod330-color/other/CliqueOutsideFirstSound.lean",
+      "sourceSHA256": "92d72238d0fa2fbf81dddb1446cf99bd9b6c40b62fc6397d2a876847618bc012"
+    },
+    {
+      "module": "CliqueOutsideMask",
+      "path": "mod330-color/other/CliqueOutsideMask.lean",
+      "sourceSHA256": "18283765fe9337c5a06fc1c98ccd2315a528bb3f4baf59b0bd83548b09a82dae"
+    },
+    {
+      "module": "CliqueOutsideChild",
+      "path": "mod330-color/other/CliqueOutsideChild.lean",
+      "sourceSHA256": "01bdce9719f77f4814b8f69ebdbb5c96261ac269a6b8a3c1d2beca97ddb9cc52"
+    },
+    {
+      "module": "ManyOutsideEndpoint",
+      "path": "mod330-kernel/ManyOutsideEndpoint.lean",
+      "sourceSHA256": "34f65b9599be97534d7e21a91ca7726089b32ad00584aafd3dbc392928640ee6"
+    },
+    {
+      "module": "OutsideSectors",
+      "path": "mod330-color/OutsideSectors.lean",
+      "sourceSHA256": "316bdbd0f0170856a876248be3da40d25b91f5d57c91e2c303c731aed377d18f"
+    },
+    {
+      "module": "PairView",
+      "path": "mod330-color/PairView.lean",
+      "sourceSHA256": "9a9ac8462205a70ecb70547d50b13edafc093f744e1a84e272017edd0fb954eb"
+    },
+    {
+      "module": "PairIndex",
+      "path": "mod330-color/PairIndex.lean",
+      "sourceSHA256": "09f4132e58708bc6a664a7bf8a2e50d8c912bb8cd1fc3c8a54f8e80bb333ea4b"
+    },
+    {
+      "module": "AllFacts",
+      "path": "mod330-color/AllFacts.lean",
+      "sourceSHA256": "6393e21ea4943230b7aa1ebc35d1dcf7338aec62dfbad0d7eedc56618633f68e"
+    },
+    {
+      "module": "MergeFacts",
+      "path": "mod330-color/MergeFacts.lean",
+      "sourceSHA256": "413d03e5ca8e7045d7624d42d4e93f5cb19a1b4aab844166ffd663dbe64db00e"
+    },
+    {
+      "module": "FinishIndex",
+      "path": "mod330-color/FinishIndex.lean",
+      "sourceSHA256": "42d46106a2675b429697554c22c596d5a18e0548994c9892eac613c5933ca933"
+    },
+    {
+      "module": "CompleteShape",
+      "path": "mod330-color/CompleteShape.lean",
+      "sourceSHA256": "99bc9f3834a6fc8fabfa3bbf5ce2aa8f7b7a49f7e36eba2d75bf9e1ee20dfc95"
+    },
+    {
+      "module": "FirstCache",
+      "path": "mod330-color/other/FirstCache.lean",
+      "sourceSHA256": "a7476f032482103b46b59f5f1a1ef1cf18c181f5d748457ddde6f812d07021c8"
+    },
+    {
+      "module": "FirstCacheClose",
+      "path": "mod330-color/other/FirstCacheClose.lean",
+      "sourceSHA256": "aa09402552c6792dc899c5d10bd5b4829fb9b5f8dbdb9f94b0fa82017668acac"
+    },
+    {
+      "module": "FirstCacheLiterals",
+      "path": "mod330-color/other/FirstCacheLiterals.lean",
+      "sourceSHA256": "bffc6c7cef22f5e7cda7c61fad15c37a31d580fef63758d86becae178762478a"
+    },
+    {
+      "module": "CompactNumericFourthFirst",
+      "path": "mod330-color/CompactNumericFourthFirst.lean",
+      "sourceSHA256": "8af2295d06ba6f7d9a214f5dd971417ede56135aefec9595f2e66851d13cc213"
+    },
+    {
+      "module": "SixCheck",
+      "path": "mod330-kernel/SixCheck.lean",
+      "sourceSHA256": "23a16c9d3d0b960ff4636d296c8a0b00d26349c2c2da3c7ca44bd7b2b66ce2a4",
+      "removed": {}
+    },
+    {
+      "module": "SixBasic",
+      "path": "mod330-kernel/SixBasic.lean",
+      "sourceSHA256": "94918fa4dfaea469961bc5de980fc4a5446b1b4b3efa6d80f73683b3384c2d77",
+      "removed": {}
+    },
+    {
+      "module": "SixBitSupport",
+      "path": "mod330-kernel/SixBitSupport.lean",
+      "sourceSHA256": "7a7f097853ad3c64d4032c00535b1e2d7ac53a0be3088b45508c6781b7a2d58b",
+      "removed": {
+        "localExponentOptions": 1,
+        "axiomReports": 3
+      }
+    },
+    {
+      "module": "SixDifference",
+      "path": "mod330-kernel/SixDifference.lean",
+      "sourceSHA256": "f899ec71ab5cf3dd4cfb416d6d6fd972b11eb4c93ba4d095f98cbcbc2e9472de",
+      "removed": {
+        "localExponentOptions": 1,
+        "axiomReports": 3
+      }
+    },
+    {
+      "module": "SixEmbedding",
+      "path": "mod330-kernel/SixEmbedding.lean",
+      "sourceSHA256": "ba666cc175e3094a1cd0672be565ff77edfeeb9193519524cb638913666fa7ab",
+      "removed": {
+        "axiomReports": 4
+      }
+    },
+    {
+      "module": "SixMultipleLift",
+      "path": "mod330-kernel/SixMultipleLift.lean",
+      "sourceSHA256": "6ed51f7b6c32d8cb509263ebcb1286b686ad75d2c45dd15084bf9d50418e2e42",
+      "removed": {
+        "axiomReports": 1
+      }
+    },
+    {
+      "module": "SixSupportBridge",
+      "path": "mod330-kernel/SixSupportBridge.lean",
+      "sourceSHA256": "d8b92d023b16a027dcc680667807887afb4eb22e917553e8a5f2a7444636c59c",
+      "removed": {
+        "axiomReports": 5
+      }
+    },
+    {
+      "module": "SixRows",
+      "path": "mod330-kernel/SixRows.lean",
+      "sourceSHA256": "b5e67ab50e94ca2e75fe74a6bad152bf958dad0e54def30174010215373ca7c7",
+      "removed": {
+        "axiomReports": 1
+      }
+    },
+    {
+      "module": "SixBaseRows",
+      "path": "mod330-kernel/SixBaseRows.lean",
+      "sourceSHA256": "241323d1e18a11cbad86d41df4e897c586a02b780255a277a1eb5412f344c448",
+      "removed": {
+        "axiomReports": 2
+      }
+    },
+    {
+      "module": "SixPools",
+      "path": "mod330-kernel/SixPools.lean",
+      "sourceSHA256": "50ae388d415c734c534d7b9d776bb8540a789146666e66d56410f46fe3fe7cab",
+      "removed": {
+        "axiomReports": 6
+      }
+    },
+    {
+      "module": "SixOrdered",
+      "path": "mod330-kernel/SixOrdered.lean",
+      "sourceSHA256": "95fc61501185ab90d1010ac712aa78300e563f8b1651241ed43694188433780f",
+      "removed": {
+        "axiomReports": 2
+      }
+    },
+    {
+      "module": "SixSemantics",
+      "path": "mod330-kernel/SixSemantics.lean",
+      "sourceSHA256": "e877ca420a2665845cb1c610af1d188a16c26cfdaa22649432e32b3c6a76c23b",
+      "removed": {
+        "axiomReports": 1
+      }
+    },
+    {
+      "module": "SixParts",
+      "path": "mod330-kernel/SixParts.lean",
+      "sourceSHA256": "09ac8c85059495bb0ce7ca90e8385a837f0355777a82c12d864a8e66328218b8",
+      "removed": {}
+    },
+    {
+      "module": "SixClosed",
+      "path": "mod330-kernel/six-probes/SixClosed.lean",
+      "sourceSHA256": "f7dbd86a847c6618b994e17ce28e1a13eb51c3f0b4cf2ce0980e5fd8dadc2b12",
+      "removed": {
+        "axiomReports": 1
+      }
+    }
+  ],
+  "declarationCount": 782
+}

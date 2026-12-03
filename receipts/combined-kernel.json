@@ -1,0 +1,22 @@
+{
+  "completedUTC": "2026-12-03T11:16:59.473428+00:00",
+  "exit": 0,
+  "seconds": 64.25,
+  "registeredTarget": "OMA.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2.H1",
+  "registryImport": "OMAReductions.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2",
+  "proposedReductionInlinedFromGitBlob": "b0082e2c26e8592639a077d3a550f91b19683837",
+  "proposedReductionObjectUnavailableToLean": true,
+  "sha256": {
+    "mod330-kernel/combined-upstream-audit/CombinedUpstream.lean": "f4f19c02a3d57662c0347941987b11a918a814439d9010912888af9ebc171ccb",
+    "mod330-kernel/combined-upstream-audit/CombinedUpstream.olean": "65249b56d7315adaa063e4f3da9c84fff3cd08fc0b42da05e1ab19b0d4a9cbd2",
+    "mod330-color/CompactNumericFourthFirst.olean": "2d580893f07d5e5f307139d898d0ccdefbdb6d9f2392980fa752cb5e6416c954",
+    "mod330-color/CompactNumericFourthFirst.lean": "8af2295d06ba6f7d9a214f5dd971417ede56135aefec9595f2e66851d13cc213",
+    "mod330-kernel/six-probes/SixClosed.olean": "543a51180615153d38af7dcb77e3004ad39ac58d8eb4b1ae8ee5973c60b9abfc",
+    "mod330-kernel/six-probes/SixClosed.lean": "f7dbd86a847c6618b994e17ce28e1a13eb51c3f0b4cf2ce0980e5fd8dadc2b12"
+  },
+  "axioms": [
+    "'Mod330.UpstreamClosure.three' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Mod330.UpstreamClosure.many' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Mod330.UpstreamClosure.original' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}
