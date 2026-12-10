@@ -1,0 +1,21 @@
+{
+  "checkedUtc": "2026-12-10T08:08:11.044657+00:00",
+  "scope": "Generating eight-point sets modulo 390 with every pair difference a nonunit and injective centered sums at each anchor",
+  "gcdThreePairOrbitCount": 458,
+  "noGcdThreePairOrbitCount": 39,
+  "orbitCount": 497,
+  "stabilizerHistogram": {
+    "1": 497
+  },
+  "totalAffineImages": 18607680,
+  "imagesContainingZero": 381696,
+  "imagesContainingZeroByBranch": [
+    351744,
+    29952
+  ],
+  "inputSHA256": {
+    "full-receipt.json": "b0ccafa67d853af22a14d05ccdef916c1fdfe9b08b9f0d3b935d3e6f496f589d",
+    "eight-orbits.json": "cddc0e3c15fe4bbafb52649fc0dbf083b7835e95760488188949a217a0c77e1d"
+  },
+  "sourceSHA256": "3183a74d2b1f7830e2611e79fa9d0a6349b797b56a6c3f0ac186b1ce244692f7"
+}

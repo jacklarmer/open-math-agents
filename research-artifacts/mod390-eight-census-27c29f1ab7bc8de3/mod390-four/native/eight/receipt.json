@@ -1,0 +1,146 @@
+{
+  "checkedUtc": "2026-12-10T08:06:02.114416+00:00",
+  "seconds": 8.189,
+  "modulus": 390,
+  "cardinality": 8,
+  "anchors": [
+    0,
+    3
+  ],
+  "assumptions": [
+    "pairwise nonunit differences",
+    "injective centered subset-sums at every anchor"
+  ],
+  "outsiderCounts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "stabilizer": [
+    [
+      1,
+      0
+    ],
+    [
+      131,
+      0
+    ],
+    [
+      259,
+      3
+    ],
+    [
+      389,
+      3
+    ]
+  ],
+  "setCount": 3280,
+  "orbitCount": 820,
+  "setsByOutsiders": [
+    0,
+    0,
+    884,
+    1356,
+    744,
+    296,
+    0
+  ],
+  "orbitsByOutsiders": [
+    0,
+    0,
+    221,
+    339,
+    186,
+    74,
+    0
+  ],
+  "orbitSizeHistogramByOutsiders": [
+    {},
+    {},
+    {
+      "4": 221
+    },
+    {
+      "4": 339
+    },
+    {
+      "4": 186
+    },
+    {
+      "4": 74
+    },
+    {}
+  ],
+  "fixedSetsByGroupElementAndOutsiders": [
+    {
+      "element": [
+        1,
+        0
+      ],
+      "fixed": [
+        0,
+        0,
+        884,
+        1356,
+        744,
+        296,
+        0
+      ]
+    },
+    {
+      "element": [
+        131,
+        0
+      ],
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "element": [
+        259,
+        3
+      ],
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "element": [
+        389,
+        3
+      ],
+      "fixed": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "enumerationSHA256": "360d13163a53e8fcbd83afb7f9d230ae31114f644235771c4a4348a668ad75c8",
+  "fileSHA256": {
+    "eight.c": "68fad834cb5efbe89dd10099c70a83430ddc7b2a5a62d46579cccba3c676e943",
+    "search.c": "39d3c9e2b9147797eb657c061c0b97f1dd737b2d9a9dbbff2e1cd6a2ff979290",
+    "orbits.py": "a1be5ad990b472a958422fb9d62dc6a582f865060468be9183b311c4b1982570"
+  }
+}

@@ -1,0 +1,12385 @@
+{
+  "normalizedSets": 3280,
+  "numberAffineOrbits": 458,
+  "allAffineImages": 17147520,
+  "imagesWithZero": 351744,
+  "normalizedSHA256": "d46ce6c109a1a154c13020790a885d016797ff058effe07910a4e3c5dc27365a",
+  "stabilizerSizes": {
+    "1": 458
+  },
+  "orbitCountsByOrderedGcd3Pairs": {
+    "2": 141,
+    "4": 278,
+    "6": 34,
+    "8": 4,
+    "10": 1
+  },
+  "orbits": [
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        205,
+        305,
+        345,
+        375,
+        381
+      ],
+      "necklace": [
+        2,
+        3,
+        9,
+        6,
+        30,
+        40,
+        100,
+        200
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        95,
+        195,
+        345,
+        375,
+        381
+      ],
+      "necklace": [
+        2,
+        3,
+        9,
+        6,
+        30,
+        150,
+        100,
+        90
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        105,
+        195,
+        245,
+        375,
+        381
+      ],
+      "necklace": [
+        2,
+        3,
+        9,
+        6,
+        130,
+        50,
+        90,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        85,
+        195,
+        235,
+        375,
+        381
+      ],
+      "necklace": [
+        2,
+        3,
+        9,
+        6,
+        140,
+        40,
+        110,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        105,
+        155,
+        195,
+        375,
+        381
+      ],
+      "necklace": [
+        2,
+        3,
+        9,
+        6,
+        180,
+        40,
+        50,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        195,
+        299,
+        351,
+        377
+      ],
+      "necklace": [
+        2,
+        3,
+        13,
+        26,
+        52,
+        104,
+        186,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        51,
+        207,
+        299,
+        377
+      ],
+      "necklace": [
+        2,
+        3,
+        13,
+        78,
+        92,
+        156,
+        42,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 8,
+      "withZeroAndThree": 16,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        39,
+        195,
+        299,
+        377
+      ],
+      "necklace": [
+        2,
+        3,
+        13,
+        78,
+        104,
+        156,
+        30,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        165,
+        169,
+        295,
+        365,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        10,
+        70,
+        126,
+        4,
+        160
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        195,
+        235,
+        261,
+        265,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        10,
+        100,
+        4,
+        66,
+        190
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        205,
+        305,
+        345,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        30,
+        40,
+        100,
+        196,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        95,
+        195,
+        345,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        30,
+        150,
+        100,
+        86,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        205,
+        245,
+        295,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        80,
+        50,
+        40,
+        196,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        39,
+        145,
+        185,
+        295,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        80,
+        110,
+        40,
+        106,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        75,
+        215,
+        291,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        84,
+        76,
+        140,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        115,
+        145,
+        185,
+        291,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        84,
+        106,
+        40,
+        30,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        75,
+        185,
+        291,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        84,
+        106,
+        110,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        75,
+        215,
+        249,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        126,
+        34,
+        140,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        75,
+        185,
+        249,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        126,
+        64,
+        110,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        85,
+        99,
+        205,
+        245,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        130,
+        40,
+        106,
+        14,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        105,
+        195,
+        245,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        130,
+        50,
+        90,
+        96,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        105,
+        155,
+        195,
+        375
+      ],
+      "necklace": [
+        2,
+        3,
+        15,
+        180,
+        40,
+        50,
+        96,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        85,
+        169,
+        363,
+        369
+      ],
+      "necklace": [
+        2,
+        3,
+        21,
+        6,
+        194,
+        84,
+        70,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        55,
+        85,
+        215,
+        369
+      ],
+      "necklace": [
+        2,
+        3,
+        21,
+        154,
+        130,
+        30,
+        40,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        35,
+        75,
+        195,
+        369
+      ],
+      "necklace": [
+        2,
+        3,
+        21,
+        174,
+        120,
+        40,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        55,
+        235,
+        291,
+        365
+      ],
+      "necklace": [
+        2,
+        3,
+        25,
+        74,
+        56,
+        180,
+        10,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        55,
+        195,
+        261,
+        265,
+        365
+      ],
+      "necklace": [
+        2,
+        3,
+        25,
+        100,
+        4,
+        66,
+        140,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        85,
+        171,
+        175,
+        365
+      ],
+      "necklace": [
+        2,
+        3,
+        25,
+        190,
+        4,
+        86,
+        70,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        231,
+        255,
+        275,
+        345,
+        355
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        10,
+        70,
+        20,
+        24,
+        226
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        95,
+        195,
+        261,
+        265,
+        345
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        10,
+        80,
+        4,
+        66,
+        190
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        65,
+        85,
+        95,
+        261,
+        265
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        30,
+        60,
+        4,
+        46,
+        210
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        95,
+        175,
+        195,
+        309,
+        355
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        46,
+        114,
+        20,
+        80,
+        90
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        95,
+        195,
+        309,
+        355
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        46,
+        114,
+        100,
+        80,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        51,
+        75,
+        155,
+        295,
+        355
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        60,
+        140,
+        80,
+        24,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        55,
+        185,
+        219,
+        285,
+        355
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        70,
+        66,
+        34,
+        130,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        51,
+        95,
+        175,
+        195,
+        355
+      ],
+      "necklace": [
+        2,
+        3,
+        35,
+        160,
+        20,
+        80,
+        44,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        35,
+        195,
+        315,
+        351
+      ],
+      "necklace": [
+        2,
+        3,
+        39,
+        36,
+        120,
+        160,
+        10,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        55,
+        65,
+        175,
+        305,
+        351
+      ],
+      "necklace": [
+        2,
+        3,
+        39,
+        46,
+        130,
+        110,
+        10,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        195,
+        221,
+        299,
+        351
+      ],
+      "necklace": [
+        2,
+        3,
+        39,
+        52,
+        78,
+        26,
+        186,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        75,
+        155,
+        205,
+        295,
+        351
+      ],
+      "necklace": [
+        2,
+        3,
+        39,
+        56,
+        90,
+        50,
+        80,
+        70
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        13,
+        91,
+        175,
+        195,
+        351
+      ],
+      "necklace": [
+        2,
+        3,
+        39,
+        156,
+        20,
+        84,
+        78,
+        8
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        225,
+        245,
+        299,
+        335,
+        345
+      ],
+      "necklace": [
+        2,
+        3,
+        45,
+        10,
+        36,
+        54,
+        20,
+        220
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        75,
+        245,
+        299,
+        335,
+        345
+      ],
+      "necklace": [
+        2,
+        3,
+        45,
+        10,
+        36,
+        54,
+        170,
+        70
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        125,
+        195,
+        285,
+        299,
+        345
+      ],
+      "necklace": [
+        2,
+        3,
+        45,
+        46,
+        14,
+        90,
+        70,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        185,
+        195,
+        275,
+        299,
+        345
+      ],
+      "necklace": [
+        2,
+        3,
+        45,
+        46,
+        24,
+        80,
+        10,
+        180
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        85,
+        111,
+        115,
+        235,
+        335
+      ],
+      "necklace": [
+        2,
+        3,
+        55,
+        100,
+        120,
+        4,
+        26,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        111,
+        115,
+        195,
+        335
+      ],
+      "necklace": [
+        2,
+        3,
+        55,
+        140,
+        80,
+        4,
+        66,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        51,
+        75,
+        195,
+        335
+      ],
+      "necklace": [
+        2,
+        3,
+        55,
+        140,
+        120,
+        24,
+        6,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        135,
+        141,
+        165,
+        335
+      ],
+      "necklace": [
+        2,
+        3,
+        55,
+        170,
+        24,
+        6,
+        120,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        129,
+        135,
+        165,
+        335
+      ],
+      "necklace": [
+        2,
+        3,
+        55,
+        170,
+        30,
+        6,
+        114,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        125,
+        195,
+        221,
+        225,
+        333
+      ],
+      "necklace": [
+        2,
+        3,
+        57,
+        108,
+        4,
+        26,
+        70,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        91,
+        175,
+        315,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        10,
+        140,
+        84,
+        46,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        65,
+        261,
+        265,
+        291
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        34,
+        26,
+        4,
+        246,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        265,
+        275,
+        279,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        46,
+        4,
+        10,
+        240,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        35,
+        261,
+        265,
+        275,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        50,
+        10,
+        4,
+        226,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        261,
+        265,
+        275,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        50,
+        10,
+        4,
+        236,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        35,
+        145,
+        261,
+        265,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        60,
+        4,
+        116,
+        110,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        35,
+        261,
+        265,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        60,
+        4,
+        226,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        35,
+        141,
+        145,
+        265,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        60,
+        120,
+        4,
+        106,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        105,
+        115,
+        129,
+        135,
+        325
+      ],
+      "necklace": [
+        2,
+        3,
+        65,
+        190,
+        6,
+        14,
+        10,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        115,
+        155,
+        295,
+        309,
+        315
+      ],
+      "necklace": [
+        2,
+        3,
+        75,
+        6,
+        14,
+        140,
+        40,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        35,
+        245,
+        299,
+        315
+      ],
+      "necklace": [
+        2,
+        3,
+        75,
+        16,
+        54,
+        210,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        51,
+        91,
+        95,
+        285,
+        315
+      ],
+      "necklace": [
+        2,
+        3,
+        75,
+        30,
+        190,
+        4,
+        40,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        35,
+        39,
+        195,
+        315
+      ],
+      "necklace": [
+        2,
+        3,
+        75,
+        120,
+        156,
+        4,
+        10,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        91,
+        155,
+        175,
+        315
+      ],
+      "necklace": [
+        2,
+        3,
+        75,
+        140,
+        20,
+        64,
+        46,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        115,
+        165,
+        295,
+        305,
+        309
+      ],
+      "necklace": [
+        2,
+        3,
+        81,
+        4,
+        10,
+        130,
+        50,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        115,
+        145,
+        295,
+        305,
+        309
+      ],
+      "necklace": [
+        2,
+        3,
+        81,
+        4,
+        10,
+        150,
+        30,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        145,
+        195,
+        305,
+        309
+      ],
+      "necklace": [
+        2,
+        3,
+        81,
+        4,
+        110,
+        50,
+        130,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        205,
+        215,
+        245,
+        295,
+        309
+      ],
+      "necklace": [
+        2,
+        3,
+        81,
+        14,
+        50,
+        30,
+        10,
+        200
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        175,
+        195,
+        275,
+        309
+      ],
+      "necklace": [
+        2,
+        3,
+        81,
+        34,
+        80,
+        20,
+        130,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        185,
+        195,
+        221,
+        305
+      ],
+      "necklace": [
+        2,
+        3,
+        85,
+        84,
+        26,
+        10,
+        140,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        45,
+        195,
+        221,
+        305
+      ],
+      "necklace": [
+        2,
+        3,
+        85,
+        84,
+        26,
+        150,
+        30,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        245,
+        285,
+        295,
+        299
+      ],
+      "necklace": [
+        2,
+        3,
+        91,
+        4,
+        10,
+        40,
+        220,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        143,
+        195,
+        273,
+        299
+      ],
+      "necklace": [
+        2,
+        3,
+        91,
+        26,
+        78,
+        52,
+        134,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        55,
+        75,
+        249,
+        285,
+        295
+      ],
+      "necklace": [
+        2,
+        3,
+        95,
+        10,
+        36,
+        174,
+        20,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        25,
+        205,
+        245,
+        295
+      ],
+      "necklace": [
+        2,
+        3,
+        95,
+        50,
+        40,
+        180,
+        16,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        65,
+        255,
+        279,
+        285
+      ],
+      "necklace": [
+        2,
+        3,
+        105,
+        6,
+        24,
+        190,
+        50,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        189,
+        195,
+        221,
+        243,
+        285
+      ],
+      "necklace": [
+        2,
+        3,
+        105,
+        42,
+        22,
+        26,
+        6,
+        184
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        125,
+        135,
+        215,
+        221,
+        285
+      ],
+      "necklace": [
+        2,
+        3,
+        105,
+        64,
+        6,
+        80,
+        10,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        93,
+        99,
+        221,
+        285
+      ],
+      "necklace": [
+        2,
+        3,
+        105,
+        64,
+        122,
+        6,
+        48,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        13,
+        171,
+        175,
+        195,
+        279
+      ],
+      "necklace": [
+        2,
+        3,
+        111,
+        84,
+        20,
+        4,
+        158,
+        8
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        65,
+        195,
+        221,
+        225,
+        275
+      ],
+      "necklace": [
+        2,
+        3,
+        115,
+        50,
+        4,
+        26,
+        130,
+        60
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        91,
+        175,
+        195,
+        275
+      ],
+      "necklace": [
+        2,
+        3,
+        115,
+        80,
+        20,
+        84,
+        46,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        75,
+        141,
+        165,
+        275
+      ],
+      "necklace": [
+        2,
+        3,
+        115,
+        110,
+        24,
+        66,
+        60,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        55,
+        165,
+        195,
+        261,
+        265
+      ],
+      "necklace": [
+        2,
+        3,
+        125,
+        4,
+        66,
+        10,
+        20,
+        160
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        55,
+        69,
+        165,
+        255,
+        265
+      ],
+      "necklace": [
+        2,
+        3,
+        125,
+        10,
+        70,
+        20,
+        96,
+        64
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        105,
+        125,
+        195,
+        255
+      ],
+      "necklace": [
+        2,
+        3,
+        135,
+        60,
+        70,
+        20,
+        96,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        111,
+        135,
+        145,
+        215,
+        235
+      ],
+      "necklace": [
+        2,
+        3,
+        155,
+        20,
+        70,
+        10,
+        24,
+        106
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        51,
+        95,
+        105,
+        235
+      ],
+      "necklace": [
+        2,
+        3,
+        155,
+        130,
+        10,
+        44,
+        26,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        45,
+        95,
+        195,
+        221
+      ],
+      "necklace": [
+        2,
+        3,
+        169,
+        26,
+        100,
+        50,
+        30,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        45,
+        105,
+        189,
+        215
+      ],
+      "necklace": [
+        2,
+        3,
+        175,
+        26,
+        84,
+        60,
+        30,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        129,
+        135,
+        145,
+        165,
+        205
+      ],
+      "necklace": [
+        2,
+        3,
+        185,
+        40,
+        20,
+        10,
+        6,
+        124
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        25,
+        105,
+        155,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        40,
+        50,
+        80,
+        16,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        35,
+        129,
+        135,
+        145,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        50,
+        10,
+        6,
+        94,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        35,
+        135,
+        141,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        54,
+        6,
+        100,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        35,
+        129,
+        135,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        60,
+        6,
+        94,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        9,
+        25,
+        55,
+        95,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        100,
+        40,
+        30,
+        16,
+        4
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        45,
+        51,
+        65,
+        75,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        120,
+        10,
+        14,
+        6,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        35,
+        51,
+        75,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        120,
+        24,
+        16,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        51,
+        55,
+        65,
+        195
+      ],
+      "necklace": [
+        2,
+        3,
+        195,
+        130,
+        10,
+        4,
+        26,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        35,
+        45,
+        91,
+        115,
+        175
+      ],
+      "necklace": [
+        2,
+        3,
+        215,
+        60,
+        24,
+        46,
+        10,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        55,
+        125,
+        165,
+        169
+      ],
+      "necklace": [
+        2,
+        3,
+        221,
+        4,
+        40,
+        70,
+        30,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        65,
+        129,
+        135,
+        145,
+        165
+      ],
+      "necklace": [
+        2,
+        3,
+        225,
+        20,
+        10,
+        6,
+        64,
+        60
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        65,
+        135,
+        141,
+        165
+      ],
+      "necklace": [
+        2,
+        3,
+        225,
+        24,
+        6,
+        70,
+        50,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        65,
+        129,
+        135,
+        165
+      ],
+      "necklace": [
+        2,
+        3,
+        225,
+        30,
+        6,
+        64,
+        50,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        15,
+        35,
+        75,
+        91,
+        155
+      ],
+      "necklace": [
+        2,
+        3,
+        235,
+        64,
+        16,
+        40,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        33,
+        65,
+        129,
+        135,
+        145
+      ],
+      "necklace": [
+        2,
+        3,
+        245,
+        10,
+        6,
+        64,
+        32,
+        28
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        65,
+        91,
+        135,
+        145
+      ],
+      "necklace": [
+        2,
+        3,
+        245,
+        10,
+        44,
+        26,
+        40,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        5,
+        25,
+        85,
+        91,
+        125,
+        135
+      ],
+      "necklace": [
+        2,
+        3,
+        255,
+        10,
+        34,
+        6,
+        60,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        21,
+        205,
+        219,
+        247,
+        303
+      ],
+      "necklace": [
+        2,
+        4,
+        8,
+        13,
+        3,
+        198,
+        108,
+        54
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 10,
+      "withZeroAndThree": 20,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        120,
+        224,
+        282,
+        308
+      ],
+      "necklace": [
+        2,
+        4,
+        8,
+        196,
+        39,
+        65,
+        30,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        58,
+        172,
+        178,
+        258,
+        278,
+        288
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        30,
+        40,
+        100,
+        200
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        85,
+        91,
+        135,
+        165,
+        205
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        30,
+        150,
+        100,
+        90
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        172,
+        178,
+        238,
+        258,
+        288
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        40,
+        30,
+        110,
+        190
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        48,
+        68,
+        168,
+        258,
+        302,
+        308
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        60,
+        40,
+        30,
+        240
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        172,
+        178,
+        198,
+        248,
+        258
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        80,
+        110,
+        40,
+        140
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        55,
+        85,
+        91,
+        135,
+        195
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        90,
+        100,
+        150,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        172,
+        178,
+        188,
+        238,
+        258
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        140,
+        40,
+        110,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        148,
+        172,
+        178,
+        258,
+        318
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        160,
+        140,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        172,
+        178,
+        198,
+        258,
+        308
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        190,
+        40,
+        30,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        148,
+        172,
+        178,
+        198,
+        258
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        190,
+        110,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        85,
+        91,
+        115,
+        135,
+        365
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        5,
+        200,
+        100,
+        40,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        68,
+        188,
+        258,
+        302,
+        318
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        35,
+        30,
+        100,
+        200,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        68,
+        188,
+        198,
+        258,
+        302
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        35,
+        30,
+        130,
+        170,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        28,
+        172,
+        258,
+        288,
+        358
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        45,
+        30,
+        80,
+        180,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        45,
+        65,
+        135,
+        221,
+        305,
+        315
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        65,
+        60,
+        100,
+        30,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        91,
+        135,
+        285,
+        315,
+        325
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        65,
+        120,
+        40,
+        90,
+        60
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        65,
+        95,
+        135,
+        195,
+        221
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        65,
+        130,
+        150,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        78,
+        108,
+        172,
+        258,
+        328
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        65,
+        160,
+        90,
+        20,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        91,
+        105,
+        135,
+        235,
+        355
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        75,
+        110,
+        150,
+        30,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        45,
+        55,
+        91,
+        135,
+        175,
+        195
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        95,
+        30,
+        70,
+        60,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        108,
+        218,
+        258,
+        302,
+        338
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        95,
+        30,
+        190,
+        50,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        48,
+        168,
+        258,
+        278,
+        302
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        105,
+        30,
+        170,
+        60,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        58,
+        168,
+        258,
+        268,
+        302
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        105,
+        40,
+        130,
+        20,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        45,
+        91,
+        135,
+        175,
+        315
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        125,
+        60,
+        40,
+        30,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        172,
+        238,
+        258,
+        268,
+        338
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        145,
+        40,
+        90,
+        80,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        35,
+        95,
+        135,
+        165,
+        221
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        155,
+        130,
+        60,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        58,
+        258,
+        302,
+        318,
+        328
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        165,
+        130,
+        30,
+        40,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        25,
+        91,
+        135,
+        165,
+        355
+      ],
+      "necklace": [
+        2,
+        4,
+        9,
+        185,
+        100,
+        60,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        165,
+        185,
+        235,
+        245,
+        299
+      ],
+      "necklace": [
+        2,
+        4,
+        14,
+        80,
+        110,
+        40,
+        55,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        94,
+        148,
+        198,
+        208,
+        228
+      ],
+      "necklace": [
+        2,
+        4,
+        14,
+        90,
+        100,
+        95,
+        55,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        115,
+        135,
+        165,
+        169,
+        175
+      ],
+      "necklace": [
+        2,
+        4,
+        14,
+        160,
+        125,
+        15,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        165,
+        185,
+        245,
+        295,
+        299
+      ],
+      "necklace": [
+        2,
+        4,
+        14,
+        190,
+        40,
+        30,
+        25,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        55,
+        115,
+        135,
+        165,
+        169
+      ],
+      "necklace": [
+        2,
+        4,
+        14,
+        190,
+        95,
+        15,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        24,
+        88,
+        208,
+        368,
+        378
+      ],
+      "necklace": [
+        2,
+        4,
+        16,
+        30,
+        40,
+        55,
+        45,
+        198
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        18,
+        218,
+        298,
+        358
+      ],
+      "necklace": [
+        2,
+        4,
+        16,
+        30,
+        40,
+        100,
+        105,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        18,
+        98,
+        198,
+        358
+      ],
+      "necklace": [
+        2,
+        4,
+        16,
+        80,
+        50,
+        40,
+        105,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        21,
+        55,
+        85,
+        215,
+        275,
+        325
+      ],
+      "necklace": [
+        2,
+        4,
+        16,
+        130,
+        50,
+        65,
+        25,
+        98
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        208,
+        302,
+        354,
+        380
+      ],
+      "necklace": [
+        2,
+        4,
+        18,
+        26,
+        156,
+        86,
+        5,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        204,
+        302,
+        354,
+        380
+      ],
+      "necklace": [
+        2,
+        4,
+        18,
+        26,
+        156,
+        88,
+        3,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        224,
+        312,
+        354,
+        380
+      ],
+      "necklace": [
+        2,
+        4,
+        18,
+        182,
+        34,
+        44,
+        13,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        204,
+        302,
+        354,
+        380
+      ],
+      "necklace": [
+        2,
+        4,
+        20,
+        12,
+        40,
+        104,
+        39,
+        169
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        204,
+        224,
+        302,
+        354
+      ],
+      "necklace": [
+        2,
+        4,
+        20,
+        12,
+        144,
+        39,
+        91,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        198,
+        276,
+        302,
+        360
+      ],
+      "necklace": [
+        2,
+        4,
+        20,
+        52,
+        143,
+        39,
+        12,
+        118
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        91,
+        111,
+        195,
+        235,
+        351
+      ],
+      "necklace": [
+        2,
+        4,
+        20,
+        91,
+        143,
+        40,
+        12,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        126,
+        146,
+        198,
+        276,
+        380
+      ],
+      "necklace": [
+        2,
+        4,
+        20,
+        156,
+        39,
+        91,
+        38,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        150,
+        188,
+        302,
+        312
+      ],
+      "necklace": [
+        2,
+        4,
+        24,
+        32,
+        124,
+        51,
+        143,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 8,
+      "withZeroAndThree": 16,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        48,
+        108,
+        198,
+        224,
+        278
+      ],
+      "necklace": [
+        2,
+        4,
+        24,
+        80,
+        60,
+        135,
+        75,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        168,
+        198,
+        224,
+        278
+      ],
+      "necklace": [
+        2,
+        4,
+        24,
+        80,
+        90,
+        40,
+        65,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        138,
+        168,
+        224,
+        278
+      ],
+      "necklace": [
+        2,
+        4,
+        24,
+        170,
+        40,
+        50,
+        15,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        88,
+        108,
+        224,
+        238,
+        278
+      ],
+      "necklace": [
+        2,
+        4,
+        24,
+        220,
+        55,
+        5,
+        70,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        16,
+        118,
+        168,
+        198,
+        328,
+        354
+      ],
+      "necklace": [
+        2,
+        4,
+        26,
+        70,
+        60,
+        182,
+        13,
+        33
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        65,
+        169,
+        247,
+        333
+      ],
+      "necklace": [
+        2,
+        4,
+        30,
+        44,
+        104,
+        65,
+        125,
+        16
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        39,
+        55,
+        247,
+        325,
+        333
+      ],
+      "necklace": [
+        2,
+        4,
+        30,
+        174,
+        39,
+        65,
+        60,
+        16
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        94,
+        198,
+        208,
+        228,
+        336
+      ],
+      "necklace": [
+        2,
+        4,
+        32,
+        55,
+        95,
+        100,
+        90,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        156,
+        198,
+        302,
+        380
+      ],
+      "necklace": [
+        2,
+        4,
+        44,
+        52,
+        104,
+        91,
+        21,
+        72
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        45,
+        85,
+        115,
+        169,
+        175,
+        225
+      ],
+      "necklace": [
+        2,
+        4,
+        44,
+        130,
+        20,
+        100,
+        5,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        30,
+        54,
+        148,
+        198,
+        208,
+        338
+      ],
+      "necklace": [
+        2,
+        4,
+        46,
+        35,
+        3,
+        92,
+        100,
+        108
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        65,
+        95,
+        135,
+        141,
+        195
+      ],
+      "necklace": [
+        2,
+        4,
+        51,
+        45,
+        20,
+        70,
+        60,
+        138
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        108,
+        144,
+        308,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        4,
+        51,
+        45,
+        50,
+        40,
+        180,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        35,
+        95,
+        135,
+        141,
+        165
+      ],
+      "necklace": [
+        2,
+        4,
+        51,
+        45,
+        90,
+        50,
+        130,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        115,
+        145,
+        183,
+        335,
+        369
+      ],
+      "necklace": [
+        2,
+        4,
+        51,
+        63,
+        82,
+        40,
+        130,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        55,
+        95,
+        141,
+        165,
+        175
+      ],
+      "necklace": [
+        2,
+        4,
+        51,
+        145,
+        40,
+        50,
+        80,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        42,
+        94,
+        172,
+        198,
+        360
+      ],
+      "necklace": [
+        2,
+        4,
+        60,
+        38,
+        13,
+        143,
+        52,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        28,
+        78,
+        94,
+        148,
+        168
+      ],
+      "necklace": [
+        2,
+        4,
+        74,
+        120,
+        60,
+        45,
+        55,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        39,
+        91,
+        115,
+        169,
+        195,
+        345
+      ],
+      "necklace": [
+        2,
+        4,
+        78,
+        26,
+        60,
+        96,
+        39,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        115,
+        145,
+        169,
+        225,
+        285
+      ],
+      "necklace": [
+        2,
+        4,
+        84,
+        110,
+        105,
+        45,
+        30,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        24,
+        198,
+        318,
+        368,
+        378
+      ],
+      "necklace": [
+        2,
+        4,
+        86,
+        55,
+        45,
+        150,
+        30,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        69,
+        165,
+        195,
+        235,
+        255
+      ],
+      "necklace": [
+        2,
+        4,
+        86,
+        85,
+        15,
+        150,
+        30,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        18,
+        48,
+        108,
+        218
+      ],
+      "necklace": [
+        2,
+        4,
+        86,
+        100,
+        105,
+        45,
+        30,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        13,
+        21,
+        55,
+        221,
+        299
+      ],
+      "necklace": [
+        2,
+        4,
+        87,
+        13,
+        86,
+        26,
+        122,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        48,
+        94,
+        108,
+        148,
+        158
+      ],
+      "necklace": [
+        2,
+        4,
+        94,
+        70,
+        135,
+        55,
+        20,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        25,
+        255,
+        279,
+        285,
+        355
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        20,
+        70,
+        60,
+        15,
+        123
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        18,
+        158,
+        198,
+        288
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        20,
+        70,
+        60,
+        45,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        45,
+        65,
+        105,
+        189,
+        275
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        20,
+        70,
+        60,
+        75,
+        63
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        18,
+        48,
+        98,
+        198
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        50,
+        40,
+        105,
+        75,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        68,
+        102,
+        248,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        50,
+        40,
+        135,
+        45,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        35,
+        51,
+        65,
+        75,
+        195
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        75,
+        15,
+        50,
+        130,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        12,
+        18,
+        48,
+        198,
+        308
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        90,
+        50,
+        55,
+        75,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        68,
+        102,
+        278,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        4,
+        96,
+        90,
+        50,
+        85,
+        45,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        55,
+        75,
+        115,
+        169,
+        195,
+        205
+      ],
+      "necklace": [
+        2,
+        4,
+        104,
+        30,
+        70,
+        60,
+        35,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        108,
+        198,
+        224,
+        278,
+        318
+      ],
+      "necklace": [
+        2,
+        4,
+        104,
+        30,
+        165,
+        25,
+        50,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        65,
+        195,
+        225,
+        245,
+        285,
+        299
+      ],
+      "necklace": [
+        2,
+        4,
+        104,
+        90,
+        40,
+        65,
+        75,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        91,
+        175,
+        195,
+        351,
+        365
+      ],
+      "necklace": [
+        2,
+        4,
+        111,
+        13,
+        12,
+        144,
+        26,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        115,
+        135,
+        169,
+        285,
+        295
+      ],
+      "necklace": [
+        2,
+        4,
+        114,
+        30,
+        155,
+        15,
+        60,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        94,
+        138,
+        148,
+        218,
+        238
+      ],
+      "necklace": [
+        2,
+        4,
+        114,
+        40,
+        130,
+        15,
+        5,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        115,
+        169,
+        225,
+        345,
+        355
+      ],
+      "necklace": [
+        2,
+        4,
+        114,
+        50,
+        30,
+        105,
+        25,
+        60
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        132,
+        198,
+        328,
+        342,
+        358
+      ],
+      "necklace": [
+        2,
+        4,
+        114,
+        57,
+        25,
+        40,
+        130,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        65,
+        85,
+        115,
+        189,
+        245
+      ],
+      "necklace": [
+        2,
+        4,
+        136,
+        60,
+        70,
+        20,
+        35,
+        63
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        225,
+        245,
+        255,
+        299,
+        305
+      ],
+      "necklace": [
+        2,
+        4,
+        144,
+        30,
+        20,
+        90,
+        15,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        245,
+        255,
+        285,
+        299,
+        305
+      ],
+      "necklace": [
+        2,
+        4,
+        144,
+        30,
+        110,
+        15,
+        75,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        94,
+        138,
+        148,
+        168
+      ],
+      "necklace": [
+        2,
+        4,
+        154,
+        40,
+        90,
+        15,
+        65,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        328,
+        338,
+        342,
+        358
+      ],
+      "necklace": [
+        2,
+        4,
+        171,
+        25,
+        40,
+        50,
+        80,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        198,
+        342,
+        348,
+        358
+      ],
+      "necklace": [
+        2,
+        4,
+        171,
+        25,
+        100,
+        40,
+        30,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        85,
+        115,
+        169,
+        225,
+        285
+      ],
+      "necklace": [
+        2,
+        4,
+        194,
+        100,
+        5,
+        45,
+        30,
+        10
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        68,
+        102,
+        178,
+        208,
+        278
+      ],
+      "necklace": [
+        2,
+        4,
+        196,
+        40,
+        50,
+        35,
+        45,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        78,
+        94,
+        108,
+        258,
+        328
+      ],
+      "necklace": [
+        2,
+        6,
+        10,
+        20,
+        40,
+        65,
+        15,
+        232
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        91,
+        115,
+        245,
+        285,
+        355
+      ],
+      "necklace": [
+        2,
+        6,
+        10,
+        20,
+        55,
+        135,
+        70,
+        92
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        38,
+        78,
+        248,
+        302,
+        378
+      ],
+      "necklace": [
+        2,
+        6,
+        10,
+        60,
+        15,
+        155,
+        30,
+        112
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        38,
+        158,
+        302,
+        318,
+        378
+      ],
+      "necklace": [
+        2,
+        6,
+        10,
+        75,
+        15,
+        110,
+        30,
+        142
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        65,
+        95,
+        195,
+        221,
+        273
+      ],
+      "necklace": [
+        2,
+        6,
+        10,
+        75,
+        65,
+        52,
+        78,
+        102
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        169,
+        175,
+        235,
+        255,
+        285
+      ],
+      "necklace": [
+        2,
+        6,
+        10,
+        90,
+        35,
+        75,
+        30,
+        142
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        38,
+        96,
+        186,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        6,
+        12,
+        16,
+        60,
+        116,
+        9,
+        169
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 8,
+      "withZeroAndThree": 16,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        63,
+        69,
+        91,
+        205,
+        225
+      ],
+      "necklace": [
+        2,
+        6,
+        30,
+        40,
+        18,
+        125,
+        15,
+        154
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        135,
+        169,
+        285,
+        315,
+        325
+      ],
+      "necklace": [
+        2,
+        6,
+        30,
+        40,
+        60,
+        5,
+        15,
+        232
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        138,
+        198,
+        278,
+        302,
+        308
+      ],
+      "necklace": [
+        2,
+        6,
+        30,
+        55,
+        95,
+        100,
+        90,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        78,
+        98,
+        108,
+        224,
+        258
+      ],
+      "necklace": [
+        2,
+        6,
+        30,
+        105,
+        15,
+        160,
+        60,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        78,
+        138,
+        228,
+        302,
+        308
+      ],
+      "necklace": [
+        2,
+        6,
+        40,
+        30,
+        15,
+        95,
+        190,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        78,
+        138,
+        172,
+        228,
+        298
+      ],
+      "necklace": [
+        2,
+        6,
+        40,
+        30,
+        15,
+        125,
+        160,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        188,
+        302,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        6,
+        48,
+        64,
+        12,
+        143,
+        91,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        108,
+        218,
+        224,
+        368
+      ],
+      "necklace": [
+        2,
+        6,
+        60,
+        40,
+        30,
+        5,
+        235,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        58,
+        172,
+        252,
+        324,
+        328
+      ],
+      "necklace": [
+        2,
+        6,
+        72,
+        16,
+        60,
+        65,
+        129,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 8,
+      "withZeroAndThree": 16,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        138,
+        172,
+        178,
+        248,
+        298
+      ],
+      "necklace": [
+        2,
+        6,
+        85,
+        25,
+        30,
+        40,
+        190,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        118,
+        138,
+        148,
+        302,
+        308
+      ],
+      "necklace": [
+        2,
+        6,
+        85,
+        55,
+        40,
+        110,
+        80,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        25,
+        169,
+        175,
+        195,
+        285
+      ],
+      "necklace": [
+        2,
+        6,
+        100,
+        30,
+        5,
+        75,
+        120,
+        52
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        38,
+        188,
+        294,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        6,
+        169,
+        3,
+        122,
+        60,
+        16,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        91,
+        145,
+        165,
+        195,
+        205
+      ],
+      "necklace": [
+        2,
+        6,
+        169,
+        15,
+        110,
+        30,
+        40,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        132,
+        210,
+        302,
+        308,
+        368
+      ],
+      "necklace": [
+        2,
+        6,
+        169,
+        35,
+        88,
+        62,
+        16,
+        12
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        45,
+        55,
+        85,
+        105,
+        169,
+        225
+      ],
+      "necklace": [
+        2,
+        6,
+        184,
+        110,
+        30,
+        40,
+        5,
+        13
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        55,
+        81,
+        195,
+        215,
+        255
+      ],
+      "necklace": [
+        2,
+        8,
+        5,
+        9,
+        26,
+        52,
+        108,
+        180
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        55,
+        85,
+        185,
+        195,
+        255,
+        299
+      ],
+      "necklace": [
+        2,
+        8,
+        5,
+        9,
+        26,
+        160,
+        100,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        208,
+        228,
+        302,
+        328,
+        338
+      ],
+      "necklace": [
+        2,
+        8,
+        5,
+        21,
+        74,
+        30,
+        200,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        228,
+        250,
+        328,
+        338
+      ],
+      "necklace": [
+        2,
+        8,
+        5,
+        39,
+        26,
+        112,
+        178,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        16,
+        88,
+        192,
+        224,
+        258,
+        354
+      ],
+      "necklace": [
+        2,
+        8,
+        5,
+        69,
+        22,
+        26,
+        216,
+        42
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        135,
+        175,
+        201,
+        247,
+        299
+      ],
+      "necklace": [
+        2,
+        8,
+        5,
+        69,
+        22,
+        78,
+        164,
+        42
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        302,
+        338,
+        358,
+        380
+      ],
+      "necklace": [
+        2,
+        8,
+        14,
+        26,
+        52,
+        108,
+        35,
+        145
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        302,
+        328,
+        338,
+        358
+      ],
+      "necklace": [
+        2,
+        8,
+        14,
+        26,
+        160,
+        35,
+        65,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        114,
+        198,
+        238,
+        248,
+        328
+      ],
+      "necklace": [
+        2,
+        8,
+        20,
+        65,
+        125,
+        4,
+        66,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        58,
+        198,
+        278,
+        288,
+        384
+      ],
+      "necklace": [
+        2,
+        8,
+        20,
+        80,
+        66,
+        54,
+        75,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        88,
+        178,
+        278,
+        348,
+        354
+      ],
+      "necklace": [
+        2,
+        8,
+        20,
+        190,
+        4,
+        51,
+        15,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        188,
+        318,
+        328,
+        384
+      ],
+      "necklace": [
+        2,
+        8,
+        20,
+        190,
+        4,
+        66,
+        45,
+        55
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        145,
+        215,
+        255,
+        275,
+        309
+      ],
+      "necklace": [
+        2,
+        8,
+        25,
+        95,
+        16,
+        4,
+        200,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        165,
+        171,
+        205,
+        275,
+        325
+      ],
+      "necklace": [
+        2,
+        8,
+        25,
+        105,
+        200,
+        16,
+        4,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        38,
+        88,
+        208,
+        384
+      ],
+      "necklace": [
+        2,
+        8,
+        25,
+        145,
+        70,
+        34,
+        16,
+        90
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        55,
+        195,
+        215,
+        255,
+        299,
+        325
+      ],
+      "necklace": [
+        2,
+        8,
+        26,
+        74,
+        30,
+        195,
+        5,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        118,
+        132,
+        238,
+        248,
+        328
+      ],
+      "necklace": [
+        2,
+        8,
+        30,
+        4,
+        16,
+        5,
+        205,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        38,
+        118,
+        132,
+        188
+      ],
+      "necklace": [
+        2,
+        8,
+        30,
+        55,
+        5,
+        106,
+        4,
+        180
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        51,
+        95,
+        145,
+        235,
+        335
+      ],
+      "necklace": [
+        2,
+        8,
+        34,
+        26,
+        110,
+        185,
+        5,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        78,
+        198,
+        338,
+        358
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        30,
+        130,
+        35,
+        39,
+        106
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        78,
+        178,
+        198,
+        354
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        30,
+        130,
+        65,
+        9,
+        106
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        115,
+        145,
+        195,
+        335,
+        369
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        45,
+        69,
+        126,
+        20,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        35,
+        55,
+        95,
+        165,
+        175
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        45,
+        111,
+        4,
+        100,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        38,
+        88,
+        222,
+        228,
+        298
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        45,
+        155,
+        4,
+        16,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        175,
+        195,
+        219,
+        305,
+        345
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        45,
+        159,
+        16,
+        20,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        28,
+        198,
+        338,
+        358
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        75,
+        171,
+        4,
+        20,
+        70
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        132,
+        198,
+        328,
+        358
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        114,
+        81,
+        45,
+        20,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        138,
+        208,
+        218,
+        238,
+        294
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        156,
+        4,
+        5,
+        95,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        328,
+        338,
+        354,
+        358
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        156,
+        4,
+        35,
+        65,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        68,
+        174,
+        178,
+        208,
+        278
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        156,
+        4,
+        100,
+        25,
+        55
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        288,
+        358,
+        368,
+        384
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        195,
+        51,
+        4,
+        20,
+        70
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        58,
+        138,
+        148,
+        188,
+        354
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        200,
+        4,
+        16,
+        5,
+        115
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        54,
+        238,
+        298,
+        368,
+        378
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        200,
+        4,
+        16,
+        35,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        58,
+        102,
+        158,
+        168,
+        218
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        200,
+        4,
+        16,
+        95,
+        25
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        55,
+        135,
+        245,
+        285,
+        351
+      ],
+      "necklace": [
+        2,
+        8,
+        40,
+        225,
+        21,
+        4,
+        20,
+        70
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        78,
+        218,
+        298,
+        308,
+        354
+      ],
+      "necklace": [
+        2,
+        8,
+        46,
+        4,
+        20,
+        15,
+        125,
+        170
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        102,
+        178,
+        188,
+        238,
+        258
+      ],
+      "necklace": [
+        2,
+        8,
+        46,
+        4,
+        20,
+        135,
+        5,
+        170
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        35,
+        145,
+        195,
+        335,
+        351
+      ],
+      "necklace": [
+        2,
+        8,
+        46,
+        4,
+        20,
+        140,
+        55,
+        115
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        58,
+        68,
+        188,
+        384
+      ],
+      "necklace": [
+        2,
+        8,
+        46,
+        4,
+        70,
+        170,
+        65,
+        25
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        25,
+        65,
+        95,
+        215,
+        355
+      ],
+      "necklace": [
+        2,
+        8,
+        50,
+        65,
+        5,
+        16,
+        4,
+        240
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        24,
+        68,
+        88,
+        238,
+        318,
+        368
+      ],
+      "necklace": [
+        2,
+        8,
+        55,
+        5,
+        4,
+        196,
+        20,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        55,
+        195,
+        215,
+        275,
+        309,
+        325
+      ],
+      "necklace": [
+        2,
+        8,
+        55,
+        35,
+        106,
+        4,
+        50,
+        130
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        264,
+        268,
+        278,
+        328
+      ],
+      "necklace": [
+        2,
+        8,
+        55,
+        95,
+        20,
+        74,
+        16,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        148,
+        188,
+        224,
+        318,
+        338
+      ],
+      "necklace": [
+        2,
+        8,
+        56,
+        34,
+        110,
+        50,
+        105,
+        25
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        192,
+        238,
+        298,
+        368,
+        378
+      ],
+      "necklace": [
+        2,
+        8,
+        60,
+        4,
+        51,
+        145,
+        20,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        48,
+        88,
+        98,
+        218,
+        238
+      ],
+      "necklace": [
+        2,
+        8,
+        60,
+        4,
+        141,
+        55,
+        20,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        25,
+        95,
+        215,
+        355,
+        375
+      ],
+      "necklace": [
+        2,
+        8,
+        60,
+        4,
+        196,
+        20,
+        15,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        25,
+        185,
+        305,
+        335,
+        355
+      ],
+      "necklace": [
+        2,
+        8,
+        60,
+        110,
+        185,
+        5,
+        4,
+        16
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        38,
+        78,
+        88,
+        238
+      ],
+      "necklace": [
+        2,
+        8,
+        70,
+        15,
+        75,
+        190,
+        14,
+        16
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        95,
+        165,
+        195,
+        215
+      ],
+      "necklace": [
+        2,
+        8,
+        70,
+        20,
+        4,
+        51,
+        195,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        28,
+        198,
+        338,
+        354,
+        358
+      ],
+      "necklace": [
+        2,
+        8,
+        70,
+        20,
+        4,
+        171,
+        75,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        58,
+        94,
+        278,
+        318,
+        328
+      ],
+      "necklace": [
+        2,
+        8,
+        70,
+        40,
+        4,
+        16,
+        5,
+        245
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        38,
+        78,
+        94,
+        278,
+        298
+      ],
+      "necklace": [
+        2,
+        8,
+        70,
+        40,
+        35,
+        91,
+        4,
+        140
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        268,
+        278,
+        328,
+        384
+      ],
+      "necklace": [
+        2,
+        8,
+        76,
+        4,
+        60,
+        5,
+        125,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        38,
+        94,
+        238,
+        298,
+        308
+      ],
+      "necklace": [
+        2,
+        8,
+        80,
+        4,
+        16,
+        35,
+        205,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        192,
+        208,
+        218,
+        238,
+        298
+      ],
+      "necklace": [
+        2,
+        8,
+        85,
+        5,
+        4,
+        16,
+        220,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        25,
+        45,
+        185,
+        305,
+        355
+      ],
+      "necklace": [
+        2,
+        8,
+        85,
+        5,
+        106,
+        4,
+        50,
+        130
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        48,
+        208,
+        248,
+        294,
+        338
+      ],
+      "necklace": [
+        2,
+        8,
+        85,
+        9,
+        26,
+        20,
+        200,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        95,
+        175,
+        195,
+        335,
+        375
+      ],
+      "necklace": [
+        2,
+        8,
+        85,
+        75,
+        36,
+        84,
+        80,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        38,
+        88,
+        188,
+        198
+      ],
+      "necklace": [
+        2,
+        8,
+        85,
+        75,
+        120,
+        80,
+        4,
+        16
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        95,
+        105,
+        175,
+        195
+      ],
+      "necklace": [
+        2,
+        8,
+        85,
+        111,
+        4,
+        80,
+        60,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        88,
+        148,
+        192,
+        368
+      ],
+      "necklace": [
+        2,
+        8,
+        90,
+        106,
+        4,
+        5,
+        45,
+        130
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        38,
+        178,
+        298,
+        368
+      ],
+      "necklace": [
+        2,
+        8,
+        94,
+        21,
+        5,
+        20,
+        200,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        38,
+        198,
+        238,
+        328
+      ],
+      "necklace": [
+        2,
+        8,
+        94,
+        21,
+        65,
+        130,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        132,
+        148,
+        158,
+        198
+      ],
+      "necklace": [
+        2,
+        8,
+        94,
+        26,
+        20,
+        5,
+        195,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        208,
+        228,
+        324,
+        328,
+        338
+      ],
+      "necklace": [
+        2,
+        8,
+        94,
+        26,
+        20,
+        65,
+        135,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        35,
+        115,
+        141,
+        205,
+        245
+      ],
+      "necklace": [
+        2,
+        8,
+        94,
+        26,
+        20,
+        155,
+        45,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        105,
+        195,
+        215,
+        365
+      ],
+      "necklace": [
+        2,
+        8,
+        94,
+        51,
+        35,
+        130,
+        30,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        65,
+        85,
+        235,
+        365
+      ],
+      "necklace": [
+        2,
+        8,
+        106,
+        4,
+        90,
+        40,
+        85,
+        55
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        38,
+        94,
+        198,
+        238,
+        328
+      ],
+      "necklace": [
+        2,
+        8,
+        115,
+        65,
+        130,
+        26,
+        4,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        38,
+        198,
+        318,
+        342
+      ],
+      "necklace": [
+        2,
+        8,
+        160,
+        36,
+        84,
+        75,
+        5,
+        20
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        55,
+        145,
+        185,
+        249,
+        325
+      ],
+      "necklace": [
+        2,
+        8,
+        170,
+        104,
+        26,
+        25,
+        5,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        98,
+        208,
+        328,
+        338
+      ],
+      "necklace": [
+        2,
+        8,
+        230,
+        30,
+        5,
+        21,
+        44,
+        50
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        78,
+        146,
+        150,
+        380
+      ],
+      "necklace": [
+        2,
+        10,
+        6,
+        26,
+        13,
+        33,
+        110,
+        190
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        78,
+        150,
+        224,
+        380
+      ],
+      "necklace": [
+        2,
+        10,
+        6,
+        39,
+        33,
+        110,
+        156,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        224,
+        228,
+        312,
+        380
+      ],
+      "necklace": [
+        2,
+        10,
+        14,
+        4,
+        74,
+        13,
+        69,
+        204
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        120,
+        224,
+        228,
+        312
+      ],
+      "necklace": [
+        2,
+        10,
+        14,
+        4,
+        78,
+        9,
+        65,
+        208
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        135,
+        141,
+        145,
+        165,
+        205
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        5,
+        94,
+        6,
+        60,
+        198
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        45,
+        95,
+        105,
+        189,
+        305
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        5,
+        100,
+        6,
+        54,
+        198
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        58,
+        102,
+        238,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        35,
+        70,
+        6,
+        24,
+        228
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        102,
+        108,
+        308,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        35,
+        190,
+        24,
+        6,
+        108
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        85,
+        145,
+        255,
+        279,
+        285
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        95,
+        106,
+        24,
+        90,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        102,
+        218,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        95,
+        130,
+        24,
+        66,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        144,
+        188,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        99,
+        6,
+        30,
+        170,
+        58
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        102,
+        188,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        105,
+        6,
+        24,
+        170,
+        58
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        69,
+        165,
+        195,
+        215,
+        255
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        105,
+        20,
+        70,
+        126,
+        42
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        25,
+        85,
+        255,
+        279,
+        285
+      ],
+      "necklace": [
+        2,
+        10,
+        15,
+        201,
+        24,
+        20,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        28,
+        48,
+        108,
+        208
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        40,
+        105,
+        15,
+        174,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        48,
+        98,
+        198,
+        384
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        40,
+        120,
+        15,
+        159,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        138,
+        198,
+        218,
+        228,
+        324
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        40,
+        120,
+        75,
+        99,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        55,
+        75,
+        141,
+        165,
+        325
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        40,
+        120,
+        165,
+        9,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        48,
+        98,
+        198,
+        228,
+        324
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        94,
+        6,
+        60,
+        15,
+        183
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        65,
+        105,
+        195,
+        215,
+        375
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        94,
+        6,
+        60,
+        135,
+        63
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        48,
+        98,
+        132,
+        198,
+        228
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        100,
+        6,
+        54,
+        15,
+        183
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        68,
+        198,
+        288,
+        308
+      ],
+      "necklace": [
+        2,
+        10,
+        20,
+        100,
+        6,
+        54,
+        135,
+        63
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        98,
+        198,
+        288,
+        302,
+        338
+      ],
+      "necklace": [
+        2,
+        10,
+        26,
+        34,
+        110,
+        25,
+        165,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        115,
+        175,
+        255,
+        279,
+        285
+      ],
+      "necklace": [
+        2,
+        10,
+        30,
+        45,
+        15,
+        84,
+        26,
+        178
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        55,
+        85,
+        135,
+        141,
+        195
+      ],
+      "necklace": [
+        2,
+        10,
+        30,
+        60,
+        84,
+        21,
+        5,
+        178
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        58,
+        198,
+        208,
+        288
+      ],
+      "necklace": [
+        2,
+        10,
+        30,
+        60,
+        84,
+        26,
+        25,
+        153
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        35,
+        105,
+        195,
+        255,
+        305
+      ],
+      "necklace": [
+        2,
+        10,
+        30,
+        60,
+        84,
+        26,
+        85,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        28,
+        58,
+        94,
+        208,
+        318
+      ],
+      "necklace": [
+        2,
+        10,
+        30,
+        150,
+        26,
+        84,
+        75,
+        13
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        78,
+        146,
+        150,
+        302,
+        354
+      ],
+      "necklace": [
+        2,
+        10,
+        32,
+        13,
+        33,
+        6,
+        182,
+        112
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        78,
+        146,
+        150,
+        276,
+        380
+      ],
+      "necklace": [
+        2,
+        10,
+        32,
+        13,
+        33,
+        84,
+        26,
+        190
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        68,
+        72,
+        78,
+        224
+      ],
+      "necklace": [
+        2,
+        10,
+        32,
+        13,
+        65,
+        124,
+        84,
+        60
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        78,
+        146,
+        276,
+        306,
+        380
+      ],
+      "necklace": [
+        2,
+        10,
+        32,
+        13,
+        143,
+        124,
+        6,
+        60
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        175,
+        235,
+        255,
+        279,
+        285
+      ],
+      "necklace": [
+        2,
+        10,
+        36,
+        9,
+        15,
+        110,
+        190,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        108,
+        144,
+        198,
+        248,
+        318
+      ],
+      "necklace": [
+        2,
+        10,
+        36,
+        24,
+        105,
+        5,
+        190,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        98,
+        198,
+        288,
+        338
+      ],
+      "necklace": [
+        2,
+        10,
+        36,
+        24,
+        110,
+        25,
+        165,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        25,
+        105,
+        195,
+        255,
+        295
+      ],
+      "necklace": [
+        2,
+        10,
+        36,
+        24,
+        110,
+        85,
+        105,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        35,
+        45,
+        105,
+        189,
+        215
+      ],
+      "necklace": [
+        2,
+        10,
+        36,
+        24,
+        110,
+        175,
+        15,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        42,
+        68,
+        88,
+        208,
+        218,
+        258
+      ],
+      "necklace": [
+        2,
+        10,
+        40,
+        30,
+        35,
+        95,
+        154,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        208,
+        258,
+        264,
+        268,
+        368
+      ],
+      "necklace": [
+        2,
+        10,
+        40,
+        30,
+        95,
+        35,
+        154,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        148,
+        168,
+        208,
+        278,
+        372
+      ],
+      "necklace": [
+        2,
+        10,
+        40,
+        30,
+        130,
+        85,
+        69,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        65,
+        135,
+        185,
+        285,
+        351
+      ],
+      "necklace": [
+        2,
+        10,
+        40,
+        60,
+        20,
+        6,
+        39,
+        213
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        35,
+        105,
+        185,
+        195,
+        235
+      ],
+      "necklace": [
+        2,
+        10,
+        40,
+        60,
+        20,
+        6,
+        69,
+        183
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        38,
+        198,
+        328,
+        338
+      ],
+      "necklace": [
+        2,
+        10,
+        40,
+        60,
+        20,
+        6,
+        189,
+        63
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        85,
+        105,
+        195,
+        205,
+        255
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        5,
+        190,
+        24,
+        6,
+        108
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        132,
+        148,
+        198,
+        228,
+        328
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        25,
+        40,
+        130,
+        24,
+        114
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        72,
+        78,
+        120,
+        302
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        39,
+        26,
+        78,
+        46,
+        144
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        68,
+        78,
+        224,
+        384
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        65,
+        46,
+        6,
+        26,
+        190
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        78,
+        224,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        111,
+        6,
+        26,
+        78,
+        112
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        78,
+        146,
+        276,
+        302,
+        306
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        143,
+        124,
+        6,
+        26,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        28,
+        172,
+        178,
+        198,
+        288,
+        360
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        153,
+        42,
+        20,
+        6,
+        112
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        28,
+        178,
+        198,
+        288
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        171,
+        24,
+        20,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        85,
+        105,
+        195,
+        235,
+        375
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        195,
+        20,
+        4,
+        66,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        28,
+        172,
+        178,
+        198,
+        288
+      ],
+      "necklace": [
+        2,
+        10,
+        45,
+        195,
+        20,
+        6,
+        64,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        135,
+        141,
+        175,
+        195,
+        205
+      ],
+      "necklace": [
+        2,
+        10,
+        50,
+        25,
+        165,
+        24,
+        6,
+        108
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        65,
+        195,
+        345,
+        365,
+        375
+      ],
+      "necklace": [
+        2,
+        10,
+        50,
+        64,
+        6,
+        30,
+        165,
+        63
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        75,
+        115,
+        145,
+        195,
+        369
+      ],
+      "necklace": [
+        2,
+        10,
+        50,
+        64,
+        6,
+        30,
+        195,
+        33
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        38,
+        188,
+        224,
+        318
+      ],
+      "necklace": [
+        2,
+        10,
+        50,
+        66,
+        4,
+        30,
+        215,
+        13
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        158,
+        198,
+        288,
+        384
+      ],
+      "necklace": [
+        2,
+        10,
+        50,
+        70,
+        6,
+        24,
+        45,
+        183
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        28,
+        48,
+        198,
+        328
+      ],
+      "necklace": [
+        2,
+        10,
+        50,
+        70,
+        6,
+        24,
+        165,
+        63
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        51,
+        75,
+        115,
+        145,
+        195
+      ],
+      "necklace": [
+        2,
+        10,
+        50,
+        70,
+        6,
+        24,
+        195,
+        33
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        38,
+        48,
+        198,
+        338
+      ],
+      "necklace": [
+        2,
+        10,
+        60,
+        105,
+        5,
+        184,
+        6,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        35,
+        105,
+        185,
+        195,
+        375
+      ],
+      "necklace": [
+        2,
+        10,
+        60,
+        110,
+        25,
+        159,
+        6,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        25,
+        51,
+        55,
+        75,
+        195
+      ],
+      "necklace": [
+        2,
+        10,
+        60,
+        110,
+        85,
+        99,
+        6,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        55,
+        115,
+        135,
+        141,
+        165
+      ],
+      "necklace": [
+        2,
+        10,
+        60,
+        110,
+        175,
+        9,
+        6,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        35,
+        195,
+        255,
+        275,
+        299,
+        305
+      ],
+      "necklace": [
+        2,
+        10,
+        60,
+        110,
+        186,
+        4,
+        5,
+        13
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        117,
+        175,
+        195,
+        247,
+        297
+      ],
+      "necklace": [
+        2,
+        10,
+        68,
+        52,
+        39,
+        35,
+        160,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        238,
+        258,
+        264,
+        268
+      ],
+      "necklace": [
+        2,
+        10,
+        70,
+        95,
+        35,
+        154,
+        6,
+        18
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        45,
+        95,
+        105,
+        189,
+        275
+      ],
+      "necklace": [
+        2,
+        10,
+        75,
+        141,
+        24,
+        20,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        48,
+        198,
+        308,
+        384
+      ],
+      "necklace": [
+        2,
+        10,
+        84,
+        6,
+        45,
+        125,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        198,
+        228,
+        282,
+        348
+      ],
+      "necklace": [
+        2,
+        10,
+        84,
+        6,
+        105,
+        65,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        28,
+        48,
+        108,
+        238
+      ],
+      "necklace": [
+        2,
+        10,
+        84,
+        6,
+        165,
+        5,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        138,
+        198,
+        218,
+        228,
+        324
+      ],
+      "necklace": [
+        2,
+        10,
+        84,
+        6,
+        170,
+        25,
+        45,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        65,
+        75,
+        141,
+        165,
+        335
+      ],
+      "necklace": [
+        2,
+        10,
+        84,
+        6,
+        170,
+        55,
+        15,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        224,
+        228,
+        234,
+        302
+      ],
+      "necklace": [
+        2,
+        10,
+        92,
+        13,
+        69,
+        74,
+        4,
+        126
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        146,
+        228,
+        234,
+        276
+      ],
+      "necklace": [
+        2,
+        10,
+        96,
+        9,
+        65,
+        78,
+        4,
+        126
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        145,
+        195,
+        305,
+        335,
+        369
+      ],
+      "necklace": [
+        2,
+        10,
+        100,
+        20,
+        75,
+        141,
+        4,
+        38
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        38,
+        132,
+        198,
+        328
+      ],
+      "necklace": [
+        2,
+        10,
+        100,
+        20,
+        195,
+        21,
+        4,
+        38
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        78,
+        148,
+        178,
+        198,
+        354
+      ],
+      "necklace": [
+        2,
+        10,
+        105,
+        5,
+        46,
+        4,
+        140,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        42,
+        78,
+        148,
+        178,
+        198
+      ],
+      "necklace": [
+        2,
+        10,
+        105,
+        5,
+        50,
+        74,
+        66,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        54,
+        58,
+        78,
+        288,
+        298
+      ],
+      "necklace": [
+        2,
+        10,
+        110,
+        46,
+        4,
+        95,
+        45,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        58,
+        78,
+        132,
+        288,
+        298
+      ],
+      "necklace": [
+        2,
+        10,
+        110,
+        50,
+        74,
+        21,
+        45,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        25,
+        195,
+        325,
+        345,
+        375
+      ],
+      "necklace": [
+        2,
+        10,
+        114,
+        6,
+        30,
+        165,
+        5,
+        58
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        75,
+        145,
+        175,
+        195,
+        369
+      ],
+      "necklace": [
+        2,
+        10,
+        114,
+        6,
+        30,
+        170,
+        25,
+        33
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        48,
+        68,
+        198,
+        368
+      ],
+      "necklace": [
+        2,
+        10,
+        120,
+        6,
+        24,
+        165,
+        5,
+        58
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        48,
+        198,
+        228,
+        308,
+        324
+      ],
+      "necklace": [
+        2,
+        10,
+        120,
+        6,
+        24,
+        170,
+        25,
+        33
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        45,
+        65,
+        195,
+        235,
+        355
+      ],
+      "necklace": [
+        2,
+        10,
+        126,
+        4,
+        65,
+        135,
+        20,
+        28
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        218,
+        222,
+        228,
+        328
+      ],
+      "necklace": [
+        2,
+        10,
+        130,
+        50,
+        15,
+        95,
+        4,
+        84
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        45,
+        65,
+        225,
+        355,
+        365
+      ],
+      "necklace": [
+        2,
+        10,
+        130,
+        50,
+        45,
+        65,
+        4,
+        84
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        48,
+        132,
+        198,
+        228,
+        308
+      ],
+      "necklace": [
+        2,
+        10,
+        135,
+        81,
+        24,
+        20,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        195,
+        325,
+        327,
+        351,
+        355
+      ],
+      "necklace": [
+        2,
+        10,
+        159,
+        35,
+        30,
+        52,
+        78,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        35,
+        65,
+        135,
+        141,
+        195
+      ],
+      "necklace": [
+        2,
+        10,
+        195,
+        21,
+        24,
+        20,
+        70,
+        48
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        115,
+        135,
+        141,
+        165,
+        175
+      ],
+      "necklace": [
+        2,
+        12,
+        6,
+        30,
+        45,
+        105,
+        100,
+        90
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        105,
+        195,
+        205,
+        375
+      ],
+      "necklace": [
+        2,
+        12,
+        6,
+        30,
+        150,
+        15,
+        85,
+        90
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        318,
+        342,
+        368,
+        378
+      ],
+      "necklace": [
+        2,
+        12,
+        6,
+        30,
+        150,
+        45,
+        55,
+        90
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        108,
+        114,
+        138,
+        378
+      ],
+      "necklace": [
+        2,
+        12,
+        6,
+        45,
+        85,
+        50,
+        90,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        135,
+        141,
+        145,
+        175,
+        195
+      ],
+      "necklace": [
+        2,
+        12,
+        6,
+        75,
+        55,
+        50,
+        90,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        65,
+        105,
+        195,
+        255,
+        335
+      ],
+      "necklace": [
+        2,
+        12,
+        6,
+        130,
+        50,
+        15,
+        75,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        25,
+        45,
+        105,
+        189,
+        235
+      ],
+      "necklace": [
+        2,
+        12,
+        6,
+        130,
+        50,
+        90,
+        45,
+        55
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        90,
+        102,
+        146,
+        188,
+        276
+      ],
+      "necklace": [
+        2,
+        12,
+        13,
+        3,
+        108,
+        6,
+        188,
+        58
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        16,
+        42,
+        144,
+        198,
+        298,
+        328
+      ],
+      "necklace": [
+        2,
+        12,
+        16,
+        65,
+        91,
+        104,
+        78,
+        22
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        72,
+        146,
+        234,
+        276
+      ],
+      "necklace": [
+        2,
+        12,
+        34,
+        84,
+        24,
+        93,
+        65,
+        76
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        224,
+        234,
+        276,
+        306
+      ],
+      "necklace": [
+        2,
+        12,
+        34,
+        110,
+        91,
+        39,
+        24,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        224,
+        234,
+        302,
+        306
+      ],
+      "necklace": [
+        2,
+        12,
+        34,
+        188,
+        13,
+        63,
+        54,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        156,
+        198,
+        224,
+        228
+      ],
+      "necklace": [
+        2,
+        12,
+        40,
+        24,
+        80,
+        46,
+        45,
+        141
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        150,
+        156,
+        198,
+        224
+      ],
+      "necklace": [
+        2,
+        12,
+        40,
+        24,
+        80,
+        91,
+        111,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        78,
+        198,
+        224,
+        228
+      ],
+      "necklace": [
+        2,
+        12,
+        40,
+        150,
+        30,
+        15,
+        65,
+        76
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        198,
+        228,
+        312,
+        380
+      ],
+      "necklace": [
+        2,
+        12,
+        40,
+        150,
+        32,
+        13,
+        63,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        78,
+        198,
+        224,
+        308
+      ],
+      "necklace": [
+        2,
+        12,
+        40,
+        180,
+        15,
+        65,
+        30,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        55,
+        91,
+        165,
+        255,
+        315,
+        325
+      ],
+      "necklace": [
+        2,
+        12,
+        40,
+        180,
+        65,
+        15,
+        30,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        150,
+        198,
+        312,
+        380
+      ],
+      "necklace": [
+        2,
+        12,
+        40,
+        182,
+        13,
+        33,
+        30,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        120,
+        156,
+        302,
+        306,
+        380
+      ],
+      "necklace": [
+        2,
+        12,
+        64,
+        80,
+        91,
+        39,
+        72,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        72,
+        224,
+        312,
+        354,
+        380
+      ],
+      "necklace": [
+        2,
+        12,
+        66,
+        46,
+        6,
+        24,
+        93,
+        141
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        45,
+        95,
+        105,
+        275,
+        299
+      ],
+      "necklace": [
+        2,
+        13,
+        5,
+        30,
+        70,
+        60,
+        24,
+        186
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        78,
+        198,
+        228,
+        302
+      ],
+      "necklace": [
+        2,
+        13,
+        21,
+        44,
+        30,
+        100,
+        60,
+        120
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        39,
+        65,
+        95,
+        195,
+        377
+      ],
+      "necklace": [
+        2,
+        13,
+        35,
+        4,
+        26,
+        88,
+        42,
+        180
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        91,
+        195,
+        221,
+        375
+      ],
+      "necklace": [
+        2,
+        13,
+        55,
+        26,
+        114,
+        48,
+        4,
+        128
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        65,
+        195,
+        221,
+        225,
+        273,
+        275
+      ],
+      "necklace": [
+        2,
+        13,
+        65,
+        90,
+        40,
+        96,
+        60,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        135,
+        145,
+        169,
+        175,
+        195
+      ],
+      "necklace": [
+        2,
+        13,
+        69,
+        56,
+        70,
+        20,
+        130,
+        30
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        13,
+        117,
+        135,
+        169,
+        175,
+        195
+      ],
+      "necklace": [
+        2,
+        13,
+        69,
+        56,
+        70,
+        104,
+        52,
+        24
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        38,
+        188,
+        198,
+        224,
+        318
+      ],
+      "necklace": [
+        2,
+        13,
+        75,
+        20,
+        64,
+        36,
+        140,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        75,
+        169,
+        175,
+        195,
+        205
+      ],
+      "necklace": [
+        2,
+        13,
+        75,
+        20,
+        100,
+        50,
+        4,
+        126
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        18,
+        58,
+        94,
+        198,
+        208,
+        318
+      ],
+      "necklace": [
+        2,
+        13,
+        75,
+        84,
+        26,
+        10,
+        140,
+        40
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        168,
+        172,
+        178,
+        198,
+        278
+      ],
+      "necklace": [
+        2,
+        13,
+        185,
+        10,
+        40,
+        56,
+        4,
+        80
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        9,
+        55,
+        195,
+        345,
+        355,
+        375
+      ],
+      "necklace": [
+        2,
+        16,
+        9,
+        45,
+        50,
+        40,
+        60,
+        168
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        72,
+        120,
+        302,
+        312
+      ],
+      "necklace": [
+        2,
+        16,
+        12,
+        48,
+        69,
+        65,
+        156,
+        22
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        120,
+        146,
+        302,
+        312,
+        384
+      ],
+      "necklace": [
+        2,
+        16,
+        26,
+        13,
+        111,
+        156,
+        32,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        25,
+        45,
+        51,
+        75,
+        195,
+        355
+      ],
+      "necklace": [
+        2,
+        16,
+        54,
+        50,
+        40,
+        60,
+        45,
+        123
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        38,
+        48,
+        108,
+        218
+      ],
+      "necklace": [
+        2,
+        16,
+        54,
+        50,
+        40,
+        60,
+        75,
+        93
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        25,
+        55,
+        75,
+        195,
+        369
+      ],
+      "necklace": [
+        2,
+        16,
+        54,
+        50,
+        40,
+        60,
+        135,
+        33
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        68,
+        72,
+        146,
+        156
+      ],
+      "necklace": [
+        2,
+        16,
+        90,
+        26,
+        13,
+        65,
+        22,
+        156
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        72,
+        234,
+        302,
+        380
+      ],
+      "necklace": [
+        2,
+        16,
+        90,
+        39,
+        9,
+        134,
+        78,
+        22
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        68,
+        146,
+        156,
+        384
+      ],
+      "necklace": [
+        2,
+        16,
+        129,
+        39,
+        26,
+        22,
+        56,
+        100
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        186,
+        198,
+        276,
+        380
+      ],
+      "necklace": [
+        2,
+        18,
+        6,
+        10,
+        146,
+        39,
+        91,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        208,
+        228,
+        258,
+        264,
+        268
+      ],
+      "necklace": [
+        2,
+        18,
+        10,
+        5,
+        95,
+        4,
+        66,
+        190
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        55,
+        85,
+        195,
+        215,
+        369
+      ],
+      "necklace": [
+        2,
+        18,
+        10,
+        100,
+        4,
+        66,
+        15,
+        175
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        35,
+        105,
+        115,
+        189,
+        245
+      ],
+      "necklace": [
+        2,
+        18,
+        15,
+        145,
+        130,
+        10,
+        24,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        144,
+        158,
+        198,
+        318
+      ],
+      "necklace": [
+        2,
+        18,
+        30,
+        10,
+        130,
+        55,
+        111,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        58,
+        168,
+        258,
+        264,
+        268
+      ],
+      "necklace": [
+        2,
+        18,
+        30,
+        10,
+        130,
+        166,
+        9,
+        25
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        38,
+        42,
+        168,
+        208,
+        278,
+        328
+      ],
+      "necklace": [
+        2,
+        18,
+        45,
+        39,
+        106,
+        40,
+        30,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 2,
+      "withZeroAndThree": 4,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        288,
+        294,
+        298,
+        338
+      ],
+      "necklace": [
+        2,
+        18,
+        75,
+        9,
+        106,
+        40,
+        30,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        15,
+        75,
+        175,
+        195,
+        205,
+        369
+      ],
+      "necklace": [
+        2,
+        18,
+        75,
+        15,
+        130,
+        50,
+        66,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        38,
+        132,
+        138,
+        208
+      ],
+      "necklace": [
+        2,
+        18,
+        84,
+        51,
+        55,
+        40,
+        30,
+        110
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        118,
+        144,
+        208,
+        218,
+        348
+      ],
+      "necklace": [
+        2,
+        18,
+        84,
+        106,
+        40,
+        30,
+        25,
+        85
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        38,
+        132,
+        138,
+        198
+      ],
+      "necklace": [
+        2,
+        18,
+        90,
+        105,
+        25,
+        50,
+        66,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        18,
+        144,
+        218,
+        318,
+        348
+      ],
+      "necklace": [
+        2,
+        18,
+        90,
+        130,
+        5,
+        45,
+        66,
+        34
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        12,
+        18,
+        48,
+        98,
+        108,
+        308
+      ],
+      "necklace": [
+        2,
+        18,
+        90,
+        130,
+        50,
+        66,
+        9,
+        25
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        98,
+        132,
+        208,
+        328,
+        338
+      ],
+      "necklace": [
+        2,
+        20,
+        10,
+        55,
+        25,
+        104,
+        26,
+        148
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        28,
+        38,
+        98,
+        132,
+        208
+      ],
+      "necklace": [
+        2,
+        20,
+        26,
+        4,
+        10,
+        205,
+        5,
+        118
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        208,
+        302,
+        354,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        20,
+        72,
+        26,
+        117,
+        51,
+        40,
+        62
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        198,
+        302,
+        354,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        22,
+        26,
+        52,
+        104,
+        39,
+        51,
+        94
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        42,
+        198,
+        302,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        22,
+        26,
+        52,
+        143,
+        39,
+        12,
+        94
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        120,
+        150,
+        302,
+        312
+      ],
+      "necklace": [
+        2,
+        22,
+        38,
+        118,
+        65,
+        69,
+        48,
+        28
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        198,
+        354,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        24,
+        39,
+        195,
+        6,
+        34,
+        12,
+        78
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        146,
+        198,
+        276,
+        380,
+        384
+      ],
+      "necklace": [
+        2,
+        24,
+        40,
+        155,
+        39,
+        52,
+        32,
+        46
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 4,
+      "withZeroAndThree": 8,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        8,
+        68,
+        120,
+        156,
+        306,
+        380
+      ],
+      "necklace": [
+        2,
+        28,
+        87,
+        65,
+        78,
+        4,
+        60,
+        66
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    },
+    {
+      "normalizedRepresentative": [
+        0,
+        3,
+        36,
+        88,
+        94,
+        198,
+        224,
+        330
+      ],
+      "necklace": [
+        2,
+        32,
+        20,
+        84,
+        111,
+        13,
+        68,
+        60
+      ],
+      "stabilizer": 1,
+      "orderedGcd3Pairs": 6,
+      "withZeroAndThree": 12,
+      "withZero": 768,
+      "orbit": 37440
+    }
+  ]
+}

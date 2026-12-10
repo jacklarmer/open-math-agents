@@ -1,0 +1,7350 @@
+{
+  "checkedUtc": "2026-12-10T08:07:13.106191+00:00",
+  "seconds": 11.183,
+  "modulus": 390,
+  "affineGroupOrder": 37440,
+  "unitCount": 96,
+  "normalizedSets": 3280,
+  "classesWithGcdThreePair": 458,
+  "stabilizerHistogram": {
+    "1": 458
+  },
+  "fullOrbitSizeHistogram": {
+    "37440": 458
+  },
+  "totalAffineImages": 17147520,
+  "imagesContainingZero": 351744,
+  "points": "eight residues with pairwise nonunit differences and internal centered subset-sum injectivity",
+  "sourceSHA256": "0e391f90a5c064b8f96c93eb53f491422f578cc3052170d0a7298cdb0d74d26a",
+  "enumerationSHA256": "360d13163a53e8fcbd83afb7f9d230ae31114f644235771c4a4348a668ad75c8",
+  "orbits": [
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        14,
+        20,
+        50,
+        90,
+        190
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        14,
+        20,
+        50,
+        200,
+        300
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        14,
+        20,
+        150,
+        200,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        14,
+        20,
+        160,
+        200,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        14,
+        20,
+        200,
+        240,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        18,
+        44,
+        96,
+        200,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        18,
+        96,
+        188,
+        344,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 16
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        18,
+        96,
+        200,
+        356,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        30,
+        100,
+        226,
+        230
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        30,
+        130,
+        134,
+        200
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        50,
+        90,
+        190,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        50,
+        200,
+        300,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        100,
+        150,
+        190,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        100,
+        210,
+        250,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        104,
+        180,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        104,
+        210,
+        250,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        104,
+        210,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        146,
+        180,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        146,
+        210,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        150,
+        190,
+        296,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        150,
+        200,
+        290,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        20,
+        200,
+        240,
+        290,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        26,
+        32,
+        226,
+        310,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        26,
+        180,
+        310,
+        340,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        26,
+        200,
+        320,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        30,
+        104,
+        160,
+        340,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        30,
+        130,
+        134,
+        200,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        30,
+        220,
+        224,
+        310,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        50,
+        120,
+        140,
+        164
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        50,
+        130,
+        134,
+        200
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        70,
+        130,
+        134,
+        180
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        86,
+        200,
+        220,
+        300
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        86,
+        200,
+        300,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        100,
+        240,
+        320,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        110,
+        176,
+        210,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        40,
+        200,
+        220,
+        300,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        44,
+        80,
+        200,
+        360,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        44,
+        90,
+        220,
+        330,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        44,
+        96,
+        174,
+        200,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        44,
+        100,
+        190,
+        240,
+        320
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        44,
+        200,
+        220,
+        304,
+        382
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        50,
+        60,
+        96,
+        150,
+        170
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        50,
+        60,
+        96,
+        150,
+        320
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        50,
+        96,
+        110,
+        200,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        50,
+        96,
+        120,
+        200,
+        210
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        60,
+        160,
+        280,
+        284,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        60,
+        200,
+        280,
+        284,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        60,
+        200,
+        320,
+        344,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        60,
+        230,
+        254,
+        260,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        60,
+        230,
+        260,
+        266,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        62,
+        170,
+        174,
+        200,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        80,
+        220,
+        304,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        104,
+        130,
+        134,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        116,
+        120,
+        130,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        120,
+        130,
+        134,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        120,
+        130,
+        134,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        130,
+        134,
+        250,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        130,
+        134,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        130,
+        250,
+        254,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        70,
+        260,
+        266,
+        280,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        80,
+        86,
+        100,
+        240,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        80,
+        96,
+        150,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        80,
+        110,
+        300,
+        304,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        80,
+        200,
+        356,
+        360,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        80,
+        220,
+        240,
+        304,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        86,
+        90,
+        100,
+        230,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        86,
+        90,
+        100,
+        250,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        86,
+        90,
+        200,
+        250,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        86,
+        100,
+        150,
+        180,
+        190
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        86,
+        120,
+        200,
+        220,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        90,
+        174,
+        200,
+        210,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        90,
+        174,
+        200,
+        350,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        96,
+        100,
+        110,
+        150,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        96,
+        122,
+        200,
+        252,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        100,
+        110,
+        146,
+        320,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        100,
+        150,
+        190,
+        370,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        110,
+        116,
+        140,
+        330,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        110,
+        152,
+        174,
+        200,
+        206
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        110,
+        174,
+        180,
+        260,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        110,
+        174,
+        296,
+        302,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        116,
+        200,
+        220,
+        224,
+        382
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        120,
+        170,
+        174,
+        200,
+        330
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        120,
+        200,
+        220,
+        304,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        120,
+        230,
+        254,
+        320,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        130,
+        134,
+        200,
+        210,
+        230
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        130,
+        140,
+        210,
+        230,
+        326
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        140,
+        200,
+        270,
+        290,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        160,
+        180,
+        250,
+        260,
+        284
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        160,
+        290,
+        300,
+        344,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        174,
+        200,
+        300,
+        350,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        180,
+        206,
+        290,
+        350,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        190,
+        230,
+        250,
+        260,
+        266
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        240,
+        290,
+        370,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        250,
+        260,
+        266,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        254,
+        260,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        260,
+        266,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        300,
+        340,
+        370,
+        386
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        320,
+        330,
+        344,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        320,
+        344,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        200,
+        330,
+        340,
+        344,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        220,
+        280,
+        304,
+        350,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        226,
+        230,
+        270,
+        340,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        230,
+        250,
+        260,
+        266,
+        330
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        230,
+        254,
+        260,
+        330,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        230,
+        260,
+        266,
+        330,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        240,
+        304,
+        320,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        250,
+        260,
+        266,
+        330,
+        362
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        250,
+        260,
+        304,
+        330,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        5,
+        260,
+        270,
+        304,
+        310,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        14,
+        27,
+        30,
+        228,
+        336
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 20
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        14,
+        210,
+        249,
+        314,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        50,
+        90,
+        190
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        50,
+        200,
+        300
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        60,
+        90,
+        200
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        80,
+        120,
+        150
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        100,
+        210,
+        250
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        110,
+        210,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        160,
+        200,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        180,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        210,
+        250,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        210,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        20,
+        220,
+        320,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        50,
+        80,
+        180,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        50,
+        80,
+        210,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        60,
+        90,
+        170,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        80,
+        140,
+        240,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        80,
+        200,
+        240,
+        330
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        80,
+        210,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        80,
+        240,
+        330,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        90,
+        200,
+        350,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        110,
+        140,
+        210,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        110,
+        140,
+        330,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        120,
+        150,
+        320,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        120,
+        160,
+        290,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        140,
+        200,
+        240,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        160,
+        200,
+        290,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        170,
+        300,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        180,
+        310,
+        340,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        15,
+        200,
+        300,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        20,
+        100,
+        210,
+        250,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        20,
+        110,
+        210,
+        305,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        20,
+        180,
+        305,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        20,
+        210,
+        250,
+        280,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        20,
+        210,
+        305,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        22,
+        52,
+        92,
+        147,
+        192
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        22,
+        52,
+        92,
+        192,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        22,
+        102,
+        152,
+        192,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        22,
+        152,
+        202,
+        267,
+        292
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        24,
+        50,
+        206,
+        292,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        24,
+        50,
+        206,
+        294,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        24,
+        206,
+        240,
+        284,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        26,
+        38,
+        78,
+        182,
+        221
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        26,
+        38,
+        182,
+        221,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        26,
+        78,
+        221,
+        260,
+        272
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        26,
+        117,
+        260,
+        300,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        26,
+        182,
+        221,
+        312,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        30,
+        62,
+        186,
+        237,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 16
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        30,
+        110,
+        170,
+        305,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        30,
+        110,
+        200,
+        240,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        30,
+        200,
+        240,
+        290,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        30,
+        250,
+        305,
+        310,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        32,
+        102,
+        162,
+        344,
+        357
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        36,
+        80,
+        184,
+        249,
+        374
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        36,
+        210,
+        249,
+        314,
+        374
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        38,
+        93,
+        188,
+        288,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        50,
+        102,
+        206,
+        297,
+        318
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        50,
+        180,
+        200,
+        300,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        52,
+        87,
+        90,
+        182,
+        282
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        57,
+        102,
+        122,
+        192,
+        252
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        57,
+        102,
+        152,
+        192,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        57,
+        102,
+        192,
+        242,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        57,
+        120,
+        202,
+        242,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        57,
+        202,
+        242,
+        292,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        66,
+        104,
+        117,
+        260,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        80,
+        200,
+        260,
+        305,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        84,
+        110,
+        170,
+        266,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        90,
+        200,
+        305,
+        350,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        92,
+        147,
+        192,
+        342,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        92,
+        177,
+        192,
+        342,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        92,
+        192,
+        297,
+        342,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        93,
+        106,
+        192,
+        218,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        100,
+        170,
+        305,
+        360,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        122,
+        192,
+        252,
+        267
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        122,
+        192,
+        252,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        122,
+        192,
+        252,
+        327
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        152,
+        192,
+        297,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        152,
+        192,
+        327,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        177,
+        192,
+        242,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        192,
+        242,
+        297,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        102,
+        192,
+        242,
+        327,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        110,
+        140,
+        210,
+        270,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        110,
+        140,
+        305,
+        330,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        110,
+        200,
+        240,
+        305,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        117,
+        130,
+        142,
+        286,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        120,
+        150,
+        305,
+        320,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        120,
+        160,
+        290,
+        305,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        120,
+        170,
+        200,
+        305,
+        330
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        120,
+        177,
+        202,
+        242,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        142,
+        202,
+        272,
+        292,
+        327
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        150,
+        180,
+        200,
+        290,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        150,
+        180,
+        290,
+        305,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        160,
+        200,
+        290,
+        305,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        177,
+        202,
+        242,
+        292,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        177,
+        202,
+        302,
+        342,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        200,
+        300,
+        305,
+        350,
+        380
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        6,
+        202,
+        242,
+        292,
+        327,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        18,
+        38,
+        78,
+        143,
+        158
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        18,
+        38,
+        93,
+        228,
+        298
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        18,
+        78,
+        93,
+        248,
+        278
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        18,
+        93,
+        108,
+        218,
+        248
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        18,
+        93,
+        158,
+        210,
+        288
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        18,
+        108,
+        143,
+        218,
+        248
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        20,
+        36,
+        96,
+        212,
+        221
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 16
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        38,
+        78,
+        96,
+        221,
+        236
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        38,
+        78,
+        138,
+        143,
+        158
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        38,
+        93,
+        188,
+        288,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        38,
+        143,
+        158,
+        318,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        48,
+        78,
+        93,
+        188,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        48,
+        78,
+        93,
+        218,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        56,
+        120,
+        132,
+        275,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        68,
+        108,
+        138,
+        143,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        80,
+        96,
+        156,
+        221,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 16
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        93,
+        118,
+        148,
+        188,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        93,
+        148,
+        188,
+        298,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        108,
+        138,
+        143,
+        218,
+        338
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        177,
+        180,
+        302,
+        362,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        177,
+        192,
+        302,
+        332,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        177,
+        212,
+        300,
+        362,
+        378
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        8,
+        192,
+        302,
+        332,
+        372,
+        377
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        15,
+        24,
+        50,
+        102,
+        210
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        15,
+        24,
+        50,
+        210,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        15,
+        36,
+        110,
+        140,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        15,
+        54,
+        80,
+        192,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        15,
+        84,
+        106,
+        132,
+        348
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        15,
+        84,
+        106,
+        184,
+        348
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        24,
+        50,
+        102,
+        210,
+        245
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        24,
+        50,
+        210,
+        245,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        30,
+        95,
+        220,
+        224,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        30,
+        110,
+        176,
+        230,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        30,
+        220,
+        224,
+        275,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        30,
+        220,
+        224,
+        290,
+        335
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        35,
+        130,
+        146,
+        150,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        35,
+        140,
+        340,
+        356,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        35,
+        180,
+        250,
+        284,
+        300
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        36,
+        110,
+        140,
+        335,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        40,
+        44,
+        60,
+        65,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        40,
+        95,
+        100,
+        206,
+        210
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        44,
+        70,
+        180,
+        365,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        80,
+        210,
+        245,
+        284
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        80,
+        210,
+        275,
+        284
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        95,
+        164,
+        290,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        95,
+        206,
+        210,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        95,
+        250,
+        254,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        95,
+        254,
+        270,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        125,
+        296,
+        300,
+        320
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        164,
+        245,
+        290,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        206,
+        210,
+        215,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        206,
+        210,
+        245,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        206,
+        210,
+        310,
+        335
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        245,
+        296,
+        300,
+        320
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        250,
+        254,
+        270,
+        275
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        250,
+        254,
+        270,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        250,
+        254,
+        270,
+        365
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        50,
+        275,
+        296,
+        300,
+        320
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        56,
+        60,
+        80,
+        95,
+        220
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        56,
+        60,
+        80,
+        215,
+        220
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        56,
+        60,
+        80,
+        220,
+        275
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        56,
+        60,
+        130,
+        300,
+        365
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        60,
+        125,
+        130,
+        146,
+        150
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        65,
+        70,
+        74,
+        270,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        65,
+        100,
+        206,
+        210,
+        260
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        65,
+        160,
+        180,
+        254,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        66,
+        100,
+        210,
+        260,
+        365
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        70,
+        74,
+        125,
+        270,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        70,
+        74,
+        215,
+        270,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        70,
+        74,
+        270,
+        290,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        70,
+        180,
+        365,
+        370,
+        374
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        80,
+        95,
+        170,
+        360,
+        374
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        80,
+        100,
+        104,
+        155,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        80,
+        100,
+        104,
+        275,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        80,
+        120,
+        124,
+        140,
+        145
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        80,
+        120,
+        155,
+        246,
+        250
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        86,
+        90,
+        150,
+        155,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        90,
+        94,
+        110,
+        145,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        95,
+        100,
+        104,
+        120,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        95,
+        100,
+        206,
+        210,
+        260
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        95,
+        104,
+        130,
+        150,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        95,
+        170,
+        206,
+        290,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        95,
+        170,
+        290,
+        370,
+        374
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        95,
+        206,
+        210,
+        290,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        100,
+        206,
+        210,
+        215,
+        260
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        104,
+        125,
+        130,
+        150,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        104,
+        125,
+        190,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        104,
+        130,
+        150,
+        155,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        104,
+        130,
+        150,
+        215,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        104,
+        130,
+        150,
+        305,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        104,
+        155,
+        190,
+        320,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        116,
+        120,
+        210,
+        250,
+        335
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        125,
+        190,
+        320,
+        346,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        170,
+        206,
+        290,
+        365,
+        370
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        180,
+        284,
+        310,
+        335,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        10,
+        240,
+        270,
+        275,
+        296,
+        340
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        18,
+        44,
+        57,
+        90,
+        200
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        18,
+        57,
+        90,
+        200,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        26,
+        30,
+        104,
+        117,
+        186
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        26,
+        30,
+        108,
+        117,
+        182
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        32,
+        126,
+        132,
+        192
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        32,
+        132,
+        138,
+        192
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        62,
+        132,
+        138,
+        162
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        62,
+        252,
+        276,
+        282
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        122,
+        228,
+        252,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        122,
+        252,
+        276,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        126,
+        132,
+        162,
+        332
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        132,
+        138,
+        162,
+        332
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        132,
+        152,
+        222,
+        348
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        27,
+        228,
+        252,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        72,
+        177,
+        192,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        72,
+        192,
+        207,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        72,
+        192,
+        267,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        72,
+        192,
+        357,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        126,
+        132,
+        192,
+        207
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        126,
+        132,
+        192,
+        327
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        132,
+        138,
+        192,
+        207
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        32,
+        132,
+        138,
+        192,
+        327
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        38,
+        72,
+        182,
+        207,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        42,
+        87,
+        102,
+        186,
+        212
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        42,
+        102,
+        186,
+        207,
+        212
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        42,
+        102,
+        186,
+        212,
+        237
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        42,
+        102,
+        186,
+        212,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        42,
+        192,
+        218,
+        302,
+        377
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        44,
+        57,
+        90,
+        96,
+        278
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        44,
+        57,
+        90,
+        174,
+        200
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        44,
+        57,
+        122,
+        246,
+        330
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        44,
+        57,
+        200,
+        324,
+        330
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        48,
+        57,
+        72,
+        182,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        48,
+        72,
+        177,
+        182,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        48,
+        72,
+        182,
+        207,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        48,
+        72,
+        182,
+        267,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        48,
+        72,
+        182,
+        357,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        52,
+        82,
+        117,
+        212,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        52,
+        82,
+        177,
+        212,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        52,
+        82,
+        212,
+        297,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        52,
+        112,
+        132,
+        138,
+        177
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        52,
+        112,
+        132,
+        138,
+        207
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        52,
+        112,
+        132,
+        138,
+        327
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        62,
+        252,
+        276,
+        282
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        82,
+        122,
+        252,
+        276
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        96,
+        122,
+        200,
+        246
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        122,
+        168,
+        174,
+        200
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        168,
+        174,
+        200,
+        278
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        200,
+        324,
+        330,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        210,
+        252,
+        272,
+        278
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        228,
+        252,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        252,
+        272,
+        276,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        57,
+        252,
+        272,
+        278,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        62,
+        87,
+        252,
+        276,
+        282
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        62,
+        126,
+        132,
+        162,
+        327
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        62,
+        126,
+        132,
+        162,
+        357
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        62,
+        128,
+        132,
+        162,
+        377
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        62,
+        132,
+        138,
+        162,
+        207
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        62,
+        132,
+        138,
+        162,
+        327
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        62,
+        132,
+        138,
+        162,
+        357
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        72,
+        177,
+        182,
+        366,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        72,
+        182,
+        207,
+        366,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        72,
+        182,
+        267,
+        366,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        72,
+        182,
+        357,
+        366,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        72,
+        182,
+        368,
+        372,
+        377
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        80,
+        132,
+        171,
+        206,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        82,
+        177,
+        212,
+        366,
+        372
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        87,
+        228,
+        252,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        96,
+        102,
+        147,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        96,
+        102,
+        207,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        96,
+        102,
+        267,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        96,
+        102,
+        272,
+        297,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        96,
+        102,
+        272,
+        327,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        104,
+        117,
+        186,
+        260,
+        264
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        108,
+        117,
+        182,
+        260,
+        264
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        112,
+        132,
+        207,
+        348,
+        352
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        112,
+        132,
+        327,
+        348,
+        352
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        117,
+        122,
+        168,
+        172,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        117,
+        122,
+        172,
+        246,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        122,
+        168,
+        172,
+        267,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        122,
+        172,
+        246,
+        267,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        126,
+        132,
+        162,
+        327,
+        332
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        126,
+        132,
+        162,
+        332,
+        357
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        132,
+        138,
+        162,
+        327,
+        332
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        132,
+        138,
+        162,
+        332,
+        357
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        138,
+        142,
+        207,
+        342,
+        362
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        142,
+        192,
+        207,
+        302,
+        306
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        142,
+        192,
+        237,
+        302,
+        306
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        147,
+        228,
+        252,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        171,
+        206,
+        236,
+        288,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        12,
+        207,
+        228,
+        252,
+        272,
+        342
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        20,
+        50,
+        95,
+        200,
+        300
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        20,
+        50,
+        200,
+        215,
+        300
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        20,
+        50,
+        200,
+        245,
+        300
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        20,
+        65,
+        150,
+        200,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        20,
+        95,
+        150,
+        200,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        20,
+        150,
+        200,
+        215,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        20,
+        150,
+        200,
+        290,
+        335
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        27,
+        30,
+        138,
+        144,
+        332
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        30,
+        95,
+        186,
+        290,
+        368
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        48,
+        132,
+        156,
+        249,
+        314
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        48,
+        158,
+        249,
+        288,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        48,
+        236,
+        249,
+        312,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        54,
+        78,
+        158,
+        204,
+        249
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        54,
+        78,
+        158,
+        249,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        54,
+        204,
+        234,
+        249,
+        314
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        54,
+        204,
+        236,
+        249,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        54,
+        234,
+        249,
+        314,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        54,
+        234,
+        299,
+        314,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        54,
+        236,
+        249,
+        282,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        78,
+        158,
+        249,
+        288,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        14,
+        80,
+        126,
+        132,
+        156,
+        249
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        20,
+        50,
+        120,
+        180,
+        204
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        36,
+        80,
+        110,
+        210,
+        270
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        50,
+        54,
+        80,
+        168,
+        210
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        70,
+        96,
+        210,
+        258,
+        262
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        80,
+        170,
+        210,
+        306,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        84,
+        140,
+        210,
+        230,
+        360
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        84,
+        140,
+        210,
+        314,
+        366
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        90,
+        110,
+        174,
+        210,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        90,
+        110,
+        210,
+        260,
+        264
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        90,
+        174,
+        200,
+        210,
+        350
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        15,
+        200,
+        210,
+        250,
+        306,
+        310
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        27,
+        72,
+        122,
+        162,
+        222
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        30,
+        78,
+        147,
+        212,
+        368
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        44,
+        57,
+        168,
+        324,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        72,
+        122,
+        162,
+        222,
+        267
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        72,
+        122,
+        162,
+        222,
+        297
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        72,
+        122,
+        162,
+        222,
+        357
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        108,
+        134,
+        147,
+        212,
+        234
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        108,
+        147,
+        156,
+        290,
+        368
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        18,
+        147,
+        186,
+        212,
+        234,
+        290
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        26,
+        36,
+        182,
+        221,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        30,
+        35,
+        130,
+        134,
+        200
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        30,
+        130,
+        134,
+        200,
+        215
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        35,
+        180,
+        310,
+        320,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        50,
+        60,
+        190,
+        245,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        50,
+        60,
+        190,
+        356,
+        365
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        65,
+        104,
+        210,
+        250,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 4
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        95,
+        104,
+        210,
+        250,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        95,
+        110,
+        240,
+        290,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        104,
+        155,
+        210,
+        250,
+        280
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        104,
+        210,
+        250,
+        280,
+        305
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        110,
+        215,
+        240,
+        290,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        110,
+        240,
+        245,
+        290,
+        356
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        20,
+        110,
+        240,
+        290,
+        356,
+        365
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        22,
+        32,
+        87,
+        112,
+        216,
+        242
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        22,
+        48,
+        52,
+        62,
+        267,
+        272
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        22,
+        94,
+        120,
+        237,
+        288,
+        328
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        24,
+        50,
+        102,
+        206,
+        245,
+        296
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        24,
+        50,
+        102,
+        245,
+        284,
+        296
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        24,
+        62,
+        180,
+        245,
+        314,
+        362
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        26,
+        65,
+        260,
+        266,
+        300,
+        312
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        26,
+        66,
+        221,
+        260,
+        312,
+        344
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 8
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        30,
+        117,
+        182,
+        260,
+        264,
+        324
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    },
+    {
+      "canonical": [
+        0,
+        2,
+        34,
+        54,
+        138,
+        249,
+        262,
+        330
+      ],
+      "stabilizer": 1,
+      "fullOrbitSize": 37440,
+      "containingZero": 768,
+      "containingZeroAndThree": 12
+    }
+  ]
+}

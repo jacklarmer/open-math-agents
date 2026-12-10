@@ -1,0 +1,12 @@
+{
+  "orbits": 497,
+  "zeroContainingSets": 381696,
+  "distinctAnchorChecks": 3976,
+  "ordinarySubsetsEvaluated": 508928,
+  "zeroContainingImagesPerClass": 768,
+  "inputs": {
+    "full-receipt.json": "b0ccafa67d853af22a14d05ccdef916c1fdfe9b08b9f0d3b935d3e6f496f589d",
+    "eight-orbits.json": "cddc0e3c15fe4bbafb52649fc0dbf083b7835e95760488188949a217a0c77e1d",
+    "union-receipt.json": "1af5802c48c3ae832b9f8a396272206105ffbf7544b03d7da7f9c36168e47647"
+  }
+}

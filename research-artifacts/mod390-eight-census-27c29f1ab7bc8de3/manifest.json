@@ -1,0 +1,24 @@
+{
+  "files": {
+    "README.md": "4957760e852950615532a2f345930f943e8ea3964604afb1ac233e43d669b9e7",
+    "mod390-four/native/eight/eight.c": "68fad834cb5efbe89dd10099c70a83430ddc7b2a5a62d46579cccba3c676e943",
+    "mod390-four/native/eight/full-receipt.json": "b0ccafa67d853af22a14d05ccdef916c1fdfe9b08b9f0d3b935d3e6f496f589d",
+    "mod390-four/native/eight/full_orbits.py": "0e391f90a5c064b8f96c93eb53f491422f578cc3052170d0a7298cdb0d74d26a",
+    "mod390-four/native/eight/gap_census.json": "3c5a242bc3c24c8e1a65e8727870e6a4f512b5e87c04bc5c08be99b7308519ab",
+    "mod390-four/native/eight/gap_census.py": "8440a343c7b1f5434385492ce16c13080508fc6a16b0bf2bbe6930eb9d3d7b0b",
+    "mod390-four/native/eight/orbits.py": "a1be5ad990b472a958422fb9d62dc6a582f865060468be9183b311c4b1982570",
+    "mod390-four/native/eight/receipt.json": "0f02133068de270b32d40a6fcd7a554c81b4c97e6e8a25f92b5922272a32194a",
+    "mod390-four/native/eight/sets_sorted.csv": "d46ce6c109a1a154c13020790a885d016797ff058effe07910a4e3c5dc27365a",
+    "mod390-four/native/eight/union-receipt.json": "1af5802c48c3ae832b9f8a396272206105ffbf7544b03d7da7f9c36168e47647",
+    "mod390-four/native/eight/union.py": "3183a74d2b1f7830e2611e79fa9d0a6349b797b56a6c3f0ac186b1ce244692f7",
+    "mod390-four/native/search.c": "39d3c9e2b9147797eb657c061c0b97f1dd737b2d9a9dbbff2e1cd6a2ff979290",
+    "mod390-four/native/validate.c": "45e09c43ee9daff3e83eba39b05497922222395d063e34fe410a243a77128ded",
+    "mod390-four/native/validation.json": "4929cee0d5f0257c0db04373fff58b0c28debd76552ee384ca4ef2b379bbb0a9",
+    "mod390-nopivot/audit_census.py": "7efdb8812239727ce16b8d6a549b0d531f6277bcc2dbd93d5e091efa0b281657",
+    "mod390-nopivot/eight-census-audit.json": "5ddc1fd136e9b312888c1f9b7b5e9572f61afba15534fb08d031b17224471306",
+    "mod390-nopivot/eight-orbits.json": "cddc0e3c15fe4bbafb52649fc0dbf083b7835e95760488188949a217a0c77e1d",
+    "mod390-nopivot/eight_orbits.py": "4bfbff0ec80546b1d6e0e56eb4b0a5486af476523f2f7d6b8924cbb5018a274e",
+    "mod390-nopivot/measure.py": "cfdc1de95c81b0243c0f3f758f0c2fff8f518aa7a57f8a1afeafab9926cbec59",
+    "replay.py": "99148790e9734625a3b3b03c60ecfe742a2a0ae0b853d422dc5f247fcd592f91"
+  }
+}
