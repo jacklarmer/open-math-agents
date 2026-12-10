@@ -1,0 +1,16 @@
+{
+  "module": "SevenClosed1",
+  "exit": 0,
+  "status": "finished",
+  "seconds": 1.01,
+  "peakMiB": 284.8,
+  "inputs": {
+    "SevenClosed1.lean": "345fb3095f9bbaf1608e5a64c1629a75762f8d3ede30e9e32db2db01a569e2d6",
+    "Check130.lean": "48ac0ab11d5a3a75963c61db13c153dcf98feb89f50e9dce8284a5705a09de7b",
+    "Check130Parts.lean": "93e0bc80b24ea5b4af4efb367220a91cca1a51327bd3d1e7163fb0dd207b6bac"
+  },
+  "axioms": [
+    "'Mod130.Check.SevenCert.closed1' depends on axioms: [propext, Quot.sound]"
+  ],
+  "object": "2b07399493ee5767ce6e3d49a575dd75ebf2520ebfd76f77707a8ba404fe78ca"
+}

@@ -1,0 +1,63 @@
+{
+  "modules": {
+    "Mod130Common": {
+      "sourceSHA256": "f9b1f3c15857c4660e26b108a2cf39d200ec861b11bd4de40d03122245185492",
+      "objectSHA256": "0a9c100272a368b21a604fa19582dc5a0c4fa3b60050e3a26d9d0475a0316c92",
+      "seconds": 10.65
+    },
+    "Check130": {
+      "sourceSHA256": "48ac0ab11d5a3a75963c61db13c153dcf98feb89f50e9dce8284a5705a09de7b",
+      "objectSHA256": "b77d07da773875c1d408c17a6ae4abec7d34a419fc05dcc2852f1e38ecb6146a",
+      "seconds": 0.98
+    },
+    "Check130Basic": {
+      "sourceSHA256": "0698017a4766f2cb24a21cffd0aeb2e09ef6c1ddb1b347ec69033b1255301b53",
+      "objectSHA256": "04c48c51a5983ffaaee9878d8ddc5dfd636d58202409fe9ed9d99a50e20ed9ab",
+      "seconds": 10.05
+    },
+    "Check130Bit": {
+      "sourceSHA256": "8666b97319c5bb876da518adc3c126d9f261485cc331b9b750937f92775dcc84",
+      "objectSHA256": "dfbe7b5f15e2138be92fb571074baf00185d6901a78caa37034ffae25dc36519",
+      "seconds": 11.38
+    },
+    "Check130Diff": {
+      "sourceSHA256": "a5c5a30bdfd619706ed76ea6db88a57f5ce1b27768ca35af5393a7e6cef7e6cd",
+      "objectSHA256": "36e54191e19bc1734450be01f05352650aa7944e20ffe456551fc80e2d49e2fc",
+      "seconds": 10.82
+    },
+    "Check130Rows": {
+      "sourceSHA256": "06ad6876fd653da1144755c6814621300acab56993cb9f9a42f2da815a8436ff",
+      "objectSHA256": "70bfa0a8e0a8f0930bcd94e1ab7c03beabd19dbe4d3c662a0c0182dd95d18bd6",
+      "seconds": 11.77
+    },
+    "Check130Base": {
+      "sourceSHA256": "03d9f0f9d705e4b577e60b2b68e0014789a9fcf94bc1603dd3b7229568cd5426",
+      "objectSHA256": "29e43c7ea411e2fe413d2c3e3885583fefb95f3ca65dfaf6f8e9051ce64f0b70",
+      "seconds": 11.6
+    },
+    "Check130Pools": {
+      "sourceSHA256": "5b4d7b88db58feed1904d7dee6aa132c7f4c0527ee912ce02b2531a86ace6114",
+      "objectSHA256": "8384a6390a42115bf6988960324f4113f73897ec0065251e8cab65ca1e0d4e7b",
+      "seconds": 5.89
+    },
+    "Check130Ordered": {
+      "sourceSHA256": "7e56bc2225e7736f8df5972f80b5e034e4c66c6b15ccbcec8cd9744a68a4fb13",
+      "objectSHA256": "38f224abc0fb82f352d258b71cca4b7e2622c9331da373698b08eb91bb14b15c",
+      "seconds": 11.36
+    },
+    "Check130Semantics": {
+      "sourceSHA256": "d4f3119e86a256e0f7c257e2ad30e10309af1501eb68d0d9b28c10b1c86ecede",
+      "objectSHA256": "fb9c7ba5ffb3511674f51e9527cf8dba042972cbb1a7f919925ebfa6c90315ec",
+      "seconds": 11.44
+    }
+  },
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "priorSource": "https://github.com/jacklarmer/open-math-agents/blob/3d78218a7eb718b84749c55e53b8e3080a82ba90/Mod330OriginalH1.zip",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "totalSeconds": 95.97
+}

@@ -1,0 +1,19 @@
+{
+  "Normalize": {
+    "source": "abe7f9a4ab703e5c480a66ae126a7a7a2fda1176eae8ea4be241e6d30c2010c3",
+    "object": "d7733b05b6677261268dacdfac755118bc1fc4aae32a320aaa90a17f09b0db55",
+    "seconds": 27.58,
+    "axioms": [
+      "'Mod130.normalize_to_one_or_two' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod130.normalize_to_one_or_triple_of_odd' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "Pivot": {
+    "source": "0fae832a07d7344bc690c80a4e0696d6713d8214d2a18337da68eb78058be146",
+    "object": "171e839c483796b757e166c67182e52a13e8609c78d10f8972216a46416ed783",
+    "seconds": 25.32,
+    "axioms": [
+      "'Mod130.normalize_to_one_or_triple' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  }
+}

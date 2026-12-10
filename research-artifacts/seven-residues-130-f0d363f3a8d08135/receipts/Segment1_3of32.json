@@ -1,0 +1,16 @@
+{
+  "module": "Segment1_3of32",
+  "exit": 0,
+  "status": "finished",
+  "seconds": 33.8,
+  "peakMiB": 603.3,
+  "inputs": {
+    "Segment1_3of32.lean": "69180deae55ea61197f8804b193318004702425c0922096c1aa3d5eda95f136a",
+    "Check130.lean": "48ac0ab11d5a3a75963c61db13c153dcf98feb89f50e9dce8284a5705a09de7b",
+    "Check130Parts.lean": "93e0bc80b24ea5b4af4efb367220a91cca1a51327bd3d1e7163fb0dd207b6bac"
+  },
+  "axioms": [
+    "'Mod130.Check.SevenCert.ok1_29' depends on axioms: [propext, Quot.sound]"
+  ],
+  "object": "54947c6d7da9814423f698d7717d1034be4190287f90b50b7c07006ee01cb960"
+}

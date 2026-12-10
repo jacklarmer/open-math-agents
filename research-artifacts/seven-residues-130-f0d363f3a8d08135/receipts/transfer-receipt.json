@@ -1,0 +1,17 @@
+{
+  "SixWitness": {
+    "sourceSHA256": "5d05a3e90f3f48f956e5b7bdc00a7a441c33778f560cc1d5e59d95355a2a8da4",
+    "objectSHA256": "d1f72e898fd77338e22d136ee43fba114b2d4b53979e75fd6c73594694a51930",
+    "verified": [
+      "'Mod130.sixWitness_size_and_unique' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "Coset390": {
+    "sourceSHA256": "a47d583cb7fb28bfa5c3cfb54fa8beef2b9ca2f4d67b519e8088dc03518c690b",
+    "objectSHA256": "7866ac8e91b39e74a1fd88404ba38b30d13885442394aada9f237404910a87bd",
+    "verified": [
+      "'Mod390.class_le_six_of_seven' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.violation_of_heavy_class' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  }
+}

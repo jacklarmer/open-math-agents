@@ -1,0 +1,39 @@
+{
+  "modulus": 130,
+  "size": 7,
+  "shortestGapRepresentatives": {
+    "11": [
+      0,
+      null
+    ],
+    "12": [
+      0,
+      null
+    ],
+    "13": [
+      0,
+      null
+    ],
+    "14": [
+      0,
+      null
+    ],
+    "15": [
+      0,
+      null
+    ],
+    "16": [
+      0,
+      null
+    ],
+    "17": [
+      0,
+      null
+    ],
+    "18": [
+      0,
+      null
+    ]
+  },
+  "seconds": 0.273
+}

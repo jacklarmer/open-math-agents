@@ -1,0 +1,15 @@
+{
+  "exit": 0,
+  "axioms": [
+    "'Mod390.class_le_six' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Mod390.capacity_of_seven_in_class' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "files": {
+    "Sharp130.lean": "1337389c73e9a0e386661d267419bcf026107dac1ca0d934c6c753d7037a3bb1",
+    "Sharp130.olean": "1ed8a3b777cb8815ff0e484836b5a96079a6573ef7e3f8d6cbd99856aef26c2c",
+    "Coset390.lean": "a47d583cb7fb28bfa5c3cfb54fa8beef2b9ca2f4d67b519e8088dc03518c690b",
+    "Coset390.olean": "7866ac8e91b39e74a1fd88404ba38b30d13885442394aada9f237404910a87bd",
+    "SevenClass390.lean": "4f04761b4496f07dba4ab268165d001cf8ea8304494520d2abd8801e34d33fd6",
+    "SevenClass390.olean": "9d26ac2f5b48d49e07ecfd5524f8ac85641c0100cd3906b782167bd82a81e646"
+  }
+}

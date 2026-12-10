@@ -1,0 +1,13 @@
+# Seven residues modulo 130
+
+The largest subset of the cyclic group of order 130 with the following property has six elements. At every anchor \(a\) of the set, different subsets of the remaining elements give different sums of \(x-a\). The set \(\{0,1,3,7,15,31\}\) attains six.
+
+For the upper bound, an affine change of coordinates sends a pair with invertible difference to \(0,1\). The finite checker extends this seed one point at a time. At each anchor it keeps the differences between centered subset sums. These differences forbid exactly the extensions that would create a collision at an old anchor. A separate check tests the new anchor. Lean proves the search is complete and verifies the finite result in independent segments.
+
+If all differences are nonunits, a seven-point configuration still has a pair whose difference has gcd 2 with 130. Otherwise the projections of any two points agree modulo 5 or modulo 13. Such points all lie in a single row or column of the residue grid, leaving at most 26 possible sums for the 64 subsets at an anchor. Normalize the pair to \(0,2\). If the seven points all have even parity, there are two points with equal residue modulo 5. Center at one and toggle the other. Counts in the five residue classes of even sums modulo 10 are even and at most 13 each, so at most 60 sums are available. An odd point is therefore present. Its nonunit differences with 0 and 2 force it to be 15 or 117. Reflection exchanges these values. There are only 19 residues compatible with all three anchors \(0,2,15\); a second finite check closes this case.
+
+The exact endpoints are `Mod130.no_seven`, `Mod130.collision_of_seven`, and `Mod130.maximum_six`. The proof uses the pinned Lean 4.33.1 kernel and Mathlib revision `0df444a360eaa60ab8c11dca51a86af692955474`. The bit-mask semantics and the affine transport adapt the earlier public modulus-330 proof. [Earlier modulus-330 source](https://github.com/jacklarmer/open-math-agents/blob/3d78218a7eb718b84749c55e53b8e3080a82ba90/Mod330OriginalH1.zip)
+
+Multiplication by three identifies the group of order 130 with the multiples of three modulo 390. After a translation this applies to each residue class modulo three. In a collision-free configuration modulo 390 each such class therefore has at most six points. The two resulting endpoints are `Mod390.class_le_six` and `Mod390.capacity_of_seven_in_class`.
+
+Extract the ZIP and run `lake env python /path/to/replay.py --jobs 4` from the pinned Mathlib environment. The replay checks the source manifest, compiles the sources in an empty temporary directory, and prints the final axiom audits. The source bundle includes the numerical proof segments.
