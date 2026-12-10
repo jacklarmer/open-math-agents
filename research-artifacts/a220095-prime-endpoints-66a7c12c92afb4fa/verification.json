@@ -1,0 +1,154 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "leanSourceSHA256": "11d9472187fbc6aafb549acb5f83af65c95709fb7ee4b4f391a01ee92d0217d4",
+  "integerReplay": {
+    "integerUpperInclusive": 200000,
+    "directCheckUpperInclusive": 127,
+    "failures": [
+      1,
+      2,
+      11,
+      29,
+      125,
+      126,
+      127
+    ],
+    "primeEndpointsChecked": 17953,
+    "strictTailRecords": [
+      {
+        "p": 127,
+        "q": 131,
+        "gap": 4
+      },
+      {
+        "p": 131,
+        "q": 137,
+        "gap": 6
+      },
+      {
+        "p": 139,
+        "q": 149,
+        "gap": 10
+      },
+      {
+        "p": 199,
+        "q": 211,
+        "gap": 12
+      },
+      {
+        "p": 293,
+        "q": 307,
+        "gap": 14
+      },
+      {
+        "p": 523,
+        "q": 541,
+        "gap": 18
+      },
+      {
+        "p": 887,
+        "q": 907,
+        "gap": 20
+      },
+      {
+        "p": 1129,
+        "q": 1151,
+        "gap": 22
+      },
+      {
+        "p": 1327,
+        "q": 1361,
+        "gap": 34
+      },
+      {
+        "p": 9551,
+        "q": 9587,
+        "gap": 36
+      },
+      {
+        "p": 15683,
+        "q": 15727,
+        "gap": 44
+      },
+      {
+        "p": 19609,
+        "q": 19661,
+        "gap": 52
+      },
+      {
+        "p": 31397,
+        "q": 31469,
+        "gap": 72
+      },
+      {
+        "p": 155921,
+        "q": 156007,
+        "gap": 86
+      }
+    ]
+  },
+  "axioms": {
+    "PrimeEndpoints.interval_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.gap_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.of_endpoint": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.bracket": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.of_strong_andrica": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.prime_below_127": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.tail_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.bounded_of_andrica": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.finite_cases": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.catalog_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.bounds_from_records": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.catalog_iff_records": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "PrimeEndpoints.gap_test_mono": []
+  }
+}
