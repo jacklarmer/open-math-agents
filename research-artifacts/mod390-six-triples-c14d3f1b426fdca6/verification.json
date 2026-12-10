@@ -1,0 +1,150 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "priorArchiveSHA256": "772b9ac90b7dc30319e9baffb8f3079a1c830ef61986b96eb12eeb96811aea75",
+  "registeredImport": {
+    "module": "OMAReductions.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2",
+    "sourceSHA256": "25415050257f4a51b21a8d94635f2896f98eade7393bb2bd0738a0273137d462"
+  },
+  "components": {
+    "PivotEscape390": {
+      "sourceSHA256": "fb417bd78af4a125e410b6ede817643206c836a4ea15d925abb891a88af6f097",
+      "objectSHA256": "217c0f8753549f91808b06ad0415b3e4b6ae5ee5fc424f254e50153584cfbd86",
+      "axiomReports": [
+        "'Mod390.NoPivot.exists_outside_five' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ThirdPoint390": {
+      "sourceSHA256": "10bbfe282d0337921cdbb47a629c73f56f72a007254bfdfc36252f39f0e111fd",
+      "objectSHA256": "6476bca8eceae5c6ce70d87a2a1931fcfce76b14cecbd3b117a993650d0e762b",
+      "axiomReports": [
+        "'Mod390.NoPivot.normalize_third_point' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "TripleTransfer390": {
+      "sourceSHA256": "ef69804ca91bd321b851cf26075da357cebe5eba8dba46f309fa4d6dd8ce8fd2",
+      "objectSHA256": "15ce0d7d7d8b8b6ee6463837b37f106be1d9a83e0a45b258ab7ebe18ced224ce",
+      "axiomReports": [
+        "'Mod390.NoPivot.collision_of_six_triples' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "EightPivot390": {
+      "sourceSHA256": "8b3cad9548480b6f5e5e59eee8d10f8b6debf7fd3ce4d75b94b5e6449eb105a7",
+      "objectSHA256": "61f076157f6c67d180e6d61404094f796ba6a08f9362f781f47f9bab9c532756",
+      "axiomReports": [
+        "'Mod390.NoPivot.generating_affine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Mod390.NoPivot.normalized_two_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "EightOrbitCover390": {
+      "sourceSHA256": "c79c864cb1b41c350cf89f86d8c6e5004a295f6ea60b18a32a9438d6ce8d5a86",
+      "objectSHA256": "3e9a9f05a61051df0302bdcc77285af62a75ef582bdfebb8e68480b5b0577b32",
+      "axiomReports": [
+        "'Mod390.NoPivot.exists_affine_third_seed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Mod390.NoPivot.eight_orbit_cover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "GlobalEight390": {
+      "sourceSHA256": "8e89c95ea888d075e89b1886d73349b2fa5761248e01eb708670c4054dd96a3a",
+      "objectSHA256": "fb73e13261e174e1a20b8f8ea1278a7923dc14959a325a617cdcfa907542e4f8",
+      "axiomReports": [
+        "'Mod390.any_nine_collision' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Mod390.global_maximum_of_registered' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Mod390.registered_iff_global_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "Ring390Proper": {
+      "sourceSHA256": "7453429da722bb33329309cbb0e6c4f24996033d50422abfb17b30d9d1591878",
+      "objectSHA256": "28804f5c402ad4e2b18ed774f28e0e1248df4a3ae73e326e19774823c2f91eaa",
+      "axiomReports": [
+        "'Ring390.proper_collision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "RegisteredGlobal390": {
+      "sourceSHA256": "9ca11a928659da720c9db9a730c375f354720a9ac01b8e10ccd029898f61b965",
+      "objectSHA256": "177ddbc1a4396bc84bcaadc5fe455d90b1a55432b75b5d8ac39c40a20af18475",
+      "axiomReports": [
+        "'Mod390.registered_H2_iff_global_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "Threshold390": {
+      "sourceSHA256": "3a3170fdcc0779c1695e8e385086f9a8879fe0ffa46e7a4d80bf89768cb0c53e",
+      "objectSHA256": "dc1679a9497f9f202f58a9a2316c2b9f53f1c8945c6401f094d571dcbe26be35",
+      "axiomReports": [
+        "'Mod390.eight_counterexample_four_outsiders' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Mod390.eight_counterexample_five_outsiders' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Mod390.eight_counterexample_no_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "ThreeChecks390": {
+      "sourceSHA256": "a21e48dd054c50a8d4db2fd0686802f019eb409abcfdb26acc96fa4f2585e8ee",
+      "objectSHA256": "86edc86db97ef356ecb4cf56d22ef4892910992bf15276ed287de340f9f7a5aa",
+      "axiomReports": [
+        "'Mod390.capacity_from_three_checks' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "OrbitCheck390": {
+      "sourceSHA256": "5b671aa11b15cace712eb1896697a29806c45a9ff1e7b8186f9e874d9b1f7bb1",
+      "objectSHA256": "54fb905f59ece7c5dee3c2bb2ee87c9f5195454fa82f2f115eec075c427ec328",
+      "axiomReports": [
+        "'Mod390.OrbitCheck.no_collision_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]",
+        "'Mod390.OrbitCheck.generatingEight_of_properties' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    },
+    "OrbitRepresentatives390": {
+      "sourceSHA256": "ab2999e14b58cfdaeed647041eefe543dc406c2858e21e571ba9c30bfba0d28c",
+      "objectSHA256": "c4cfa3e306ec25171d4a9935870c1c4e02ee6266a03de9a85c36b3e107575e4a",
+      "axiomReports": [
+        "'Mod390.OrbitCheck.count_and_distinct' depends on axioms: [propext, Quot.sound]",
+        "'Mod390.OrbitCheck.all_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]"
+      ]
+    }
+  },
+  "commonEnvironmentAudit": {
+    "PivotEscape390": [
+      "'Mod390.NoPivot.exists_outside_five' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "ThirdPoint390": [
+      "'Mod390.NoPivot.normalize_third_point' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "TripleTransfer390": [
+      "'Mod390.NoPivot.collision_of_six_triples' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "EightPivot390": [
+      "'Mod390.NoPivot.generating_affine' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.NoPivot.normalized_two_pivot' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "EightOrbitCover390": [
+      "'Mod390.NoPivot.exists_affine_third_seed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.NoPivot.eight_orbit_cover' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "GlobalEight390": [
+      "'Mod390.any_nine_collision' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.global_maximum_of_registered' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.registered_iff_global_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Ring390Proper": [
+      "'Ring390.proper_collision' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "RegisteredGlobal390": [
+      "'Mod390.registered_H2_iff_global_maximum' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "Threshold390": [
+      "'Mod390.eight_counterexample_four_outsiders' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.eight_counterexample_five_outsiders' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.eight_counterexample_no_three' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "ThreeChecks390": [
+      "'Mod390.capacity_from_three_checks' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "OrbitCheck390": [
+      "'Mod390.OrbitCheck.no_collision_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Mod390.OrbitCheck.generatingEight_of_properties' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "OrbitRepresentatives390": [
+      "'Mod390.OrbitCheck.count_and_distinct' depends on axioms: [propext, Quot.sound]",
+      "'Mod390.OrbitCheck.all_representatives' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ]
+  },
+  "eightOrbitReportSHA256": "cddc0e3c15fe4bbafb52649fc0dbf083b7835e95760488188949a217a0c77e1d"
+}
