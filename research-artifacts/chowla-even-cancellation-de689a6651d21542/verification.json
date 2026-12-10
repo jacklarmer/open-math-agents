@@ -1,0 +1,26 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "prerequisiteGitBlobs": {
+    "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean": "75df73027b0ca2d3edfb110b873530b1e518e6aa",
+    "OMAReductions/R_ChowlaLiouvilleConjecture_chowla_liouville_conjecture_variants_logarithmic_two_point_R1.lean": "df0f091ff5808fafc556cd922cbdc282aab9a019"
+  },
+  "sha256": {
+    "FormalConjectures/Wikipedia/ChowlaLiouvilleConjecture.lean": "3a33274abc56422874440f65314c8c34fb4142b0189c41f59120af2cf2180ca3",
+    "OMAReductions/R_ChowlaLiouvilleConjecture_chowla_liouville_conjecture_variants_logarithmic_two_point_R1.lean": "b265f848d9e85f3e1caa72472d92e57583b73037b7dc6997e6ccdaa5ba8ef5bf",
+    "ParentFromEven.lean": "3f8b871b9cc96e8bf9e4f72d708ba14457f9a2a46da721a8e02313edeecd8c1d"
+  },
+  "axioms": {
+    "ChowlaEven.parent_of_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "ChowlaEven.odd_of_even": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

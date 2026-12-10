@@ -1,0 +1,12 @@
+{
+  "source": "ParentFromEven.lean",
+  "sourceSHA256": "3f8b871b9cc96e8bf9e4f72d708ba14457f9a2a46da721a8e02313edeecd8c1d",
+  "objectSHA256": "374dfcce33ff4890a7d84dfd6c199f0ebf3271a8ee51aded8b796e63bfc7df2c",
+  "parentReduction": "ChowlaLiouvilleConjecture.chowla_liouville_conjecture.variants.logarithmic_two_point.R1.lean",
+  "parentReductionSHA256": "ef3fad4cdee19ca16605ac315ac0b49a8b63393874a3d3949faf6eb24eb9de54",
+  "axioms": [
+    "'ChowlaEven.parent_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'ChowlaEven.odd_of_even' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "exitCode": 0
+}
