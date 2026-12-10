@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:22:16.008547+00:00",
+  "seconds": 13.86,
+  "sourceSHA256": "c543da326f7c927c396b83c17965a3974cc60725fa2a97c5f850067ff4fc973a",
+  "objectSHA256": "dcc0d6004dc2f7a3da9f520bad370dac098a148ebaec6b0352e25dd1d77dd2f6",
+  "log": "'Mod462.collision_affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.unit_scale_gcd462' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

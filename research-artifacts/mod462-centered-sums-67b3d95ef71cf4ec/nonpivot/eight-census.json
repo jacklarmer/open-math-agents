@@ -1,0 +1,489 @@
+{
+  "modulus": 462,
+  "regime": "all differences nonunit mod154",
+  "tripleCounts": [
+    {
+      "anchor": [
+        0,
+        7,
+        106
+      ],
+      "all": 65,
+      "generating": 65
+    },
+    {
+      "anchor": [
+        0,
+        7,
+        260
+      ],
+      "all": 84,
+      "generating": 84
+    },
+    {
+      "anchor": [
+        0,
+        7,
+        414
+      ],
+      "all": 44,
+      "generating": 44
+    },
+    {
+      "anchor": [
+        0,
+        21,
+        120
+      ],
+      "all": 42,
+      "generating": 42
+    },
+    {
+      "anchor": [
+        0,
+        21,
+        274
+      ],
+      "all": 124,
+      "generating": 124
+    },
+    {
+      "anchor": [
+        0,
+        21,
+        428
+      ],
+      "all": 124,
+      "generating": 124
+    }
+  ],
+  "pairCounts": [
+    {
+      "anchor": [
+        0,
+        7
+      ],
+      "all": 580,
+      "generating": 580
+    },
+    {
+      "anchor": [
+        0,
+        21
+      ],
+      "all": 872,
+      "generating": 872
+    }
+  ],
+  "orbitCount": 29,
+  "zeroContaining": 27040,
+  "ordinarySubsetsChecked": 29696,
+  "representatives": [
+    {
+      "points": [
+        0,
+        2,
+        14,
+        24,
+        68,
+        288,
+        294,
+        343
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        14,
+        24,
+        90,
+        134,
+        140,
+        189
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        14,
+        24,
+        294,
+        343,
+        354,
+        398
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        14,
+        35,
+        42,
+        156,
+        288,
+        354
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        14,
+        35,
+        42,
+        288,
+        354,
+        442
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        14,
+        35,
+        134,
+        154,
+        200,
+        224
+      ],
+      "stabilizer": 6,
+      "anchoredImages": 160
+    },
+    {
+      "points": [
+        0,
+        2,
+        14,
+        42,
+        156,
+        189,
+        288,
+        354
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        14,
+        42,
+        288,
+        343,
+        354,
+        442
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        16,
+        88,
+        121,
+        220,
+        264,
+        296
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        30,
+        110,
+        114,
+        154,
+        275
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        30,
+        110,
+        114,
+        154,
+        429
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        72,
+        121,
+        154,
+        254,
+        418
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        72,
+        154,
+        254,
+        418,
+        429
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        121,
+        128,
+        132,
+        212,
+        286
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        121,
+        128,
+        154,
+        212,
+        264
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        121,
+        128,
+        212,
+        264,
+        396
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        121,
+        132,
+        254,
+        286,
+        380
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        121,
+        154,
+        254,
+        264,
+        380
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        121,
+        254,
+        264,
+        380,
+        396
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        128,
+        132,
+        212,
+        220,
+        275
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        128,
+        132,
+        212,
+        275,
+        286
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        128,
+        154,
+        212,
+        264,
+        275
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        128,
+        212,
+        264,
+        275,
+        396
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        132,
+        220,
+        254,
+        275,
+        380
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        132,
+        254,
+        275,
+        286,
+        380
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        154,
+        254,
+        264,
+        275,
+        380
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        22,
+        254,
+        264,
+        275,
+        380,
+        396
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        24,
+        56,
+        84,
+        156,
+        189,
+        398
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    },
+    {
+      "points": [
+        0,
+        2,
+        24,
+        56,
+        84,
+        156,
+        343,
+        398
+      ],
+      "stabilizer": 1,
+      "anchoredImages": 960
+    }
+  ]
+}

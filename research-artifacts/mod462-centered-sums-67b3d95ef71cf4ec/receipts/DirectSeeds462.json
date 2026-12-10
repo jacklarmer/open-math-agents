@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:23:52.169499+00:00",
+  "seconds": 14.76,
+  "sourceSHA256": "cab37995e7d9db50c4378cfa6daeb557358a12fb8f6b3c967f1efd4f24ec7048",
+  "objectSHA256": "fd0ecfe5a0c2c74490c8c1acce5272d4047fefd755429b95234fe943053fe85c",
+  "log": "'Mod462.Direct.mandatory_outsider' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.Direct.normalize_third' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.Direct.collision_of_seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

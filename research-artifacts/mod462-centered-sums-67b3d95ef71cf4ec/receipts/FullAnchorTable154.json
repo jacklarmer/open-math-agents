@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:32:13.423688+00:00",
+  "seconds": 12.45,
+  "sourceSHA256": "d04684f607f702788aef4afea0890960ae0c8ee45ce7cc215fa67b07e9893e48",
+  "objectSHA256": "fd55e85a1215cb3b1170e43cfed7d068c8d51889cdbdeb44f9166e428a6fa1e7",
+  "log": "'Mod154.FullAnchors.five_full_anchors' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod154.FullAnchors.representative_histogram' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

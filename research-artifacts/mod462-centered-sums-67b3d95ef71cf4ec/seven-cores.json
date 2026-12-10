@@ -1,0 +1,20 @@
+{
+  "modulus": 462,
+  "quotient": 154,
+  "internalSize": 7,
+  "anchor": 1,
+  "counts": {
+    "sevenCores": 372,
+    "fullDifference": 372,
+    "fullShiftedDifference": 372,
+    "outsidePoolSizes:34": 278,
+    "twoOutsidePairs": 156070,
+    "differentClassEliminated": 80422,
+    "sameClassEliminated": 75648,
+    "outsidePoolSizes:0": 62,
+    "outsidePoolSizes:4": 16,
+    "outsidePoolSizes:2": 16
+  },
+  "examples": {},
+  "seconds": 11.78
+}

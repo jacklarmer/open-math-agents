@@ -1,0 +1,15 @@
+{
+  "orbitCount": 3581,
+  "stabilizers": {
+    "1": 3547,
+    "2": 31,
+    "6": 3
+  },
+  "fixedNormalizedPairs": {
+    "3": 39838,
+    "7": 580,
+    "21": 872
+  },
+  "setsContainingZero": 3420480,
+  "censusLF_SHA256": "d873f8574b0a6472133f9932d50a12c1d231132e2be87446269390a3341456e0"
+}

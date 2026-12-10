@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:25:12.644197+00:00",
+  "seconds": 14.61,
+  "sourceSHA256": "dc51c3ce2d13061074a20c2a46a7e6cecc928afea48fab2044b379171d3feef0",
+  "objectSHA256": "567c418051a496ad8deeaabc332c74308f362ed92e75f617047fc838c1661fab",
+  "log": "'Mod462.two_outside_of_seven_coverage' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

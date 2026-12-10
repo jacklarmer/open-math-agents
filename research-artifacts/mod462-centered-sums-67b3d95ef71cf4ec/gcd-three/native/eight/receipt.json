@@ -1,0 +1,35 @@
+{
+  "modulus": 462,
+  "anchors": [
+    0,
+    3
+  ],
+  "normalizedSets": 39838,
+  "normalizedByOutsiders": {
+    "0": 0,
+    "1": 3680,
+    "2": 17802,
+    "3": 12096,
+    "4": 4784,
+    "5": 1440,
+    "6": 36
+  },
+  "generatingSets": 39838,
+  "coverage": "Direct increasing six-point completion of {0,3} over all compatible points. No generation, outsider or subgroup restrictions.",
+  "validation": {
+    "centersChecked": 318704,
+    "distinctCenteredSubsetSumsChecked": 40794112,
+    "crossCheckedSeedOrbitMembers": 68,
+    "seedCensusSHA256": "14309a5eac7028f18920fe0f57aaf5a935a5c67d699d464db1a89c0feb97d5d8"
+  },
+  "archive": "normalized-eight.jsonl.gz",
+  "format": "gzip of JSON Lines; each line is a sorted integer array, one eight-set, in lexicographic row order.",
+  "uncompressedSHA256": "2b4f270791412ee85e25cfd5d128f7a2233dc4e12d877b09847bd8d27a379eb4",
+  "archiveSHA256": "38621c70df0f7cef294098a3a5791e3810b1127b8a472767a789ab498f05a556",
+  "sourceSHA256": {
+    "export.c": "e3a87c3e93a0b8ea517f4c6438258cd9c508779fb4d75f6aabb08470038681b5",
+    "triples.c": "977483f97bedb5c2c80abc68376dc44e3d2ea509a53f25b80f682f6719b4ef58",
+    "export.py": "ef404229ae1050a3c1a39753da2ed7658fde70b481a9f3a71762cfbad9040f43"
+  },
+  "seconds": 24.522
+}

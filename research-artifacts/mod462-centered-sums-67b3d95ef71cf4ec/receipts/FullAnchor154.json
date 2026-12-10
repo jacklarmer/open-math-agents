@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:32:00.973641+00:00",
+  "seconds": 13.62,
+  "sourceSHA256": "b80b0ff0139222f8b6dbc32f8ffb7303f90b7b3dd0308fd7d3cb11c711109ac2",
+  "objectSHA256": "44e5adb5c1f3b82c6bd5c48e4cd32bbbd7a6df374134f2a5ac66542124b602f1",
+  "log": "'Mod154.FullAnchors.fullPoints_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod154.FullAnchors.mem_fullPoints_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

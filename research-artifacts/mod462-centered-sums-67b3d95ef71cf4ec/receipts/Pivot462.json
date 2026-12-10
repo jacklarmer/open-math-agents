@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:21:51.259486+00:00",
+  "seconds": 30.97,
+  "sourceSHA256": "8f7ddc2ec84f49b7a8ab6438c656d9ad032165ddb056ad36f1fdb39b6caeb9b7",
+  "objectSHA256": "73db99b8e2b435ebd79d67ada250e312910348a74b44c23acb4b0c2794b19905",
+  "log": "'Mod462.outsider_pool_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.outsider_pool_cells' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.normalized_outsiders_subset' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.eight_six_outside_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

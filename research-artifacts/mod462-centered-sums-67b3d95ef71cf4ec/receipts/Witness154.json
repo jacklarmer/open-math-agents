@@ -1,0 +1,4 @@
+{
+  "sourceSHA256": "404d9b57a54e072578c682e48cee45aeef76185c5bb1834ede6f3311b93087d2",
+  "log": "'Mod154.sevenWitness_size_and_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod154.cardinal_le_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod154.maximum_seven_of_no_eight' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}
