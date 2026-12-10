@@ -1,0 +1,165 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": {
+    "OrbitBalance": {
+      "sha256": "661b07db27f79a7593b0d6aed19e4353b6cb7143eb1a2a743e609f798fe6a79a",
+      "publicTheorems": [
+        "Erdos261OrbitBalance.gap_step",
+        "Erdos261OrbitBalance.coordinate",
+        "Erdos261OrbitBalance.weights_eq_sums",
+        "Erdos261OrbitBalance.balance",
+        "Erdos261OrbitBalance.hit_iff"
+      ]
+    },
+    "MaskFamilies": {
+      "sha256": "6a6bab5c13a94178e3068dba6d646f3ae6d7b70f04a14b4b21554998669372e3",
+      "publicTheorems": [
+        "OrbitSTS.parameters",
+        "OrbitSTS.start",
+        "OrbitSTS.strictMono_n",
+        "OrbitSTS.lower_bound",
+        "OrbitSTS.start_residue",
+        "OrbitSTS.take_prefix",
+        "OrbitSTS.hit_of_balance",
+        "OrbitSTS.family_hits",
+        "OrbitSTSExclusions.excludes",
+        "OrbitSTS.infinitely_many_new_starts",
+        "OrbitMask.weight_bounds",
+        "OrbitMask.hit",
+        "OrbitMask.weight_add_gapWeight",
+        "OrbitMask.hit_of_gap",
+        "OrbitMask.hit_start",
+        "OrbitMask.covered_hits",
+        "OrbitMask.sts_covered"
+      ]
+    }
+  },
+  "examples": [
+    {
+      "n": 5945,
+      "q": 11,
+      "steps": 14,
+      "terminalLevel": 5960
+    },
+    {
+      "n": 6100783,
+      "q": 21,
+      "steps": 24,
+      "terminalLevel": 6100808
+    },
+    {
+      "n": 6247225125,
+      "q": 31,
+      "steps": 34,
+      "terminalLevel": 6247225160
+    }
+  ],
+  "axioms": {
+    "Erdos261OrbitBalance.gap_step": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Erdos261OrbitBalance.coordinate": [
+      "propext",
+      "Quot.sound"
+    ],
+    "Erdos261OrbitBalance.weights_eq_sums": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos261OrbitBalance.balance": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos261OrbitBalance.hit_iff": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTS.parameters": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTS.start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTS.strictMono_n": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTS.lower_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTS.start_residue": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTS.take_prefix": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OrbitSTS.hit_of_balance": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OrbitSTS.family_hits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTSExclusions.excludes": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitSTS.infinitely_many_new_starts": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitMask.weight_bounds": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitMask.hit": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitMask.weight_add_gapWeight": [
+      "propext",
+      "Quot.sound"
+    ],
+    "OrbitMask.hit_of_gap": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitMask.hit_start": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitMask.covered_hits": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "OrbitMask.sts_covered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
