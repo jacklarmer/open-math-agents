@@ -1,0 +1,5 @@
+{
+  "exit": 0,
+  "sha256": "fb417bd78af4a125e410b6ede817643206c836a4ea15d925abb891a88af6f097",
+  "axioms": "'Mod390.NoPivot.exists_outside_five' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

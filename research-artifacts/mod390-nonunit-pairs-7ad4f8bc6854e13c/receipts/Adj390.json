@@ -1,0 +1,6 @@
+{
+  "source": "b28d9aa8acd25a990eb12d255de2f82399f27c3ee034199dba75f5a8f87fc96b",
+  "object": "bef5834ce2a48e7a9fa4a340b0d450ccfe28b720f3c510f5edd2d5d4ae71c5f0",
+  "seconds": 13.46,
+  "log": "Adj390.lean:10:2: warning: exponent 390 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n"
+}

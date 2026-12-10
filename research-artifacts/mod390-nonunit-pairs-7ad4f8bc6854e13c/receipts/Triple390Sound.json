@@ -1,0 +1,6 @@
+{
+  "source": "02867402de522eb8be49318df03677c5ecf0bc347b6bd50bed30c6299b239077",
+  "object": "f8c2a8c0af91ee808cc349f126aab23bb74fb567e80ea2f38785f269de05fc88",
+  "seconds": 12.64,
+  "log": "Triple390Sound.lean:30:6: warning: exponent 390 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'Mod390.Check.Triples.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

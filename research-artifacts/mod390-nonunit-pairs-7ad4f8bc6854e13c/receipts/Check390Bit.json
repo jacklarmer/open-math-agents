@@ -1,0 +1,6 @@
+{
+  "source": "1e198949f8f6fc569711ddaf5df3ec2426ae928a52a3d2fa2b6819cbfd5c2336",
+  "object": "a08b0b51e411b95fff3e29d6d7d6972c9b29d46527d78e9eb73059ab4cd09eed",
+  "seconds": 17.21,
+  "log": "'Mod390.Bits.tracksNat_insert' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod390.Bits.unique_insert_nat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod390.Bits.no_overlap_of_no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

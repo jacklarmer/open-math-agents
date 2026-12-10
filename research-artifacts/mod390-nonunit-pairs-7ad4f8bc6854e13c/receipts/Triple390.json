@@ -1,0 +1,6 @@
+{
+  "source": "933215c61dc14d72fb7ffd466b7f09c1b4e06a6dd0d813bb48a18ad9f2ddba94",
+  "object": "fec324082b4d7e36ad4e738eacf26b650627a4f2dcb537f8deb3e6c3dce24c8d",
+  "seconds": 1.3,
+  "log": "Triple390.lean:47:29: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n"
+}

@@ -1,0 +1,6 @@
+{
+  "source": "9d02d9ddd01b61cfbe35e1326782d904870edd33f4363b09f08fb11ac53b5f43",
+  "object": "ddd3606d99f2baf1904973adecbdefa4638689f48af4b1b1de223f5653f2b50e",
+  "seconds": 8.07,
+  "log": "Check390Pools.lean:41:2: warning: exponent 390 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n"
+}

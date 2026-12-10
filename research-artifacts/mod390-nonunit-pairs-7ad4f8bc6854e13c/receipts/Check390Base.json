@@ -1,0 +1,6 @@
+{
+  "source": "19a2a1a4b113d0d56a7a8e41df6d6413fd8ecc720c6fb977deabc36fe35bd83b",
+  "object": "2fc889459419e54a6e7f132aab3a889b056b1bd60790d841aad56d97ba70278f",
+  "seconds": 12.49,
+  "log": "Check390Base.lean:13:8: warning: exponent 390 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'Mod390.Rows.base_points' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod390.Rows.base_ok' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

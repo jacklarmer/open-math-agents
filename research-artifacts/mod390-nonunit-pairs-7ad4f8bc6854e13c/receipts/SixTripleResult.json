@@ -1,0 +1,6 @@
+{
+  "source": "5874f0575c174d32456e05045d949ccc6671de39103a5ff267e1214e12062273",
+  "object": "8f7b17a39283ce01f3b02da9adf6e663adc6eb839cbcaad6a6bd2a266f5728eb",
+  "seconds": 15.27,
+  "log": "'Mod390.NoPivot.collision_of_nonunit130_pairs_via_triples' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

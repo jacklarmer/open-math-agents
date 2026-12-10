@@ -1,0 +1,31 @@
+import Triple390
+namespace Mod390.Check.Triples.Numeric
+private def ys5_356_320 : List Nat := [382, 380, 370, 360, 350, 340, 330]
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 10000000 in
+theorem yes5_356_320 : first 5 356 320 = true := by
+  apply first_of_domain (ys := ys5_356_320) (by decide +kernel)
+  repeat' apply And.intro
+  all_goals first | exact True.intro | as_aux_lemma => decide +kernel
+private def ys5_356_240 : List Nat := [382, 380, 370, 360, 350, 340, 330, 320, 310, 304, 300, 290, 280, 278, 270, 265, 260, 252, 250]
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 10000000 in
+theorem yes5_356_240 : first 5 356 240 = true := by
+  apply first_of_domain (ys := ys5_356_240) (by decide +kernel)
+  repeat' apply And.intro
+  all_goals first | exact True.intro | as_aux_lemma => decide +kernel
+private def ys5_356_150 : List Nat := [382, 380, 370, 360, 350, 340, 330, 320, 310, 304, 290, 280, 278, 270, 265, 260, 252, 230, 226, 220, 210, 200, 190, 180, 174, 170, 160]
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 10000000 in
+theorem yes5_356_150 : first 5 356 150 = true := by
+  apply first_of_domain (ys := ys5_356_150) (by decide +kernel)
+  repeat' apply And.intro
+  all_goals first | exact True.intro | as_aux_lemma => decide +kernel
+private def ys5_356_80 : List Nat := [382, 380, 370, 360, 350, 340, 330, 304, 300, 290, 280, 278, 270, 265, 260, 252, 250, 240, 230, 226, 220, 210, 200, 190, 180, 174, 170, 150, 148, 140, 135, 130, 122, 120, 110, 100, 96, 90]
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 10000000 in
+theorem yes5_356_80 : first 5 356 80 = true := by
+  apply first_of_domain (ys := ys5_356_80) (by decide +kernel)
+  repeat' apply And.intro
+  all_goals first | exact True.intro | as_aux_lemma => decide +kernel
+end Mod390.Check.Triples.Numeric

@@ -1,0 +1,6 @@
+{
+  "source": "85fffb848796a35bc2ba80fdffcac439d2f6fcd569a2217042f6529875c8f99a",
+  "object": "847b73badcfb1fc7e6a69625805b55b92aa6fb664a3d205b3c13143c735dbfb2",
+  "seconds": 15.64,
+  "log": "'Mod390.Differences.tracksD_insert' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod390.Differences.differenceBit_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod390.Differences.candidateBit_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n"
+}

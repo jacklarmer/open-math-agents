@@ -1,0 +1,16 @@
+{
+  "utc": "2026-12-10T08:02:27.155706+00:00",
+  "exit": 0,
+  "command": [
+    "lean",
+    "-j1",
+    "-DautoImplicit=false",
+    "-o",
+    "ThirdPoint390.olean",
+    "ThirdPoint390.lean"
+  ],
+  "sourceSHA256": "10bbfe282d0337921cdbb47a629c73f56f72a007254bfdfc36252f39f0e111fd",
+  "objectSHA256": "6476bca8eceae5c6ce70d87a2a1931fcfce76b14cecbd3b117a993650d0e762b",
+  "dependencyObjectSHA256": "f4b7f9becafb6c1e4c99095ddca67c5d8a80c199a399887a332244b854ae722b",
+  "log": "'Mod390.NoPivot.normalize_third_point' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

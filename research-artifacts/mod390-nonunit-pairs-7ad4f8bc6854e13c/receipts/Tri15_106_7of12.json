@@ -1,0 +1,15 @@
+{
+  "module": "Tri15_106_7of12",
+  "exit": 0,
+  "status": "finished",
+  "seconds": 14.9,
+  "peakMiB": 491.9,
+  "inputs": {
+    "Tri15_106_7of12.lean": "6d1a2c1d2a039bf106a329b9b22b357e59a696a925aecfde3d55615135c74e63",
+    "Check390.lean": "84bde018ae1e779dae9c3b7de88a8b56b931601fd57948bcb349392b22a54b38",
+    "Check390Parts.lean": "c1d0063a179c176a255d51bc2385dd52bb5da7e7e69fff451fa0253a6861e6ab",
+    "Triple390.lean": "933215c61dc14d72fb7ffd466b7f09c1b4e06a6dd0d813bb48a18ad9f2ddba94"
+  },
+  "axioms": [],
+  "object": "c1de199ab0c20d737c23f88a7bbfbb3513c422bb285c9494e51eaa1b64166460"
+}
