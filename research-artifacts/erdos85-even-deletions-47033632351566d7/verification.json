@@ -1,0 +1,53 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sources": {
+    "FormalConjectures/ErdosProblems/85.lean": "f508be88603b663371c0b4cc7c15122b9b54529ecd6c10d1ac6e19fa8439e218",
+    "OMAReductions/R_Erdos85_erdos_85_R1.lean": "cb431bf204df7260f35a7d09ae73a96c40adc8ab946e64de8cd898b206e191bb",
+    "EvenPair.lean": "be6376dfc02361c59e39fcca0df767f601d1fc72e2e628439fa52b8b7b4c998d",
+    "RemoteDeletion.lean": "23c49a910c6780a9dbf7e02387e77142754727d089ddd2146bd5994c3a3a904a"
+  },
+  "axioms": {
+    "Erdos85Pair.no_friendship": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos85Pair.delete_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos85Pair.regular_unique_order": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos85Pair.separated_pair": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos85Pair.interpolate_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos85Pair.threshold_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos85Remote.remote_delete": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Erdos85Remote.short_walk_obstruction": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
