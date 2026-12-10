@@ -1,0 +1,29 @@
+{
+  "moduleOrder": [
+    "Base462",
+    "Capacity462",
+    "OrderSix462",
+    "Mod130Common",
+    "Coset390",
+    "Symmetries390",
+    "AffineStabilizer"
+  ],
+  "files": {
+    "README.md": "ddb34e420de77569cfec90d009be058222cd3b433713033be1122efad69679f3",
+    "lean/AffineStabilizer.lean": "6b780ec35c69354df6f81d3d58be3fd8d972ae2faa83da41a0130c236b2e8f72",
+    "lean/Base462.lean": "46b2c5f0dbe1d2aec8b8acb8a2079d8e203491e90ef93668da0f09a245e21d5f",
+    "lean/Capacity462.lean": "258c85ec5f56b464c43963cc6178d4641271ed97850c6c9aaf76653b99af342b",
+    "lean/Coset390.lean": "a47d583cb7fb28bfa5c3cfb54fa8beef2b9ca2f4d67b519e8088dc03518c690b",
+    "lean/Mod130Common.lean": "f9b1f3c15857c4660e26b108a2cf39d200ec861b11bd4de40d03122245185492",
+    "lean/OrderSix462.lean": "25f1673475c92a7fac35c569fcf039f1236d5306487d2e3ebde3b85d6dc784d9",
+    "lean/Symmetries390.lean": "0fcfd7ccf81440f6017fc23decb194ddbc4f487540f5a973db7afbcd366c0bee",
+    "receipts/AffineStabilizer.json": "7ae5eb2c0f6dfdbd1be9832f0c088768823c2dc75e783287ca7a2d0148906732",
+    "receipts/Base462.json": "4f8178e82ff4faad07a7b50f60a4f4cabc0f12af3d3ed89a220884a7402b1cb3",
+    "receipts/Capacity462.json": "c504b678a1953374aea6a764724aee5c2c4629a8d7b6b7164a6ce173017ef095",
+    "receipts/OrderSix462.json": "51e4ab36a735c1e13b67d8bcebc528da28063679d9cf6b712af4e0db11ded9cb",
+    "receipts/Symmetries390.json": "c8b9a2a29eeba9500fd0aefcfbb84288fbe70b54a69611dcfe7b762891ff2a73",
+    "registry/RegistryH4.lean": "cb72fa40a49ac4dfa73fa845368500b74d626fa07bc031b797cb7b3381624175",
+    "registry/receipt.json": "fedead40fbe7357bfaf2afc1eccc444c1dd46a4b3a61eccda0a68ad981a6e1ca",
+    "replay.py": "95825d59a7280aa2042ce3430d69810fe80d734f49a8d15ae5be67bace83693f"
+  }
+}

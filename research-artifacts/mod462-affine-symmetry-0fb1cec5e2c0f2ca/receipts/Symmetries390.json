@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:16:43.231276+00:00",
+  "seconds": 15.96,
+  "sourceSHA256": "0fcfd7ccf81440f6017fc23decb194ddbc4f487540f5a973db7afbcd366c0bee",
+  "objectSHA256": "b85374fe878b50493684f32a78172fcb04bfd88ca0f22a5f3e4f7d0d6467a57c",
+  "log": "'CenteredSymmetry.translation_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CenteredSymmetry.reflection_fixes' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod390.no_reflection' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

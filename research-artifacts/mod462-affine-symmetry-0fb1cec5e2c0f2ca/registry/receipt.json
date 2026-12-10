@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-10T08:45:35.385039+00:00",
+  "seconds": 37.73,
+  "main": "081c6481de884776bd149f3ff4b85fcaacae4605",
+  "target": "OMA.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2.H4",
+  "sourceSHA256": "cb72fa40a49ac4dfa73fa845368500b74d626fa07bc031b797cb7b3381624175",
+  "parentObjectSHA256": "c91d63391940565261e362da0959732fa3eb343a264e736144a7f194a39a8080",
+  "parentSourceSHA256": "25415050257f4a51b21a8d94635f2896f98eade7393bb2bd0738a0273137d462",
+  "log": "'Mod462.registeredH4_of_checked' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

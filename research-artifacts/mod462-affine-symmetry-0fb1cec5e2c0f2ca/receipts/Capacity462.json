@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:21:07.687313+00:00",
+  "seconds": 14.41,
+  "sourceSHA256": "258c85ec5f56b464c43963cc6178d4641271ed97850c6c9aaf76653b99af342b",
+  "objectSHA256": "58d9dce97a669822775847bf1bcf64bf0c5b91fb3759b415dde2fd18abac04c9",
+  "log": "'Mod462.overCapacity_of_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.collision_of_overCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

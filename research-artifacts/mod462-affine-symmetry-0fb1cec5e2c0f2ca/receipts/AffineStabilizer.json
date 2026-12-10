@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:39:24.725470+00:00",
+  "seconds": 10.39,
+  "sourceSHA256": "6b780ec35c69354df6f81d3d58be3fd8d972ae2faa83da41a0130c236b2e8f72",
+  "objectSHA256": "eb669d7aa8bc2630d02f7e6a30b7f3f14b329c58b2bcea5df44dd89d809bc03e",
+  "log": "'CenteredSymmetry.offset_unique' depends on axioms: [propext, Classical.choice, Quot.sound]\n'CenteredSymmetry.stabilizer_commutes' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}

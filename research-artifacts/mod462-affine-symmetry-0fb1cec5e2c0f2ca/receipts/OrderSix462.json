@@ -1,0 +1,7 @@
+{
+  "utc": "2026-12-10T08:39:14.249784+00:00",
+  "seconds": 20.48,
+  "sourceSHA256": "25f1673475c92a7fac35c569fcf039f1236d5306487d2e3ebde3b85d6dc784d9",
+  "objectSHA256": "46edf9d2052ac24dd95ac069d5257774319265757f36153359f5ef35994245f3",
+  "log": "'Mod462.OrderSix.exact_stabilizer' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.OrderSix.order_six' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod462.OrderSix.generating_witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
