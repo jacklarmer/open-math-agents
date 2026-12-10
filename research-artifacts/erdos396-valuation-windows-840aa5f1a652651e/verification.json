@@ -1,0 +1,159 @@
+{
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "modules": {
+    "CarryShell": {
+      "sha256": "e476790b70557be1526597dbe549e11730d1a5e19deee6f48e57a0fd8ccfd7ff",
+      "axioms": {
+        "OMA.CarryShell.full_carry_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.sharp_size": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.endpoint_attained": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "BlockValuation": {
+      "sha256": "a30f1671555c4ec29996c632234acc68b341aca1250a9eb82762b34ca3e7dd85",
+      "axioms": {
+        "OMA.CarryShell.factorial_valuation_block": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.centralBinom_factorization_block": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "BlockExtrema": {
+      "sha256": "c13e6cfd270702c18bb8c9610d880141bcb5dd81f5696c1f1db2346c7a98c220",
+      "axioms": {
+        "OMA.CarryShell.block_last_carries": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.block_all_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.block_some_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.first_full_block": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "UnitBlock": {
+      "sha256": "1cccbd5600491324577eda0123d90a73a1a13b79eb8c3ec1cc91573d133821d9",
+      "axioms": {
+        "OMA.CarryShell.unit_block_all_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.unit_block_some_iff": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.next_power_not_dvd_cofactor": [
+          "propext"
+        ]
+      }
+    },
+    "DigitBlock": {
+      "sha256": "564b6e590cdf92fa48d189bebed13cafaa54bc7aef0dd099f5c9abf834fbd124",
+      "axioms": {
+        "OMA.CarryShell.DigitBlock.sum_digits_block": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.DigitBlock.sum_digits_succ": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "OMA.CarryShell.DigitBlock.central_valuation_block": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "BinaryRows": {
+      "sha256": "1f68ff2c5bae118d49fe6804a2d4f426e77d60a9aa014511cd697890768b5499",
+      "axioms": {
+        "Erdos396.BinaryRows.no_borrow": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos396.BinaryRows.borrow": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    },
+    "FibonacciRow": {
+      "sha256": "e85fb5a60d7d914c8c3d728ee55dfebb37f71bb337d9d776ce98e69fc962af5f",
+      "axioms": {
+        "Erdos396.WindowCount.supports_card": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "Erdos396.WindowCount.supports_fibonacci": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ]
+      }
+    }
+  },
+  "binaryComparisonOutput": [
+    "810 direct comparisons passed, 1 <= m <= 45 and 0 <= b <= 17",
+    "m=19 b= 20 count= 1045048",
+    "m=19 b= 30 count= 860563964",
+    "m=19 b= 40 count= 386439796303",
+    "m=19 b= 64 count= 110164224232451185",
+    "m=19 b= 100 count= 3838347458161858411836291",
+    "m=19 b= 200 count= 3040267185037650210589160695769508300719419041"
+  ],
+  "independentBinaryOutput": [
+    "m=19 b=30 failed=860563964 correction=-8155415410",
+    "m=19 b=64 failed=110164224232451185 correction=-4807932431909190",
+    "m=19 b=100 failed=3838347458161858411836291 correction=-30414225988613366780"
+  ],
+  "unitCounter": {
+    "comparisons": 1008,
+    "exactIntegerComparisons": 810,
+    "p": 5,
+    "exponent": 5,
+    "width": 8,
+    "prefix": 12,
+    "integers": 390625,
+    "qualifyingUnits": 180334,
+    "sourceSHA256": "68a5120d412366e8f482da934f9501c6a8a39a5dc235e762d219798928ecd292"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "comparisons": 1008,
+  "exactIntegerComparisons": 810,
+  "p": 5,
+  "exponent": 5,
+  "width": 8,
+  "prefix": 12,
+  "integers": 390625,
+  "qualifyingUnits": 180334,
+  "directSeconds": 0.196295600006124,
+  "blockSeconds": 8.169998181983829e-05,
+  "sourceSHA256": "68a5120d412366e8f482da934f9501c6a8a39a5dc235e762d219798928ecd292"
+}
