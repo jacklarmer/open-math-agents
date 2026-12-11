@@ -1,0 +1,37 @@
+{
+  "mode": "full",
+  "pin": "10ef10427671de54c810f3c0426e9d072ee1e731",
+  "started": "2026-12-10T09:04:39.720179+00:00",
+  "finished": "2026-12-10T09:21:43.858974+00:00",
+  "elapsedSeconds": 1024.138795,
+  "candidateSHA256": "00f759959b52d949706ad56f2eb32defad4cf6c6c2f0d0870e19dfd55966c55e",
+  "bytes": 134122,
+  "file": "proofs/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H2.R1.H2.lean",
+  "processExit": 0,
+  "accepted": true,
+  "verdict": {
+    "file": "proofs/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H2.R1.H2.lean",
+    "type": "step",
+    "problem": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H2.R1.H2",
+    "ok": true,
+    "kind": "open",
+    "polarity": "proof",
+    "theorem": "OMA.solution",
+    "imports": "OMAReductions.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2_H2_R1",
+    "errors": [],
+    "target": "OMA.R_Arxiv_2607_08366_min_modulus_R2_H2_R1_H2_R1_H2_R2_H2_R1.H2",
+    "prerequisite": "reductions/Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H2.R1.lean",
+    "needsReduction": "Arxiv.2607.08366.min_modulus.R2.H2.R1.H2.R1.H2.R2.H2.R1",
+    "verdict": "accepted",
+    "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+    "log": "OMASubmission_1653.lean:1348:29: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nOMASubmission_1653.lean:1391:29: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\nOMASubmission_1653.lean:1405:39: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nOMASubmission_1653.lean:1404:2: warning: Unused tactic linter: `repeat' apply And.intro` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1653.lean:1405:39: warning: Unused tactic linter: `as_aux_lemma => decide +kernel` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1653.lean:1453:39: warning: this tactic is never executed\n\nNote: This linter can be disabled with `set_option linter.unreachableTactic false`\nOMASubmission_1653.lean:1452:2: warning: Unused tactic linter: `repeat' apply And.intro` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMASubmission_1653.lean:1453:39: warning: Unused tactic linter: `as_aux_lemma => decide +kernel` does nothing\n\nNote: This linter can be disabled with `set_option linter.unusedTactic false`\nOMA guard: ok\nOMA_AUDIT_5b61dd1197c2aa6d9673f80e54dcb5b3\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  },
+  "resources": {
+    "memoryLimit": 13958643712,
+    "peakRSS": 8779108352,
+    "peakPrivate": 14677069824,
+    "samples": 10187,
+    "terminatedForMemory": false
+  },
+  "attempt": "attempts/20261210T090439Z-full-00f759959b52"
+}
