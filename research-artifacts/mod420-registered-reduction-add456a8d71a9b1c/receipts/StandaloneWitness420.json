@@ -1,0 +1,52 @@
+{
+  "sourceSHA256": "8934088884ef37f44f19717943588df9e67e9e44a249e901d5d962fdb3f16f25",
+  "exit": 0,
+  "seconds": 58.738,
+  "axioms": [
+    "'Mod420.overCapacity_of_collision' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Mod420.collision_of_overCapacity' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Mod420.Witness.eight_point_witness' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ],
+  "arithmetic": {
+    "points": [
+      0,
+      3,
+      5,
+      9,
+      21,
+      45,
+      93,
+      185
+    ],
+    "anchors": 8,
+    "distinctAtEachAnchor": 128,
+    "maxResidueClassSizeAcrossAnchors": {
+      "1": 128,
+      "2": 64,
+      "3": 64,
+      "4": 36,
+      "5": 32,
+      "6": 32,
+      "7": 26,
+      "10": 16,
+      "12": 20,
+      "14": 14,
+      "15": 16,
+      "20": 8,
+      "21": 14,
+      "28": 7,
+      "30": 8,
+      "35": 7,
+      "42": 8,
+      "60": 4,
+      "70": 4,
+      "84": 4,
+      "105": 4,
+      "140": 3,
+      "210": 2,
+      "420": 1
+    }
+  },
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474"
+}

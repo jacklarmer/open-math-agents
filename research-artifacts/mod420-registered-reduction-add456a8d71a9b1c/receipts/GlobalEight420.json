@@ -1,0 +1,25 @@
+{
+  "sourceSHA256": "b48f8f5624ec2071aa77b71c47aff5d7de8fce13fe2027f73a5f24cb07f20fe6",
+  "axioms": {
+    "proper_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "any_nine_collision": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "global_maximum_of_registered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "registered_iff_global_maximum": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "g": 3,
+  "earliest": 1,
+  "initial": 226,
+  "tried": [
+    220,
+    19179,
+    891937,
+    22232316,
+    225468541,
+    472375915,
+    1391155
+  ],
+  "kept": [
+    219,
+    18191,
+    681751,
+    9501554,
+    23524714,
+    81707,
+    0
+  ],
+  "example8": [
+    0,
+    3,
+    5,
+    9,
+    21,
+    45,
+    93,
+    185
+  ],
+  "example8Generates": true,
+  "modulus": 420,
+  "cardinality": 9,
+  "witnesses": [],
+  "seconds": 14.859,
+  "operatingMode": "Each ninth extension is tested; intermediate prefix counts omit choices without adequate lookahead.",
+  "recordedUtc": "2026-12-10T08:46:15.950755+00:00",
+  "sourceSHA256": "10df4940806e19c4e7c6f1364b8fd7119e84b6ca62f1b7e44f38dcd9260984b6"
+}

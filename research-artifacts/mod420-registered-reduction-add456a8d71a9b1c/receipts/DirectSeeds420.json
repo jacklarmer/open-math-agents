@@ -1,0 +1,26 @@
+{
+  "checkedUTC": "2026-12-11T19:17:49.584890+00:00",
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "elapsedSeconds": 34.83,
+  "sourceSHA256": "a50beceef403d4ccb9b4f0bcdce7bc4d8445d1bb751df12e10f35b4ab27f1342",
+  "objectSHA256": "7a9fdd1ee6134aec0f1d4980460d11a26100fa3da31fa8cd301b7d11ed23b3c3",
+  "logSHA256": "e62fbccd00dbae140a92c575d4f1c05c5759c76771e208df0f0d0572a675a899",
+  "axioms": {
+    "mandatory_outsider": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "normalize_third": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "collision_of_twenty_two": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}

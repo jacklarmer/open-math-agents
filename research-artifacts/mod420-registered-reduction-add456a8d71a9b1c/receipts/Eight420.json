@@ -1,0 +1,19 @@
+{
+  "sourceSHA256": "3461708816c42651681e25383f0de28a2c8857b9e45492cd41816d70c4ecfe10",
+  "dependencySHA256": "40e525463730341ed11f75feecd905822b774bae22ed9d1070723ad02344c037",
+  "lean": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "seconds": 53.53,
+  "axioms": {
+    "Mod420.Eight.distinctSums": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "Mod420.Eight.generatingExample": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  }
+}
