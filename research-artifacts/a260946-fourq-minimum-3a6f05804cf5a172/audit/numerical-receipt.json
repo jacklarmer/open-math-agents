@@ -1,0 +1,33 @@
+{
+  "limit_inclusive": 1000000,
+  "eligible_primes": 2302,
+  "largest_eligible_prime": 999773,
+  "counts_by_residue_mod_120": {
+    "29": 752,
+    "53": 782,
+    "77": 768
+  },
+  "triples_with_hypotenuse_at_most_ten": [
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      8,
+      10
+    ]
+  ],
+  "square_plus_one_factors": {
+    "60": [
+      13,
+      277
+    ],
+    "480": [
+      17,
+      13553
+    ]
+  },
+  "oeis_bfile_rows_compared": 372
+}

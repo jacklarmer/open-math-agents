@@ -1,0 +1,30 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sha256": {
+    "Formal.lean": "c49215e7bf14780503f03957887040716c30e1271f1e6b44377cc62db280c46a",
+    "Classification.lean": "296fb5b11f34ce09a8a211064816f76f3f81f91c3a29f50017ac09936d48b61e"
+  },
+  "theorem_axioms": {
+    "A260946.fourq_two_products": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fourq_triangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fourq_root_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fourq_least_hypotenuse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}
