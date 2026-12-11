@@ -1,0 +1,8 @@
+{
+  "exit": 0,
+  "sha256": "0f87d3a02f80a57a8f19c317c37cde7bea585a32f509b9b187753b172ec372f0",
+  "axioms": [
+    "'Mod420.NoPivot.exists_affine_third_seed' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "'Mod420.NoPivot.collision_of_ten_triples' depends on axioms: [propext, Classical.choice, Quot.sound]"
+  ]
+}

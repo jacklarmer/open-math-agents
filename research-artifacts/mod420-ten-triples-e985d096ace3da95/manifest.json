@@ -1,0 +1,19 @@
+{
+  "moduleOrder": [
+    "Base420",
+    "Affine420",
+    "TenTriples420"
+  ],
+  "files": {
+    "README.md": "048e98c7a0759e46c33747720f923cfca66d1deba12a79b7b60c6cf9f99e1eb7",
+    "lean/Affine420.lean": "95aa3ac095844210a42409ec61a5751514effe9646944f3025a8e48f4491c356",
+    "lean/Base420.lean": "40e525463730341ed11f75feecd905822b774bae22ed9d1070723ad02344c037",
+    "lean/TenTriples420.lean": "0f87d3a02f80a57a8f19c317c37cde7bea585a32f509b9b187753b172ec372f0",
+    "receipts/TenTriples420.json": "67434303d155a946f97adede6de31a07edca9216cdcd4099c1d9ee294918c5f1",
+    "replay.py": "b3ffe56dff4931bd91e650762940a52e913cf0c7b360053ca613ab12e1ad9fe2",
+    "search/census.py": "81eadf3da32c388128116afbac5701adb3a1ad81138f3ba3065933a2d4dbe266",
+    "search/eight-census.json": "93b47d582d4461c45b5914795cc819a810bcaa166c330a770156a81e5616aa33",
+    "search/scan420.py": "7872492c19a6bd61f9559c4acc2bdfca7f27bfb1ada4f291e2ff03a37a6bbc2c",
+    "search/ten-searches.json": "21e0bea696d58791997f76973b2c11bdee14da542304a0c7ade2fe898b526331"
+  }
+}
