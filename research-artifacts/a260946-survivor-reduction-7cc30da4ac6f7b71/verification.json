@@ -1,0 +1,32 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sha256": {
+    "OMAStatements/S_oeis_a260946.lean": "f956460c9b18bf1b23f5db7c5dfe1ffa3b04d49b1357123e75a76e6fb76c46ac",
+    "OMAReductions/R_oeis_a260946_R1.lean": "6406ae4484a3521efc59a1e7c43fd26a132f653271b9c3cc2356a882edd2c732",
+    "Survivor.lean": "cd48b0a79dcc248694c8fea3e8c9b2f0345a7be5b76c019928dae2206f2c4e37",
+    "replay.py": "8db806e84339e50c35fe597ed9a73bdfdccebac3344dd2fd7e63e7047b2f3b38"
+  },
+  "axioms": {
+    "A260946.SurvivorRepair.survivor_filtered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A260946.SurvivorRepair.original_implies_filtered": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "A260946.SurvivorRepair.conditional_main": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "source_blobs": {
+    "OMAStatements/S_oeis_a260946.lean": "21f468acec7b1b05a3a20807fb244a2c85522421",
+    "OMAReductions/R_oeis_a260946_R1.lean": "3f655d6a585717530fe64600970863b5ec480d9d"
+  },
+  "statement": "OMA.R_oeis_a260946_R1.H1 \u2192 A260946.SurvivorRepair.SurvivorH2 \u2192 type_of% @OMA.S_oeis_a260946.main"
+}
