@@ -1,0 +1,7 @@
+{
+  "id": "Green21.green_21.variants.fox_kleitman_modular.R1.H1",
+  "sourceSHA256": "b2a73fb457efb4b78c406d9ac5058dccd403d428794442b8e3142050af5a3def",
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "kernel": "'Green21Repeated.admissible_with_repetition' depends on axioms: [propext, Classical.choice, Quot.sound]"
+}
