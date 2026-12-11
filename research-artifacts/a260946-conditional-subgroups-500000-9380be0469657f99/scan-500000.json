@@ -1,0 +1,125 @@
+{
+  "lower_exclusive": 500,
+  "upper_inclusive": 500000,
+  "counts": {
+    "primes": 41443,
+    "nonsafe_primes": 38991,
+    "primes_with_eligible_q": 29559,
+    "eligible_pairs": 31135
+  },
+  "pair_rows_sha256": "4e3e66d0d3ff2133b47013cf0e3332ac1e27dc95f034987eb7456ceb5e031872",
+  "counterexamples": [
+    {
+      "p": 12437,
+      "q": 3109,
+      "exponent": 4,
+      "total": 15958,
+      "hits": 11,
+      "excess": 2283
+    },
+    {
+      "p": 55733,
+      "q": 13933,
+      "exponent": 4,
+      "total": 84759,
+      "hits": 13,
+      "excess": 11611
+    },
+    {
+      "p": 77237,
+      "q": 19309,
+      "exponent": 4,
+      "total": 121467,
+      "hits": 13,
+      "excess": 8083
+    },
+    {
+      "p": 80527,
+      "q": 13421,
+      "exponent": 6,
+      "total": 127207,
+      "hits": 19,
+      "excess": 585
+    },
+    {
+      "p": 136733,
+      "q": 34183,
+      "exponent": 4,
+      "total": 227516,
+      "hits": 15,
+      "excess": 57713
+    },
+    {
+      "p": 193147,
+      "q": 32191,
+      "exponent": 6,
+      "total": 332019,
+      "hits": 21,
+      "excess": 11973
+    },
+    {
+      "p": 220589,
+      "q": 55147,
+      "exponent": 4,
+      "total": 383893,
+      "hits": 15,
+      "excess": 59419
+    },
+    {
+      "p": 231317,
+      "q": 57829,
+      "exponent": 4,
+      "total": 404235,
+      "hits": 14,
+      "excess": 1136
+    },
+    {
+      "p": 341477,
+      "q": 85369,
+      "exponent": 4,
+      "total": 618005,
+      "hits": 15,
+      "excess": 44525
+    },
+    {
+      "p": 345413,
+      "q": 86353,
+      "exponent": 4,
+      "total": 625712,
+      "hits": 15,
+      "excess": 43871
+    },
+    {
+      "p": 357653,
+      "q": 89413,
+      "exponent": 4,
+      "total": 649886,
+      "hits": 17,
+      "excess": 220249
+    },
+    {
+      "p": 358109,
+      "q": 89527,
+      "exponent": 4,
+      "total": 650771,
+      "hits": 16,
+      "excess": 130890
+    },
+    {
+      "p": 363989,
+      "q": 90997,
+      "exponent": 4,
+      "total": 662415,
+      "hits": 17,
+      "excess": 222119
+    },
+    {
+      "p": 468509,
+      "q": 117127,
+      "exponent": 4,
+      "total": 871411,
+      "hits": 16,
+      "excess": 131210
+    }
+  ]
+}
