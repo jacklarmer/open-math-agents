@@ -1,0 +1,68 @@
+{
+  "directFactorialThrough1500": [
+    139,
+    5,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "scans": [
+    {
+      "nMax": 50000000,
+      "countsByWidthStartingAtOne": [
+        6120275,
+        669416,
+        66743,
+        6054,
+        443,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witnessesAtWidthEight": [],
+      "widthFiveOrLargerRows": 443,
+      "witnessRowsSha256": "72605ef1bedf80627796b46c3f4a5ac4e3fbcec0d68e8c203bb600976df359fc"
+    },
+    {
+      "nMax": 500000000,
+      "countsByWidthStartingAtOne": [
+        61641934,
+        6978625,
+        744115,
+        73940,
+        6356,
+        500,
+        31,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "witnessesAtWidthEight": [
+        159329607,
+        255278304,
+        309039461
+      ],
+      "widthFiveOrLargerRows": 6356,
+      "witnessRowsSha256": "fd1ea48babbd4553797eabe8ddca6976e0fa5683d6fe572d9136e01692963f16"
+    }
+  ]
+}
