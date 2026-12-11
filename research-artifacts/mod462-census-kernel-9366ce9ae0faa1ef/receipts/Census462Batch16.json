@@ -1,0 +1,32 @@
+{
+  "module": "Census462Batch16",
+  "exitCode": 0,
+  "utc": "2026-12-10T09:02:20.192352+00:00",
+  "seconds": 121.24,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "inputs": {
+    "sourceSHA256": "ae718c88182d931e27c16c727f06958b63a6a7272591da00b871f0c48296fd43",
+    "foundation": {
+      "gcd-three/Check462Bit.olean": "ee77bf8124b9a451bf48529294388396b7dabf8440981bbc15d21214ceb23917",
+      "gcd-three/Mod462Common.olean": "60c379b2fccb2b7dce3543558946e53a1ee73d5c010cce304188e5db90ea59de",
+      "mod462-dec10/Base462.olean": "8f5a70df7dbb40f73977336b8a52d79e9e42d275eaddee475600a3248605ddf2",
+      "mod462-dec10/Capacity462.olean": "58d9dce97a669822775847bf1bcf64bf0c5b91fb3759b415dde2fd18abac04c9",
+      "gcd-three/Check462Bit.lean": "bf37db7199f8feddfd820b09236c8a6254f49d1f97cb3c25ad5aae4ced57350f",
+      "gcd-three/Mod462Common.lean": "0b52f465a6fbc8f45d98e5ef53eb5aa75747b3b1e1e8f42aa2f32961d5550c1c",
+      "mod462-dec10/Base462.lean": "46b2c5f0dbe1d2aec8b8acb8a2079d8e203491e90ef93668da0f09a245e21d5f",
+      "mod462-dec10/Capacity462.lean": "258c85ec5f56b464c43963cc6178d4641271ed97850c6c9aaf76653b99af342b",
+      "leanVersion": "Lean (version 4.33.1, x86_64-w64-windows-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)",
+      "toolchainExecutableSHA256": "af49bacfabaa1fea71332ca0feae0fa1a60912219d5902291adc79f905bffb8d",
+      "lakeManifestSHA256": "c8ffc0d59f492007162fe54c68396e4b9f2f305fcf69210a7fbaf0b18fcd8cd9"
+    },
+    "importObjectSHA256": {
+      "CensusBatchSupport462": "ce824fdba9257a6a7dc7d0961ee69422ba0ccc156dd11b2fd226364d69372f1b"
+    }
+  },
+  "objectSHA256": "4d938a2a524e9a65da5e1088754f69d0c28ceb622c6d22b922b727e88565be17",
+  "logSHA256": "16c8a5422aea91ab56adc23faf76bfab8d88f843cf0ab3d87953c88ac60a9add"
+}
