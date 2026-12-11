@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420Triple": "368ed1632374b84a9a1d81f31c78ec46ef63f9c9bc1c020e8cb68bdd8f8676c2"
+  },
+  "log": "'Mod420.Check.Triples.Numeric.normalized_root_sizes' depends on axioms: [propext]\n",
+  "object": "fb9c63547bdaf89393eefd1ac7a84a3b6312efa51e0687a22973173802ea2cbf",
+  "source": "178b9a72d000f30d57930ae075476fde82cbb705887787809e7f2fd8eaedefcd"
+}

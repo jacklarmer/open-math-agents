@@ -1,0 +1,11 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420TripleClosed": "d11f274939a0e249685bb3349198d9e783d50237ef0a6da4d4322671a010cd77",
+    "Np420TripleSound": "abb39980fc1d6a1f7d9723df90820985e0e7245d83b590005e73edc2c5766087",
+    "TenTriples420": "8a211c13bb8b97018cf2dee5e84623f37d4ad47321152ebe02398de13cb186e4"
+  },
+  "log": "'Mod420.NoPivot.normalized_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.NoPivot.collision_of_nonunit140_pairs_via_triples' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.NoPivot.collision_without_three' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "object": "31952e0b905ab7de9a7be0dc3bdb68ab5fe1bca0133bb4a152b3e05f33c7d3f3",
+  "source": "2c2b33abf137864e1f99cf78f9fbb7e54215d1cfa58bc8d0e74a904d13e1b325"
+}

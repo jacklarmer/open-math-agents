@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420CheckBit": "7e049b3a1e6ae49440c628e1b0190828cc425548a53a9915bc84fef0516c34ce"
+  },
+  "log": "'Mod420.Differences.tracksD_insert' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.Differences.differenceBit_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.Differences.candidateBit_false' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "object": "7741693a9602fff2dad004b77f39e3449a3e5cbf24eb8a3b7eb23882d9b1bd3c",
+  "source": "57d978e1872be4d21864ad433dd1a701d9f6906548d1f5b0e4cdb9f92c8e0ba9"
+}

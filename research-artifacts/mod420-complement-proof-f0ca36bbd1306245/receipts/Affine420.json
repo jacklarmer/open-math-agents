@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Base420": "01979735849fc6bdcf6c524de1d43606591816ed714f4cbebbd244a3ecada5c9"
+  },
+  "log": "'Mod420.collision_affine' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.unit_scale_gcd420' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "object": "39dd7982fec3ec41596e4161391db11cf652ff13d094548696707102dd8137ae",
+  "source": "95aa3ac095844210a42409ec61a5751514effe9646944f3025a8e48f4491c356"
+}

@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420Check": "82371fc8986216cb63c3609b7b54fbd340211ac983a0c9bc8474fe28967cf204"
+  },
+  "log": "Np420CheckParts.lean:57:29: warning: try 'simp' instead of 'simpa'\n\nNote: This linter can be disabled with `set_option linter.unnecessarySimpa false`\n",
+  "object": "073c25d4e3d217fab7b66c862cf4d2e7351ab4d5c8a5081237e7d78a12c0c651",
+  "source": "06fdb5af935149f56393d2793a428ea4892c99c1867aa7eab67c74bfb5597036"
+}

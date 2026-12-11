@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420ModCommon": "cbab235f5922b26d30f08e1f6556e8984f905acfb7cdfca482fc8ed3b51a2d98"
+  },
+  "log": "'Mod420.Bits.tracksNat_insert' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.Bits.unique_insert_nat_iff' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.Bits.no_overlap_of_no_collision' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "object": "7e049b3a1e6ae49440c628e1b0190828cc425548a53a9915bc84fef0516c34ce",
+  "source": "31cfd08026c253eea3155b95e8ee6daaee07124fbb49ba415def8c448282d509"
+}

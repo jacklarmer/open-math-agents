@@ -1,0 +1,12 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420Adj": "c04ad39349b4162b5406daf3b7fafd0557dcd9fca52219e527f898f3ffebf426",
+    "Np420CheckBase": "547f9f71742cd7ac85bfbfa6e8a569d46352ca6d86144d7eb390a5b8301a6c25",
+    "Np420CheckOrdered": "417933ec84a3c2b88150626acbe8cb2a8a51ae1153830b91ec3d62a49e7546f6",
+    "Np420CheckPools": "b2696999e251d6bf2d00ac3a393d232620a1085e83c4f2695b1247f43cf4c9b8"
+  },
+  "log": "Np420CheckSemantics.lean:22:45: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'Mod420.Check.verify_sound' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "object": "7a102d6acc970ebdd6fb67c30f6bfaedb0163064d4351ee88e03a4ac938e68b6",
+  "source": "708476113df6231e9aca1d7d031a033aa131c62844f66f7b6efc48b195f71e1a"
+}

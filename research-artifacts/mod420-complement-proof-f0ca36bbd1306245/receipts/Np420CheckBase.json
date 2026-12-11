@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420CheckRows": "c9806826768333c249d5d7408c62db13a734b9ec062368702dcc370cf546cf2f"
+  },
+  "log": "Np420CheckBase.lean:13:8: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n'Mod420.Rows.base_points' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.Rows.base_ok' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "object": "547f9f71742cd7ac85bfbfa6e8a569d46352ca6d86144d7eb390a5b8301a6c25",
+  "source": "80251089f5348c6b15482f2eba619049975cbf114ac9196efc6c63792e804c37"
+}

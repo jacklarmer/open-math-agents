@@ -1,0 +1,8 @@
+{
+  "axioms": {
+    "SubsetSumInsertion.collision_at_old_center_iff": "propext, Classical.choice, Quot.sound",
+    "SubsetSumInsertion.unique_insert_iff": "propext, Classical.choice, Quot.sound"
+  },
+  "seconds": 5.668,
+  "sourceSHA256": "e2f4e4a0bd0919acb367d6ba4124182f9f54a52cbd3d75f25d32232a48e053ed"
+}

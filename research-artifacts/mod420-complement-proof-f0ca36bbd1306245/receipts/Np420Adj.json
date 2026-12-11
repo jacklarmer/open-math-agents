@@ -1,0 +1,10 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Np420Check": "82371fc8986216cb63c3609b7b54fbd340211ac983a0c9bc8474fe28967cf204",
+    "Np420CheckDiff": "7741693a9602fff2dad004b77f39e3449a3e5cbf24eb8a3b7eb23882d9b1bd3c"
+  },
+  "log": "Np420Adj.lean:10:2: warning: exponent 420 exceeds the threshold 256, exponentiation operation was not evaluated, use `set_option exponentiation.threshold <num>` to set a new threshold\n",
+  "object": "c04ad39349b4162b5406daf3b7fafd0557dcd9fca52219e527f898f3ffebf426",
+  "source": "ea6c3dcce93f47d926d7633d363fa7c54ed053bb0e3a4ba619355df84171c623"
+}

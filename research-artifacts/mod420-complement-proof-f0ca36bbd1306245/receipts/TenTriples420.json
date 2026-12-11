@@ -1,0 +1,9 @@
+{
+  "exit": 0,
+  "inputs": {
+    "Affine420": "39dd7982fec3ec41596e4161391db11cf652ff13d094548696707102dd8137ae"
+  },
+  "log": "'Mod420.NoPivot.exists_affine_third_seed' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Mod420.NoPivot.collision_of_ten_triples' depends on axioms: [propext, Classical.choice, Quot.sound]\n",
+  "object": "8a211c13bb8b97018cf2dee5e84623f37d4ad47321152ebe02398de13cb186e4",
+  "source": "0f87d3a02f80a57a8f19c317c37cde7bea585a32f509b9b187753b172ec372f0"
+}
