@@ -1,0 +1,9 @@
+{
+  "files": {
+    "README.md": "5d6637ea9c096cf4167f52f7f1c4d419e9edaa09d8f28564d78bb218523376fe",
+    "anchor_cover.py": "2c4a82d11a3c3a364433dd742b98c90ce293e6371d599615f514cb2ff965d002",
+    "census.json": "58e907407e7f6646d29a7205ab845f5b3c2087529fd1cf81aa72ed3d3ffdbcdd",
+    "expected.json": "e9d036569823b6bfef4b3e52143dabefa90614b29eb898c7d04751fd3e6cb25a",
+    "replay.py": "9db827cac659536cfa5b20805e0cecec9801c95c01c6efae8899cdd819824358"
+  }
+}
