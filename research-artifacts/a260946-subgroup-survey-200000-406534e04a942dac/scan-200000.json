@@ -1,0 +1,61 @@
+{
+  "lower_exclusive": 500,
+  "upper_inclusive": 200000,
+  "counts": {
+    "primes": 17889,
+    "nonsafe_primes": 16735,
+    "primes_with_eligible_q": 11671,
+    "eligible_pairs": 12066
+  },
+  "pair_rows_sha256": "34393c95df0cde3f82c3b677f1deec6755d1f91b7919c6b2fcd9b3dd6fc6359f",
+  "counterexamples": [
+    {
+      "p": 12437,
+      "q": 3109,
+      "exponent": 4,
+      "total": 15958,
+      "hits": 11,
+      "excess": 2283
+    },
+    {
+      "p": 55733,
+      "q": 13933,
+      "exponent": 4,
+      "total": 84759,
+      "hits": 13,
+      "excess": 11611
+    },
+    {
+      "p": 77237,
+      "q": 19309,
+      "exponent": 4,
+      "total": 121467,
+      "hits": 13,
+      "excess": 8083
+    },
+    {
+      "p": 80527,
+      "q": 13421,
+      "exponent": 6,
+      "total": 127207,
+      "hits": 19,
+      "excess": 585
+    },
+    {
+      "p": 136733,
+      "q": 34183,
+      "exponent": 4,
+      "total": 227516,
+      "hits": 15,
+      "excess": 57713
+    },
+    {
+      "p": 193147,
+      "q": 32191,
+      "exponent": 6,
+      "total": 332019,
+      "hits": 21,
+      "excess": 11973
+    }
+  ]
+}

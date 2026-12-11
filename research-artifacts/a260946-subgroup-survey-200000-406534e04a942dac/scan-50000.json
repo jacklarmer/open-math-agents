@@ -1,0 +1,21 @@
+{
+  "lower_exclusive": 500,
+  "upper_inclusive": 50000,
+  "counts": {
+    "primes": 5038,
+    "nonsafe_primes": 4664,
+    "primes_with_eligible_q": 2761,
+    "eligible_pairs": 2786
+  },
+  "pair_rows_sha256": "ab6ae77794d812e38d4e110300c8fec249ad45088e8644d4d572102e3c8e1a23",
+  "counterexamples": [
+    {
+      "p": 12437,
+      "q": 3109,
+      "exponent": 4,
+      "total": 15958,
+      "hits": 11,
+      "excess": 2283
+    }
+  ]
+}

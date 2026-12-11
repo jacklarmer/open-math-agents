@@ -1,0 +1,88 @@
+[
+  {
+    "p": 12437,
+    "q": 3109,
+    "exponent": 4,
+    "total": 15958,
+    "hits": 11,
+    "lhs": 34199,
+    "rhs": 31916,
+    "small_primes": [
+      2
+    ],
+    "small_survivor_hits": 5,
+    "small_survivor_lhs": 15545
+  },
+  {
+    "p": 55733,
+    "q": 13933,
+    "exponent": 4,
+    "total": 84759,
+    "hits": 13,
+    "lhs": 181129,
+    "rhs": 169518,
+    "small_primes": [
+      2
+    ],
+    "small_survivor_hits": 6,
+    "small_survivor_lhs": 83598
+  },
+  {
+    "p": 77237,
+    "q": 19309,
+    "exponent": 4,
+    "total": 121467,
+    "hits": 13,
+    "lhs": 251017,
+    "rhs": 242934,
+    "small_primes": [
+      2
+    ],
+    "small_survivor_hits": 4,
+    "small_survivor_lhs": 77236
+  },
+  {
+    "p": 80527,
+    "q": 13421,
+    "exponent": 6,
+    "total": 127207,
+    "hits": 19,
+    "lhs": 254999,
+    "rhs": 254414,
+    "small_primes": [
+      2,
+      3
+    ],
+    "small_survivor_hits": 5,
+    "small_survivor_lhs": 67105
+  },
+  {
+    "p": 136733,
+    "q": 34183,
+    "exponent": 4,
+    "total": 227516,
+    "hits": 15,
+    "lhs": 512745,
+    "rhs": 455032,
+    "small_primes": [
+      2
+    ],
+    "small_survivor_hits": 6,
+    "small_survivor_lhs": 205098
+  },
+  {
+    "p": 193147,
+    "q": 32191,
+    "exponent": 6,
+    "total": 332019,
+    "hits": 21,
+    "lhs": 676011,
+    "rhs": 664038,
+    "small_primes": [
+      2,
+      3
+    ],
+    "small_survivor_hits": 10,
+    "small_survivor_lhs": 321910
+  }
+]

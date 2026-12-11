@@ -1,0 +1,20 @@
+{
+  "limit": 50000,
+  "checked_primes": 2761,
+  "checked_pairs": 2786,
+  "counts_sha256": "ab6ae77794d812e38d4e110300c8fec249ad45088e8644d4d572102e3c8e1a23",
+  "counterexamples": [
+    {
+      "p": 12437,
+      "q": 3109,
+      "exponent": 4,
+      "total": 15958,
+      "hits": 11
+    }
+  ],
+  "greatest_ratio": {
+    "p": 12437,
+    "numerator": 34199,
+    "denominator": 15958
+  }
+}
