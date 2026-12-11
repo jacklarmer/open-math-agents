@@ -1,0 +1,12 @@
+{
+  "modulus": 420,
+  "cardinality": 8,
+  "marked": [
+    0,
+    3
+  ],
+  "generatingRows": 83912,
+  "generatingCSV_SHA256": "73894182ad713407fa48cb2848f65eea536d07e4bc4f2b9539ccd1e55f5eec02",
+  "signedSource_SHA256": "5d8cf4aa396ac0abfcf848cca6d1d990644ae7b81da792a162bee148c3375765",
+  "equalToPositiveSearch": true
+}

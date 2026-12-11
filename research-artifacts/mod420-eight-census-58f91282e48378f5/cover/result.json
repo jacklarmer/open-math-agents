@@ -1,0 +1,18 @@
+{
+  "modulus": 420,
+  "sourceFile": "census.json",
+  "inputSHA256": "53e0254a07065b71116d9d32fad16ba71e4df35d1dfaeb7ecddfd42cadaa8ea3",
+  "orbitCount": 11040,
+  "compatibleExtensions": 1276696,
+  "rejectedAtOldCenter": 1276696,
+  "requiresNewCenter": 0,
+  "minimumOldCentersToCoverAllOldDetectable": {
+    "1": 11040
+  },
+  "newCenterExamples": [],
+  "multipleCenterRepresentatives": [],
+  "centerZeroComplete": 7821,
+  "someCenterCoversAllResidues": 11039,
+  "oldCenterTestsUpperBound": 1276696,
+  "allOldCentersTests": 10213568
+}

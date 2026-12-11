@@ -1,0 +1,21 @@
+{
+  "files": {
+    "README.md": "330c6fd7deaee67b5f64f97989255b4e0e809cdf4c03ad3c30e362b84dec683d",
+    "census/Census420.c": "e256979eab2625b9b93d4808fb12a2082828cd14966df10bf2fc2d1c203cb396",
+    "census/audit.py": "2102a3a575d859083fdaee6aaa4fdf1c2262513797fb22d5a185b1fe4a0bcf97",
+    "census/census.json": "53e0254a07065b71116d9d32fad16ba71e4df35d1dfaeb7ecddfd42cadaa8ea3",
+    "census/check.py": "87ee9b1d18045909474e542d17a5f16c797422cb3e5e0055f9b9c6995a03883e",
+    "census/classify.py": "83f512da605f27ae41fe320d61ff3124e5dbc70ad07f63ce1e018a9be46eca13",
+    "census/fixed-pair.csv": "73894182ad713407fa48cb2848f65eea536d07e4bc4f2b9539ccd1e55f5eec02",
+    "census/independent/receipt.json": "fb4164946b18fa1bb6a3e9d180816eacfdeb31f23e817449ba45906e0ac9861f",
+    "census/independent/signed420.c": "5d8cf4aa396ac0abfcf848cca6d1d990644ae7b81da792a162bee148c3375765",
+    "census/necklace-audit.json": "5304eefb5b8ac3345b38ef457b636b60446a9c34268c2779935e203358c85db4",
+    "cover/anchor_cover.py": "2c4a82d11a3c3a364433dd742b98c90ce293e6371d599615f514cb2ff965d002",
+    "cover/arbitrary.json": "05ba863158b42ff1c5dd01c6577ccd026f32fc14e9c1fbdf85c33804a0011f08",
+    "cover/arbitrary_ninth.py": "8c8b01ea694d4c2f4229ca4f932085e78b47d3fe224bf874abb3a049a402e792",
+    "cover/result.json": "df916e016a4a274e20d08c5be711c3bdcc403eec9f4c295731d504f25d31260c",
+    "nonpivot/census.py": "81eadf3da32c388128116afbac5701adb3a1ad81138f3ba3065933a2d4dbe266",
+    "nonpivot/eight-census.json": "93b47d582d4461c45b5914795cc819a810bcaa166c330a770156a81e5616aa33",
+    "nonpivot/scan420.py": "7872492c19a6bd61f9559c4acc2bdfca7f27bfb1ada4f291e2ff03a37a6bbc2c"
+  }
+}
