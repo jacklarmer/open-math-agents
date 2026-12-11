@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "OMAStatements/S_oeis_a260946.lean": "f956460c9b18bf1b23f5db7c5dfe1ffa3b04d49b1357123e75a76e6fb76c46ac",
+    "OMAReductions/R_oeis_a260946_R1.lean": "6406ae4484a3521efc59a1e7c43fd26a132f653271b9c3cc2356a882edd2c732",
+    "Param.lean": "1f0f21f453123b6fce029b3e9b20c4a76e4d0750850e2241423fe4a06731eabb",
+    "Card.lean": "53b17f0b39bff81469fa70ad7e93c56605a916944fc1db591bb65409d282b9eb",
+    "Hits.lean": "a14257bc8ad4a0037f3c15f2ded37e42e817837e71ce1076d8f36f8e7a3d6299",
+    "ParentWitness12437.lean": "38148f28eed9f2eae331ae074b720a873a43567394b331b58b6df1707ee647aa",
+    "Disproof.lean": "1408aed79a2c8d93bc4540b937ed41248f8edae2f208379251d3bcc950c49a6d",
+    "replay.py": "d084181efda7a679491b5bfdf673a4cd4c978b6bb5b64d8c4d2d4f4d9afbe11f"
+  },
+  "seconds": 123.14,
+  "verified": "OMA.disproof : \u00ac OMA.R_oeis_a260946_R1.H2"
+}

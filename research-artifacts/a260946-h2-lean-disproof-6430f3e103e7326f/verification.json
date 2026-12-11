@@ -1,0 +1,29 @@
+{
+  "theorem": "OMA.disproof",
+  "statement": "\u00ac OMA.R_oeis_a260946_R1.H2",
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sha256": {
+    "Card.lean": "53b17f0b39bff81469fa70ad7e93c56605a916944fc1db591bb65409d282b9eb",
+    "Disproof.lean": "1408aed79a2c8d93bc4540b937ed41248f8edae2f208379251d3bcc950c49a6d",
+    "Hits.lean": "a14257bc8ad4a0037f3c15f2ded37e42e817837e71ce1076d8f36f8e7a3d6299",
+    "OMAReductions/R_oeis_a260946_R1.lean": "6406ae4484a3521efc59a1e7c43fd26a132f653271b9c3cc2356a882edd2c732",
+    "OMAStatements/S_oeis_a260946.lean": "f956460c9b18bf1b23f5db7c5dfe1ffa3b04d49b1357123e75a76e6fb76c46ac",
+    "Param.lean": "1f0f21f453123b6fce029b3e9b20c4a76e4d0750850e2241423fe4a06731eabb",
+    "ParentWitness12437.lean": "38148f28eed9f2eae331ae074b720a873a43567394b331b58b6df1707ee647aa",
+    "README.md": "830bd44e3714711938ef29585d3deebd491a0aadf22584dd2907eb0513f54e34",
+    "clean-replay.json": "d5197471197a4523e21481b65c436ed4bef16cf438771e99258d2641d042a815",
+    "enumeration/enumerate_euclid.py": "f54e1c76873e6bce9ed485dbc1a69a2f277fae6775678b0f0da86c8c9edc9595",
+    "enumeration/enumerate_legs.py": "7fb304fd934e8247ba869027a10194fc40025825d988753e8e648b69559bf19b",
+    "enumeration/receipt.json": "184a4efa0750e252e6577deb0a8475cdc8c8d881f2fc4c40a17a28918e9f9348",
+    "enumeration/verify.py": "47f2f7b8ba05284ff516623d5cf89596455ab0d25052b7263a0639f59eeea041",
+    "replay.py": "d084181efda7a679491b5bfdf673a4cd4c978b6bb5b64d8c4d2d4f4d9afbe11f",
+    "standalone/A260946H2.lean": "3e99cadaaf12b7418b0180975bd4697a0add787f88537c7df85c95490fb104a4",
+    "standalone/verification.json": "f84eb9080452b47d51b5ed1d03c52026bc9915c398cf98cdc980f05e850ed833"
+  }
+}

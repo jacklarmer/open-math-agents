@@ -1,0 +1,18 @@
+{
+  "source": "A260946H2.lean",
+  "sha256": "3e99cadaaf12b7418b0180975bd4697a0add787f88537c7df85c95490fb104a4",
+  "seconds": 69.79,
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "registryGitBlobSHA1": {
+    "OMAStatements/S_oeis_a260946.lean": "21f468acec7b1b05a3a20807fb244a2c85522421",
+    "OMAReductions/R_oeis_a260946_R1.lean": "3f655d6a585717530fe64600970863b5ec480d9d"
+  },
+  "theorem": "¬ OMA.R_oeis_a260946_R1.H2",
+  "kernelAxiomAudit": "'OMA.disproof' depends on axioms: [propext, Classical.choice, Quot.sound]",
+  "flags": [
+    "-j1",
+    "-DautoImplicit=false",
+    "-DwarningAsError=true"
+  ]
+}
