@@ -1,0 +1,53 @@
+{
+  "lean": "4.33.1",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "sha256": {
+    "Formal.lean": "c49215e7bf14780503f03957887040716c30e1271f1e6b44377cc62db280c46a",
+    "Classification.lean": "296fb5b11f34ce09a8a211064816f76f3f81f91c3a29f50017ac09936d48b61e",
+    "FermatWitness.lean": "1fd80a6fdb63af4dad479194bb65cd92e5410e059a78e09f5f0e1235bac2c6bb",
+    "FermatMinimum.lean": "88412bdb1504bda1fa904984526db9fc60bbfa30e897e602df2bb36ef146a285",
+    "FermatExact.lean": "bd828a53cf61c23566b71efe5e542e9be12ab95b878b69bfb019c1d85f988d06"
+  },
+  "theorem_axioms": {
+    "A260946.fourq_two_products": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fourq_triangle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fourq_root_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fourq_least_hypotenuse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fermat_residues": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fermat_witness": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.hypotenuse_at_least_fifteen": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "A260946.fermat_least_hypotenuse": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

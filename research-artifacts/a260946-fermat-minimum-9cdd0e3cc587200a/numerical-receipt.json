@@ -1,0 +1,51 @@
+{
+  "triangles_through_hypotenuse_15": [
+    [
+      3,
+      4,
+      5
+    ],
+    [
+      6,
+      8,
+      10
+    ],
+    [
+      5,
+      12,
+      13
+    ],
+    [
+      9,
+      12,
+      15
+    ]
+  ],
+  "rows": [
+    {
+      "p": 257,
+      "prime_index": 55,
+      "half_order_powers": [
+        1,
+        1,
+        1,
+        256
+      ],
+      "least_hypotenuse": 15,
+      "oeis_bfile_value": 15
+    },
+    {
+      "p": 65537,
+      "prime_index": 6543,
+      "half_order_powers": [
+        1,
+        1,
+        1,
+        65536
+      ],
+      "least_hypotenuse": 15,
+      "oeis_bfile_value": 15
+    }
+  ],
+  "oeis_bfile_sha256": "a2ecd9d45e58fe566485cddc13d46cbb39ee3a130ff120326b7858aa22aba5e6"
+}
