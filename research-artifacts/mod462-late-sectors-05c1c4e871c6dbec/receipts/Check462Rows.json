@@ -1,0 +1,13 @@
+{
+  "module": "Check462Rows",
+  "utc": "2026-12-10T08:25:00.193196+00:00",
+  "seconds": 13.69,
+  "axiomsPrinted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceSHA256": "cb9d1e5a0f628e4d14d397211f35982461709d73d69d1ba1ab3f9a40e1770ac8",
+  "objectSHA256": "643884a18e464be56a5869a6cd879ef09871a020557f1c8116bec39959f4f834",
+  "logSHA256": "137633ce49ceee3e448604e808c92082ee5161c8c073c42130557a76165fc060"
+}

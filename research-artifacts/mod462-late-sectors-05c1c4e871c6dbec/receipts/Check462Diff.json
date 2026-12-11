@@ -1,0 +1,13 @@
+{
+  "module": "Check462Diff",
+  "utc": "2026-12-10T08:24:46.506728+00:00",
+  "seconds": 13.12,
+  "axiomsPrinted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceSHA256": "6f4be6c8a414ad4375f3c6d6d3a75cd71c8aa6d35ddcd1fb26c01f9c950fe4a2",
+  "objectSHA256": "2b99d709157737a524660ec8e8616e81573a956ba7e6642d18206f75646149cc",
+  "logSHA256": "ba0aac98c5ac2451febc251fd1735a50ea305dc00782080f8f39609e846eadbd"
+}

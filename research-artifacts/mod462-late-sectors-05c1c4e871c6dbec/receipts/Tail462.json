@@ -1,0 +1,12 @@
+{
+  "utc": "2026-12-11T19:20:47.994670+00:00",
+  "sourceSHA256": "a8b8994fed7abaf57dd012ecb7b3538505546c1f9883a5193f579f993456a456",
+  "objectSHA256": "1fcc8d8fcbd5d9b07fac27b55a15046072772b1bab27d487d264fbd957792c09",
+  "logSHA256": "daf095a84dde5c94f6d85187c10e2da6e8e40cfd25b4618201fe4919739f309b",
+  "seconds": 34.78,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

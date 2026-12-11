@@ -1,0 +1,13 @@
+{
+  "module": "Check462Base",
+  "utc": "2026-12-10T08:25:13.538528+00:00",
+  "seconds": 13.34,
+  "axiomsPrinted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceSHA256": "ef8082a968212dbfc7cd5ee94fe6018f80d831f5cb099f4435e76ada36a133e6",
+  "objectSHA256": "592e0369f71e7d51499439e94018c311392d97fb2d88da1999f87457ba112611",
+  "logSHA256": "73fabc5b44546ac966e07f8477efee86e4dc84e96793db2eed5de3e0920ac7ef"
+}

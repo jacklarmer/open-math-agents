@@ -1,0 +1,13 @@
+{
+  "module": "Check462Bit",
+  "utc": "2026-12-10T08:24:33.383603+00:00",
+  "seconds": 13.84,
+  "axiomsPrinted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceSHA256": "bf37db7199f8feddfd820b09236c8a6254f49d1f97cb3c25ad5aae4ced57350f",
+  "objectSHA256": "ee77bf8124b9a451bf48529294388396b7dabf8440981bbc15d21214ceb23917",
+  "logSHA256": "36d991e54d2e1dba4850f0eeba901ac29df5f9534aaa640cfdcdbe3f6ba9026f"
+}

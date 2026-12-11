@@ -1,0 +1,4 @@
+'Mod462.Triples.Tails.all_late_sectors' depends on axioms: [propext]
+'Mod462.Triples.Tails.sector_counts' depends on axioms: [propext]
+'Mod462.Triples.Tails.gcd_three_of_early' depends on axioms: [propext, Quot.sound]
+'Mod462.Triples.Tails.collision_of_early' depends on axioms: [propext, Classical.choice, Quot.sound]

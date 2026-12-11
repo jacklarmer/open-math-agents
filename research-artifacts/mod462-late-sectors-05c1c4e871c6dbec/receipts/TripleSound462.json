@@ -1,0 +1,13 @@
+{
+  "module": "TripleSound462",
+  "utc": "2026-12-10T08:27:33.485981+00:00",
+  "seconds": 15.09,
+  "axiomsPrinted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceSHA256": "85cedf9c8104b8774f2ddefa1d957ca5be56b9a7172d8f10a27d7eae2c9d0e5e",
+  "objectSHA256": "dddd17a3cb2f70b740dd4240d9a863e35263ffe51fd0619119b02d4bd2164df1",
+  "logSHA256": "e7a012bc1e73760f3f08895431ed6e97ba21f7e077886e14ccf04d4ff8eca238"
+}

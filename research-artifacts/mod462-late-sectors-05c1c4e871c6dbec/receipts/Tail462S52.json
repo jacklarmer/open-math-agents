@@ -1,0 +1,10 @@
+{
+  "utc": "2026-12-11T19:16:47.870816+00:00",
+  "sourceSHA256": "fc6693973a035b7573e2602ae876461ebcbd2dd9c08227690a5edde2d5a577db",
+  "objectSHA256": "65103436a89f62c7861522532de168d70af8824a05328bf6eabb79bc8e5ef341",
+  "logSHA256": "04cc18eab43260e47307d5f1c5e69f7b3a07dd35a9cd60cc419fc9f9417a0f5e",
+  "seconds": 9.45,
+  "axioms": [
+    "propext"
+  ]
+}

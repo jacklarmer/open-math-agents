@@ -1,0 +1,13 @@
+{
+  "module": "TripleReduction462",
+  "utc": "2026-12-10T08:27:45.784523+00:00",
+  "seconds": 12.3,
+  "axiomsPrinted": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "sourceSHA256": "7705f815a75d241da68911c87159bfe686382455953f9ed5a6109a81970170dd",
+  "objectSHA256": "5da3d5c5fac9c22d2081706ffe5210ec400909e38a5851a6d374b4be2da329a1",
+  "logSHA256": "e0a763c245e30aa95ae959d4d878628756c84686baa68c2b77bfe210d324b50f"
+}
