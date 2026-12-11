@@ -1,0 +1,26 @@
+{
+  "tableSHA256": "56712e65b263c429f25e34837d0395adc7077f9071e17ba1eba98031232d3f2c",
+  "individualStarts": 6356,
+  "recordedMaximumWidth": {
+    "5": 5856,
+    "6": 469,
+    "7": 28,
+    "8": 3
+  },
+  "directFactorialChecks": 2412,
+  "widthNineFailingPrimes": {
+    "159329607": [
+      2,
+      3,
+      2063
+    ],
+    "255278304": [
+      3,
+      143981
+    ],
+    "309039461": [
+      2,
+      30903947
+    ]
+  }
+}

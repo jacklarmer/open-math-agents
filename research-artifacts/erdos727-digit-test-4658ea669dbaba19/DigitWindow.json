@@ -1,0 +1,8 @@
+{
+  "sourceSHA256": "cfb62d2bde131c9ecea0952b1bf810ae5ef16e240025cb9390dfdbfd9ff494cc",
+  "axioms": {
+    "DigitWindow.prime_test": "propext, Classical.choice, Quot.sound",
+    "DigitWindow.factorial_window_iff": "propext, Classical.choice, Quot.sound"
+  },
+  "seconds": 9.583
+}
