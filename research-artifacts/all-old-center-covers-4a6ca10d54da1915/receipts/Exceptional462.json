@@ -1,0 +1,8 @@
+{
+  "sourceSHA256": "d5d1b2a0483c371ae6be5773ca05995c57e9c69d5d3f71bf5eaeada28c25d0a8",
+  "axioms": {
+    "Mod462.ExtensionCover.twoCenters1": "propext, Classical.choice, Quot.sound",
+    "Mod462.ExtensionCover.twoCenters2": "propext, Classical.choice, Quot.sound"
+  },
+  "seconds": 11.268
+}

@@ -1,0 +1,38 @@
+{
+  "modulus": 420,
+  "inputSHA256": "53e0254a07065b71116d9d32fad16ba71e4df35d1dfaeb7ecddfd42cadaa8ea3",
+  "representatives": 11040,
+  "centerCounts": {
+    "1": 11039,
+    "2": 1
+  },
+  "nonsaturated": [
+    {
+      "points": [
+        0,
+        2,
+        7,
+        10,
+        58,
+        210,
+        322,
+        402
+      ],
+      "centers": [
+        0,
+        2
+      ],
+      "coveredByEach": [
+        416,
+        418,
+        418,
+        416,
+        416,
+        416,
+        418,
+        418
+      ],
+      "uncovered": []
+    }
+  ]
+}

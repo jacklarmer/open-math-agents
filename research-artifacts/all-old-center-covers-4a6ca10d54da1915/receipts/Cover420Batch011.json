@@ -1,0 +1,7 @@
+{
+  "sourceSHA256": "9c4dbcec06dd45384ce8b09fbee5e463039e2dec62d19721f8a35c6940a45d62",
+  "axioms": {
+    "Mod420.ExtensionCover.B011.checked": "propext, Quot.sound"
+  },
+  "seconds": 14.26
+}

@@ -1,0 +1,65 @@
+{
+  "modulus": 462,
+  "inputSHA256": "58e907407e7f6646d29a7205ab845f5b3c2087529fd1cf81aa72ed3d3ffdbcdd",
+  "representatives": 3581,
+  "centerCounts": {
+    "1": 3579,
+    "2": 2
+  },
+  "nonsaturated": [
+    {
+      "points": [
+        0,
+        2,
+        9,
+        20,
+        42,
+        240,
+        336,
+        416
+      ],
+      "centers": [
+        0,
+        2
+      ],
+      "coveredByEach": [
+        460,
+        458,
+        458,
+        460,
+        458,
+        458,
+        458,
+        460
+      ],
+      "uncovered": []
+    },
+    {
+      "points": [
+        0,
+        2,
+        9,
+        174,
+        218,
+        240,
+        350,
+        450
+      ],
+      "centers": [
+        0,
+        2
+      ],
+      "coveredByEach": [
+        458,
+        458,
+        458,
+        458,
+        460,
+        458,
+        460,
+        458
+      ],
+      "uncovered": []
+    }
+  ]
+}
