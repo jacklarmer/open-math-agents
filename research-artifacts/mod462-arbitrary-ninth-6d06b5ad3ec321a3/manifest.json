@@ -1,0 +1,11 @@
+{
+  "files": {
+    "README.md": "39f71348af27c77f4af46e465a104718c6a12a097c46f98ca80aa2790618ff61",
+    "anchor_cover.py": "2c4a82d11a3c3a364433dd742b98c90ce293e6371d599615f514cb2ff965d002",
+    "arbitrary.json": "1ca8ebd9a5d7c62e2078385d26b650dd07aa01de601772154c80506012fb3f27",
+    "arbitrary_ninth.py": "8c8b01ea694d4c2f4229ca4f932085e78b47d3fe224bf874abb3a049a402e792",
+    "census.json": "58e907407e7f6646d29a7205ab845f5b3c2087529fd1cf81aa72ed3d3ffdbcdd",
+    "expected.json": "e9d036569823b6bfef4b3e52143dabefa90614b29eb898c7d04751fd3e6cb25a",
+    "replay.py": "ac4837f58dd552e15bacec0fd9238035e16fa754ac74bfd0ecc1c6b3b2d1c978"
+  }
+}
